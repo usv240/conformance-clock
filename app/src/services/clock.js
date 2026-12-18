@@ -587,7 +587,7 @@ export const healthView = async (projectKey) => {
     get(keys.health(projectKey)),
     spentToday(),
     getBudget(),
-    list(`audit:${projectKey}:`, 500),
+    list(`audit:${projectKey}:`, 3000), // oldest first, so read enough to reach the newest 50
     get(keys.privacyLast()),
     canAdministerJira(),
   ]);

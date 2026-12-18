@@ -1,5 +1,5 @@
 # Conformance Clock: every accessibility bug gets a fix-by date, and your public
-# statement can't claim more than Jira proves. See ../PLAN.md for the design.
+# statement can't claim more than Jira proves. The README explains the design.
 #
 # Rules the code keeps (and test/safety.test.js checks):
 #   - The app never changes priority, assignee, status or resolution.

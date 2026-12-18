@@ -20,7 +20,8 @@ export const HealthTab = ({ onChanged }) => {
   const [busy, setBusy] = useState('');
 
   const [acc, setAcc] = useState(null);
-  // When a Jira admin starts the personal data report: the time it was started, or null.
+  // While a personal data report started here is running: { before } holds the time of the
+  // result that was on screen when it was started. null when none is running.
   const [privacyStarted, setPrivacyStarted] = useState(null);
   const load = () =>
     Promise.all([call('health'), call('accuracy')])
@@ -37,7 +38,9 @@ export const HealthTab = ({ onChanged }) => {
       try {
         const h = await call('health');
         setView(h);
-        if (String(h.privacy?.last?.at || '') > privacyStarted || tries >= 12) {
+        // A result with a different time is the new one. Both times come from the server,
+        // so a wrong clock on this computer does not matter.
+        if (String(h.privacy?.last?.at || '') !== privacyStarted.before || tries >= 12) {
           clearInterval(timer);
           setPrivacyStarted(null);
         }
@@ -124,7 +127,7 @@ export const HealthTab = ({ onChanged }) => {
           </SectionMessage>
         ) : null}
         <Inline>
-          <LoadingButton isLoading={busy === 'privacy' || Boolean(privacyStarted)} isDisabled={!view.privacy?.canRun} onClick={() => act('privacy', async () => { const startedAt = new Date().toISOString(); await call('privacyNow'); setPrivacyStarted(startedAt); })}>Run the report now</LoadingButton>
+          <LoadingButton isLoading={busy === 'privacy' || Boolean(privacyStarted)} isDisabled={!view.privacy?.canRun} onClick={() => act('privacy', async () => { const before = String(pd?.at || ''); await call('privacyNow'); setPrivacyStarted({ before }); })}>Run the report now</LoadingButton>
         </Inline>
         {privacyStarted ? <Text size="small" color="color.text.subtle">Started. It runs in the background; the result appears here in under a minute.</Text> : null}
         {!view.privacy?.canRun ? <Text size="small" color="color.text.subtle">The report covers the whole site, so only a Jira admin can start it by hand.</Text> : null}

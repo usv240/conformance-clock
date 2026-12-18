@@ -34,10 +34,12 @@ export const CLOSED_ACCOUNT = 'closed-account';
 /** The name shown where a closed account signed something. */
 export const CLOSED_ACCOUNT_NAME = 'a former team member';
 
-// Atlassian account IDs are either one run of letters and digits (older accounts) or a short
-// prefix, a colon and a UUID (newer accounts). Markers such as "app:on-create" do not match.
-const LOOKS_LIKE_ID = /^(?:[A-Za-z0-9]{16,128}|[A-Za-z0-9]{2,16}:[A-Za-z0-9-]{16,128})$/;
-export const isAccountId = (v) => typeof v === 'string' && LOOKS_LIKE_ID.test(v);
+// Atlassian account IDs are letters, digits, colons and hyphens: one run (older accounts),
+// "712020:" and a UUID (newer accounts), or "qm:" and two parts (portal-only customers).
+// The app's own markers ("app:on-create", "closed-account") are not account IDs.
+const LOOKS_LIKE_ID = /^[A-Za-z0-9:-]{16,128}$/;
+export const isAccountId = (v) =>
+  typeof v === 'string' && LOOKS_LIKE_ID.test(v) && !v.startsWith('app:') && v !== CLOSED_ACCOUNT;
 
 /** Add every account ID found anywhere inside `value` to the set `into`, and return it. */
 export const collectIds = (value, into = new Set()) => {
@@ -89,12 +91,14 @@ export const toReport = (ids, seen, now) =>
 /**
  * The `seen` map after a run: IDs still stored keep their time, new IDs and accounts
  * Atlassian says were updated get `now`, and closed or no-longer-stored IDs are dropped.
+ * `erased` is false when a closed account could not be removed everywhere; its ID is then
+ * still stored, so it keeps its time and is reported again on the next run.
  */
-export const nextSeen = (ids, seen, updates, now) => {
+export const nextSeen = (ids, seen, updates, now, erased = true) => {
   const status = new Map((updates || []).map((u) => [u.accountId, u.status]));
   const out = {};
   for (const id of ids) {
-    if (status.get(id) === 'closed') continue;
+    if (status.get(id) === 'closed' && erased) continue;
     out[id] = status.get(id) === 'updated' ? now : seen?.[id] || now;
   }
   return out;

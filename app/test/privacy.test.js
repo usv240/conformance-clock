@@ -20,6 +20,8 @@ const NOW = '2026-12-18T12:00:00.000Z';
 test('an account ID is recognised; markers and other text are not', () => {
   assert.ok(isAccountId(ANA));
   assert.ok(isAccountId(BEN));
+  assert.ok(isAccountId('qm:a713c8ea-1a4d-4135-9c85-2a3b4c5d6e7f:5ad6d69abfa3980ce712caae'), 'a portal-only customer ID');
+  assert.ok(isAccountId('5b10a2844c20165700ede21g'));
   for (const v of ['app:on-create', CLOSED_ACCOUNT, 'CLOCK-3', '', null, 42, 'Ana Example']) assert.equal(isAccountId(v), false, String(v));
 });
 
@@ -92,14 +94,20 @@ const issueProps = new Map();
 const calls = { reported: [], written: [], searches: [] };
 let answer = [];
 let reportFails = false;
+let truncated = false;
+let failSet = null; // a storage key whose write fails
+let duringReport = null; // something that happens while Atlassian is answering
 
 mock.module(here('../src/platform/store.js'), {
   namedExports: {
     keys: { privacySeen: () => 'privacy:seen', privacyLast: () => 'privacy:last' },
     get: async (k) => db.get(k),
-    set: async (k, v) => { db.set(k, v); },
+    set: async (k, v) => { if (failSet === k) throw new Error('storage is busy'); db.set(k, v); },
     del: async (k) => { db.delete(k); },
-    listAll: async () => [...db].map(([key, value]) => ({ key, value })),
+    listAll: async ({ skip = [] } = {}) => ({
+      records: [...db].filter(([k]) => !skip.some((s) => k.startsWith(s))).map(([key, value]) => ({ key, value: structuredClone(value) })),
+      truncated,
+    }),
     getProjects: async () => ['CLOCK'],
     getPolicy: async () => ({ scopeJql: 'labels in (accessibility, a11y)' }),
   },
@@ -110,6 +118,7 @@ mock.module(here('../src/platform/jira.js'), {
       calls.searches.push({ jql, who: opts.who });
       return [...issueProps].map(([key, clock]) => ({ key, properties: { clock } }));
     },
+    readClockProperty: async (key) => issueProps.get(key) || null,
     writeClockProperty: async (key, value) => { calls.written.push(key); issueProps.set(key, value); },
   },
 });
@@ -118,6 +127,7 @@ mock.module(here('../src/platform/privacy.js'), {
     reportAccounts: async (accounts) => {
       if (reportFails) throw new Error('Atlassian did not accept the personal data report (status 403).');
       calls.reported.push(accounts);
+      if (duringReport) duringReport();
       return answer;
     },
   },
@@ -132,6 +142,9 @@ const fill = () => {
   calls.reported.length = 0;
   calls.written.length = 0;
   calls.searches.length = 0;
+  truncated = false;
+  failSet = null;
+  duringReport = null;
   db.set('statement:CLOCK:draft', { status: 'partially', rows: [{ issueKey: 'CLOCK-3', text: 't', signedBy: ANA }, { issueKey: 'CLOCK-6', text: 'u', signedBy: BEN }] });
   db.set('statement:CLOCK:v0001', { n: 1, rows: [{ issueKey: 'CLOCK-3', signedBy: ANA }], publishedBy: BEN });
   db.set('audit:CLOCK:2026-12-08:abc', { at: '2026-12-08', who: ANA, what: 'sign statement row' });
@@ -154,6 +167,7 @@ test('report: every stored ID is reported once, nothing is erased when no accoun
   assert.equal(last.recordsChanged + last.issuesChanged, 0);
   assert.deepEqual(calls.written, []);
   assert.ok(calls.searches.length >= 1 && calls.searches.every((s) => s.who === 'app'), 'the job reads Jira as the app');
+  assert.ok(!/project\s*=/.test(calls.searches[0].jql), 'the first search covers the whole site, not one project');
   assert.deepEqual(Object.keys(db.get('privacy:seen')).sort(), [BEN, ANA].sort());
 });
 
@@ -193,4 +207,56 @@ test('report: if Atlassian does not answer, nothing is erased and the error is s
   assert.match(last.errors.join(' '), /did not accept the personal data report/);
   assert.equal(db.get('statement:CLOCK:draft').rows[0].signedBy, ANA);
   assert.equal(db.has('privacy:seen'), false);
+});
+
+test('report: a change made while the report runs is kept, not overwritten', async () => {
+  fill();
+  answer = [{ accountId: ANA, status: 'closed' }];
+  reportFails = false;
+  // While Atlassian is answering, an admin edits a row and someone extends a date.
+  duringReport = () => {
+    db.get('statement:CLOCK:draft').rows[1].text = 'edited during the run';
+    issueProps.get('CLOCK-3').fixBy = '2027-01-05';
+  };
+  await runPersonalDataReport('schedule');
+  assert.equal(db.get('statement:CLOCK:draft').rows[1].text, 'edited during the run');
+  assert.equal(db.get('statement:CLOCK:draft').rows[0].signedBy, CLOSED_ACCOUNT);
+  assert.equal(issueProps.get('CLOCK-3').fixBy, '2027-01-05');
+  assert.equal(issueProps.get('CLOCK-3').confirmedBy, CLOSED_ACCOUNT);
+});
+
+test('report: a published version keeps its sha256 and says when an ID was replaced', async () => {
+  fill();
+  db.get('statement:CLOCK:v0001').sha256 = 'hash-at-publication';
+  answer = [{ accountId: ANA, status: 'closed' }];
+  reportFails = false;
+  await runPersonalDataReport('schedule');
+  const v = db.get('statement:CLOCK:v0001');
+  assert.equal(v.sha256, 'hash-at-publication');
+  assert.equal(v.rows[0].signedBy, CLOSED_ACCOUNT);
+  assert.match(v.personalDataErased.note, /hash at publication/);
+  assert.equal(db.get('statement:CLOCK:draft').personalDataErased, undefined, 'only published versions get the note');
+});
+
+test('report: one failed write does not stop the rest, and the account is reported again next time', async () => {
+  fill();
+  answer = [{ accountId: ANA, status: 'closed' }];
+  reportFails = false;
+  failSet = 'statement:CLOCK:draft';
+  const last = await runPersonalDataReport('schedule');
+  assert.match(last.errors.join(' '), /could not be removed from one stored record/);
+  assert.equal(db.get('statement:CLOCK:draft').rows[0].signedBy, ANA, 'the failed record still holds the ID');
+  assert.equal(db.get('statement:CLOCK:v0001').rows[0].signedBy, CLOSED_ACCOUNT, 'later records were still done');
+  assert.equal(issueProps.get('CLOCK-3').confirmedBy, CLOSED_ACCOUNT, 'issues were still done');
+  assert.ok(db.get('privacy:seen')[ANA], 'the ID is still stored, so it stays on the list to report');
+  assert.equal(db.get('privacy:last').at, last.at, 'the result is saved even after a failure');
+});
+
+test('report: more records than it can read is shown as an error, not hidden', async () => {
+  fill();
+  answer = [];
+  reportFails = false;
+  truncated = true;
+  const last = await runPersonalDataReport('schedule');
+  assert.match(last.errors.join(' '), /more than 20000 records/);
 });

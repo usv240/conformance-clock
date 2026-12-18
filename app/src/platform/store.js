@@ -1,6 +1,6 @@
 /*
  * Forge Key-Value Storage for Conformance Clock. Every key the app uses is built here,
- * so the data model in PLAN.md section 5 has one home in code.
+ * so the whole data model has one home in code: read the `keys` object below to see it.
  */
 import { kvs, WhereConditions } from '@forge/kvs';
 import { DEFAULT_POLICY } from '../domain/policy.js';
@@ -18,7 +18,8 @@ export const keys = {
   health: (p) => `health:${p}`,
   projects: () => 'projects',
   budget: () => 'budget',
-  llmUsage: (day) => `llm-usage:${day}`,
+  llmUsage: (day) => `llm-usage:${day}`, // prefix of one day's call records
+  llmCall: (day) => `llm-usage:${day}:${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 10)}`,
   debate: (issueKey, day) => `debate:${issueKey}:${day}`,
   privacySeen: () => 'privacy:seen', // { accountId: when it was first stored or last changed }
   privacyLast: () => 'privacy:last', // the last personal data report: counts only, no IDs
@@ -43,18 +44,23 @@ export const list = async (prefix, max = 500) => {
   return out.slice(0, max);
 };
 
-/** Every record the app keeps, as { key, value }, up to `max`. Used by the personal data report. */
-export const listAll = async (max = 5000) => {
-  const out = [];
+/**
+ * Every record the app keeps, as { records: [{ key, value }], truncated }.
+ * `skip` is a list of key prefixes to leave out; they do not count toward `max`.
+ * `truncated` is true when there were more than `max` records, so the caller can say so.
+ * Used by the personal data report.
+ */
+export const listAll = async ({ skip = [], max = 20000 } = {}) => {
+  const records = [];
   let cursor;
   do {
     let q = kvs.query().limit(100);
     if (cursor) q = q.cursor(cursor);
     const page = await q.getMany();
-    out.push(...page.results);
+    records.push(...page.results.filter((r) => !skip.some((p) => r.key.startsWith(p))));
     cursor = page.nextCursor;
-  } while (cursor && out.length < max);
-  return out.slice(0, max);
+  } while (cursor && records.length < max);
+  return { records: records.slice(0, max), truncated: Boolean(cursor) || records.length > max };
 };
 
 /** The project's policy, with defaults filled in for anything missing. */
