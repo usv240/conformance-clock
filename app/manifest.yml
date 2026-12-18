@@ -1,0 +1,193 @@
+# Conformance Clock: every accessibility bug gets a fix-by date, and your public
+# statement can't claim more than Jira proves. See ../PLAN.md for the design.
+#
+# Rules the code keeps (and test/safety.test.js checks):
+#   - The app never changes priority, assignee, status or resolution.
+#   - A person confirms every WCAG criterion; code sets every date; the model sets none.
+#   - Every public statement row needs a person's sign-off.
+modules:
+  jira:issuePanel:
+    # Assess one bug: criterion, journey, fix-by date, extension.
+    - key: clock-panel
+      resource: panel
+      resolver:
+        function: fn-resolver
+      render: native
+      title: Conformance Clock
+      icon: https://developer.atlassian.com/platform/forge/images/icons/issue-panel-icon.svg
+  jira:projectPage:
+    # Overview, clock, statement, policy, import, developer API, health.
+    - key: clock-project
+      resource: project
+      resolver:
+        function: fn-resolver
+      render: native
+      title: Conformance Clock
+  jira:customField:
+    # Read-only date the app writes, so JQL, boards and filters can use the fix-by date.
+    - key: clock-fix-by
+      name: "Clock: fix by"
+      description: Fix-by date set by Conformance Clock from the WCAG level and user journey. Written by the app only.
+      type: date
+      readOnly: true
+  jira:entityProperty:
+    # Makes the issue property `clock` searchable, for example: issue.property[clock].state = confirmed
+    - key: clock-index
+      entityType: issue
+      propertyKey: clock
+      values:
+        - path: state
+          type: string
+          searchAlias: clockState
+        - path: criterion
+          type: string
+          searchAlias: clockCriterion
+        - path: level
+          type: string
+          searchAlias: clockLevel
+        - path: journey
+          type: string
+          searchAlias: clockJourney
+        - path: fixBy
+          type: date
+          searchAlias: clockFixBy
+  trigger:
+    # Optional: suggest criteria for a new in-scope bug (off unless a project turns it on).
+    - key: clock-on-create
+      function: fn-on-created
+      events:
+        - avi:jira:created:issue
+      filter:
+        ignoreSelf: true
+    # Re-checks the published statement as soon as a tracked bug is resolved, reopened or relabelled.
+    - key: clock-on-updated
+      function: fn-on-updated
+      events:
+        - avi:jira:updated:issue
+      filter:
+        ignoreSelf: true
+  consumer:
+    # Background work: policy recompute for large backlogs, the measured suggestion run,
+    # and a personal data report started by hand.
+    - key: clock-jobs-consumer
+      queue: clock-jobs
+      function: fn-jobs
+  scheduledTrigger:
+    # Daily reminders and the statement check.
+    - key: clock-daily
+      function: fn-daily
+      interval: day
+    # Weekly personal data report: tells Atlassian which account IDs the app keeps, and
+    # removes the IDs of closed accounts from its storage and issue properties.
+    - key: clock-personal-data
+      function: fn-personal-data
+      interval: week
+  llm:
+    - key: clock-llm
+      model:
+        - claude
+  action:
+    - key: conformance-status
+      name: Conformance status
+      function: fn-conformance-status
+      actionVerb: GET
+      description: Lists open, person-confirmed accessibility failures for a project and journey, with WCAG criterion, fix-by date, overdue count and statement status. Facts only; never blocks.
+      inputs:
+        project:
+          title: Project key
+          type: string
+          required: false
+          description: "The Jira project key, for example CLOCK. Leave empty to use the current project."
+        journey:
+          title: Journey
+          type: string
+          required: false
+          description: "The user journey to check, for example checkout, sign-in or search. Leave empty for all journeys."
+    - key: explain-fix-by
+      name: Explain fix-by date
+      function: fn-explain-fix-by
+      actionVerb: GET
+      description: Explains why an accessibility bug has its fix-by date, from the confirmed WCAG criterion, level, journey, policy days and any extension.
+      inputs:
+        issueKey:
+          title: Issue key
+          type: string
+          required: true
+          description: "The Jira issue key, for example CLOCK-12."
+  rovo:agent:
+    - key: clock-agent
+      name: Conformance Clock
+      description: Answers whether a user journey has open accessibility failures, and why a bug has its fix-by date.
+      prompt: |
+        You help software teams keep accessibility bugs on schedule. Use the Conformance status
+        action to answer questions such as "is checkout clear to ship?" and the Explain fix-by date
+        action to explain a date. Report the facts the actions return: issue keys, WCAG criteria,
+        fix-by dates and overdue counts. Do not invent dates or criteria, do not suggest changing
+        priority, and say plainly when there are no open confirmed failures.
+      conversationStarters:
+        - Is checkout clear to ship?
+        - Which accessibility bugs are overdue?
+        - Is our accessibility statement up to date?
+      actions:
+        - conformance-status
+        - explain-fix-by
+  rovo:mcp:
+    - key: clock-mcp
+      name: Conformance Clock
+      tools:
+        - conformance-status
+        - explain-fix-by
+  webtrigger:
+    # Public, published statement page (HTML or Markdown) and the sample CSV download.
+    - key: clock-public
+      function: fn-public
+      response:
+        type: dynamic
+    # Developer API; needs an x-clock-key header (hashed keys, 60 calls a minute).
+    - key: clock-api
+      function: fn-api
+      response:
+        type: dynamic
+  function:
+    - key: fn-resolver
+      handler: index.handler
+    - key: fn-on-created
+      handler: index.onIssueCreated
+    - key: fn-on-updated
+      handler: index.onIssueUpdated
+    - key: fn-jobs
+      handler: index.jobConsumer
+      timeoutSeconds: 900
+    - key: fn-daily
+      handler: index.dailySweep
+      timeoutSeconds: 900
+    - key: fn-personal-data
+      handler: index.personalDataReport
+      timeoutSeconds: 900
+    - key: fn-conformance-status
+      handler: index.conformanceStatus
+    - key: fn-explain-fix-by
+      handler: index.explainFixByAction
+    - key: fn-public
+      handler: index.publicStatement
+    - key: fn-api
+      handler: index.developerApi
+resources:
+  - key: panel
+    path: src/frontend/panel.jsx
+  - key: project
+    path: src/frontend/project.jsx
+permissions:
+  scopes:
+    - read:jira-work
+    - write:jira-work
+    - read:jira-user
+    - storage:app
+    # The app keeps Atlassian account IDs (who signed, who confirmed), so it reports them.
+    - report:personal-data
+app:
+  runtime:
+    name: nodejs24.x
+    memoryMB: 256
+    architecture: arm64
+  id: ari:cloud:ecosystem::app/862bc5fb-53f8-428d-9796-b31a5c0abf02

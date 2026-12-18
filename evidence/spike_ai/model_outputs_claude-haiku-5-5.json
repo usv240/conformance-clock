@@ -1,0 +1,1871 @@
+[
+ {
+  "id": 1,
+  "suggestions": [
+   {
+    "sc": "1.4.3",
+    "level": "AA",
+    "name": "Contrast (Minimum)",
+    "why": "Element has insufficient color contrast of 2.45 (foreground color: #55a5ff, background color: #fafafb"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"1.4.3\",\"why\":\"Element has insufficient color contrast of 2.45 (foreground color: #55a5ff, background color: #fafafb\"}]}",
+  "usage": {
+   "input_tokens": 1682,
+   "output_tokens": 67,
+   "total_tokens": 1749
+  },
+  "ms": 1336
+ },
+ {
+  "id": 2,
+  "suggestions": [
+   {
+    "sc": "1.1.1",
+    "level": "A",
+    "name": "Non-text Content",
+    "why": "There are images that serve a decorative purpose but are exposed to screen readers."
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"1.1.1\",\"why\":\"There are images that serve a decorative purpose but are exposed to screen readers.\"}]}",
+  "usage": {
+   "input_tokens": 1691,
+   "output_tokens": 227,
+   "total_tokens": 1918
+  },
+  "ms": 2065
+ },
+ {
+  "id": 3,
+  "suggestions": [
+   {
+    "sc": "1.1.1",
+    "level": "A",
+    "name": "Non-text Content",
+    "why": "The NVDA doesn't read \"Facebook/ Twitter/ LinkedIn/ Instagram \" icons name when user try to mouse hover on them"
+   },
+   {
+    "sc": "4.1.2",
+    "level": "A",
+    "name": "Name, Role, Value",
+    "why": "The NVDA doesn't read \"Facebook/ Twitter/ LinkedIn/ Instagram \" icons name"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"1.1.1\",\"why\":\"The NVDA doesn't read \\\"Facebook/ Twitter/ LinkedIn/ Instagram \\\" icons name when user try to mouse hover on them\"},{\"sc\":\"4.1.2\",\"why\":\"The NVDA doesn't read \\\"Facebook/ Twitter/ LinkedIn/ Instagram \\\" icons name\"}]}",
+  "usage": {
+   "input_tokens": 1563,
+   "output_tokens": 379,
+   "total_tokens": 1942
+  },
+  "ms": 2725
+ },
+ {
+  "id": 4,
+  "suggestions": [
+   {
+    "sc": "4.1.3",
+    "level": "AA",
+    "name": "Status Messages",
+    "why": "div that is always updating to contain the current video caption"
+   },
+   {
+    "sc": "1.3.1",
+    "level": "A",
+    "name": "Info and Relationships",
+    "why": "Videojs auto-generates the following div"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"4.1.3\",\"why\":\"div that is always updating to contain the current video caption\"},{\"sc\":\"1.3.1\",\"why\":\"Videojs auto-generates the following div\"}]}",
+  "usage": {
+   "input_tokens": 1333,
+   "output_tokens": 321,
+   "total_tokens": 1654
+  },
+  "ms": 2571
+ },
+ {
+  "id": 5,
+  "suggestions": [
+   {
+    "sc": "1.4.1",
+    "level": "A",
+    "name": "Use of Color",
+    "why": "the current value is only encoded in color"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"1.4.1\",\"why\":\"the current value is only encoded in color\"}]}",
+  "usage": {
+   "input_tokens": 1343,
+   "output_tokens": 463,
+   "total_tokens": 1806
+  },
+  "ms": 2679
+ },
+ {
+  "id": 6,
+  "suggestions": [
+   {
+    "sc": "4.1.2",
+    "level": "A",
+    "name": "Name, Role, Value",
+    "why": "it is announced as part of the accessible name of its associated component"
+   },
+   {
+    "sc": "1.3.1",
+    "level": "A",
+    "name": "Info and Relationships",
+    "why": "the character is announced by assistive technologies when reading through the page"
+   },
+   {
+    "sc": "1.1.1",
+    "level": "A",
+    "name": "Non-text Content",
+    "why": "the label includes a CSS-generated \"bullet\" character"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"4.1.2\",\"why\":\"it is announced as part of the accessible name of its associated component\"},{\"sc\":\"1.3.1\",\"why\":\"the character is announced by assistive technologies when reading through the page\"},{\"sc\":\"1.1.1\",\"why\":\"the label includes a CSS-generated \\\"bullet\\\" character\"}]}",
+  "usage": {
+   "input_tokens": 2039,
+   "output_tokens": 561,
+   "total_tokens": 2600
+  },
+  "ms": 2710
+ },
+ {
+  "id": 7,
+  "suggestions": [
+   {
+    "sc": "2.4.4",
+    "level": "A",
+    "name": "Link Purpose (In Context)",
+    "why": "Using a screen reader this implementation makes the voiceover saying \u00ablink, NN\u00bb"
+   },
+   {
+    "sc": "4.1.2",
+    "level": "A",
+    "name": "Name, Role, Value",
+    "why": "Wide view: \u00ab:person_bald: NN\u00bb (initials)"
+   },
+   {
+    "sc": "1.1.1",
+    "level": "A",
+    "name": "Non-text Content",
+    "why": "Wide view: \u00ab:person_bald: NN\u00bb (initials)"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"2.4.4\",\"why\":\"Using a screen reader this implementation makes the voiceover saying \u00ablink, NN\u00bb\"},{\"sc\":\"4.1.2\",\"why\":\"Wide view: \u00ab:person_bald: NN\u00bb (initials)\"},{\"sc\":\"1.1.1\",\"why\":\"Wide view: \u00ab:person_bald: NN\u00bb (initials)\"}]}",
+  "usage": {
+   "input_tokens": 1343,
+   "output_tokens": 647,
+   "total_tokens": 1990
+  },
+  "ms": 3295
+ },
+ {
+  "id": 8,
+  "suggestions": [
+   {
+    "sc": "2.4.3",
+    "level": "A",
+    "name": "Focus Order",
+    "why": "When the menu is closed (either by selecting an option, or pressing `Esc`), focus is lost and reset to the start of the page."
+   },
+   {
+    "sc": "2.4.7",
+    "level": "AA",
+    "name": "Focus Visible",
+    "why": "focus is lost and reset to the start of the page"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"2.4.3\",\"why\":\"When the menu is closed (either by selecting an option, or pressing `Esc`), focus is lost and reset to the start of the page.\"},{\"sc\":\"2.4.7\",\"why\":\"focus is lost and reset to the start of the page\"}]}",
+  "usage": {
+   "input_tokens": 2105,
+   "output_tokens": 430,
+   "total_tokens": 2535
+  },
+  "ms": 2855
+ },
+ {
+  "id": 9,
+  "suggestions": [
+   {
+    "sc": "1.1.1",
+    "level": "A",
+    "name": "Non-text Content",
+    "why": "Alert Images Lack Alternate Text"
+   },
+   {
+    "sc": "1.4.1",
+    "level": "A",
+    "name": "Use of Color",
+    "why": "The colour of the icon and background of the text"
+   },
+   {
+    "sc": "1.3.1",
+    "level": "A",
+    "name": "Info and Relationships",
+    "why": "how is a blind user to know they're in an alert section"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"1.1.1\",\"why\":\"Alert Images Lack Alternate Text\"},{\"sc\":\"1.4.1\",\"why\":\"The colour of the icon and background of the text\"},{\"sc\":\"1.3.1\",\"why\":\"how is a blind user to know they're in an alert section\"}]}",
+  "usage": {
+   "input_tokens": 1410,
+   "output_tokens": 356,
+   "total_tokens": 1766
+  },
+  "ms": 2084
+ },
+ {
+  "id": 10,
+  "suggestions": [
+   {
+    "sc": "1.4.13",
+    "level": "AA",
+    "name": "Content on Hover or Focus",
+    "why": "this pattern doesn't seem done"
+   },
+   {
+    "sc": "2.1.1",
+    "level": "A",
+    "name": "Keyboard",
+    "why": "tooltip is only available on mouse hover"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"1.4.13\",\"why\":\"this pattern doesn't seem done\"},{\"sc\":\"2.1.1\",\"why\":\"tooltip is only available on mouse hover\"}]}",
+  "usage": {
+   "input_tokens": 1305,
+   "output_tokens": 442,
+   "total_tokens": 1747
+  },
+  "ms": 2337
+ },
+ {
+  "id": 12,
+  "suggestions": [
+   {
+    "sc": "1.3.1",
+    "level": "A",
+    "name": "Info and Relationships",
+    "why": "causes it to be removed from the screen reader cursor navigation flow"
+   },
+   {
+    "sc": "4.1.2",
+    "level": "A",
+    "name": "Name, Role, Value",
+    "why": "Expanding a row causes the \"parent\" row to be removed from cursor navigation flow"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"1.3.1\",\"why\":\"causes it to be removed from the screen reader cursor navigation flow\"},{\"sc\":\"4.1.2\",\"why\":\"Expanding a row causes the \\\"parent\\\" row to be removed from cursor navigation flow\"}]}",
+  "usage": {
+   "input_tokens": 1692,
+   "output_tokens": 364,
+   "total_tokens": 2056
+  },
+  "ms": 2074
+ },
+ {
+  "id": 13,
+  "suggestions": [
+   {
+    "sc": "4.1.2",
+    "level": "A",
+    "name": "Name, Role, Value",
+    "why": "Document has multiple elements referenced with ARIA with the same id attribute"
+   },
+   {
+    "sc": "1.3.1",
+    "level": "A",
+    "name": "Info and Relationships",
+    "why": "Ensures every id attribute value used in ARIA and in labels is unique"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"4.1.2\",\"why\":\"Document has multiple elements referenced with ARIA with the same id attribute\"},{\"sc\":\"1.3.1\",\"why\":\"Ensures every id attribute value used in ARIA and in labels is unique\"}]}",
+  "usage": {
+   "input_tokens": 1515,
+   "output_tokens": 555,
+   "total_tokens": 2070
+  },
+  "ms": 2909
+ },
+ {
+  "id": 14,
+  "suggestions": [
+   {
+    "sc": "1.4.1",
+    "level": "A",
+    "name": "Use of Color",
+    "why": "Fluent links use only color to differentiate links from surrounding text."
+   },
+   {
+    "sc": "1.4.11",
+    "level": "AA",
+    "name": "Non-text Contrast",
+    "why": "Links should have contrast ratio of 3:1 with surrounding text"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"1.4.1\",\"why\":\"Fluent links use only color to differentiate links from surrounding text.\"},{\"sc\":\"1.4.11\",\"why\":\"Links should have contrast ratio of 3:1 with surrounding text\"}]}",
+  "usage": {
+   "input_tokens": 1654,
+   "output_tokens": 434,
+   "total_tokens": 2088
+  },
+  "ms": 2662
+ },
+ {
+  "id": 15,
+  "suggestions": [
+   {
+    "sc": "4.1.1",
+    "level": "A",
+    "name": "Parsing (obsolete in WCAG 2.2)",
+    "why": "there will be duplicate IDs on the page"
+   },
+   {
+    "sc": "1.3.1",
+    "level": "A",
+    "name": "Info and Relationships",
+    "why": "renders the ID as a slugified version of the title"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"4.1.1\",\"why\":\"there will be duplicate IDs on the page\"},{\"sc\":\"1.3.1\",\"why\":\"renders the ID as a slugified version of the title\"}]}",
+  "usage": {
+   "input_tokens": 1650,
+   "output_tokens": 501,
+   "total_tokens": 2151
+  },
+  "ms": 2553
+ },
+ {
+  "id": 16,
+  "suggestions": [
+   {
+    "sc": "4.1.2",
+    "level": "A",
+    "name": "Name, Role, Value",
+    "why": "all icon buttons, or interactive components with no text label, need to have the aria-label"
+   },
+   {
+    "sc": "1.1.1",
+    "level": "A",
+    "name": "Non-text Content",
+    "why": "a button that has no text label but only an icon or graphic"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"4.1.2\",\"why\":\"all icon buttons, or interactive components with no text label, need to have the aria-label\"},{\"sc\":\"1.1.1\",\"why\":\"a button that has no text label but only an icon or graphic\"}]}",
+  "usage": {
+   "input_tokens": 1611,
+   "output_tokens": 334,
+   "total_tokens": 1945
+  },
+  "ms": 2024
+ },
+ {
+  "id": 17,
+  "suggestions": [
+   {
+    "sc": "1.1.1",
+    "level": "A",
+    "name": "Non-text Content",
+    "why": "The Google logo inside the maps embed has no `alt` attribute"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"1.1.1\",\"why\":\"The Google logo inside the maps embed has no `alt` attribute\"}]}",
+  "usage": {
+   "input_tokens": 1384,
+   "output_tokens": 254,
+   "total_tokens": 1638
+  },
+  "ms": 1819
+ },
+ {
+  "id": 18,
+  "suggestions": [
+   {
+    "sc": "1.4.1",
+    "level": "A",
+    "name": "Use of Color",
+    "why": "more than different color to perceive the difference"
+   },
+   {
+    "sc": "1.4.11",
+    "level": "AA",
+    "name": "Non-text Contrast",
+    "why": "This might be text, icons or both."
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"1.4.1\",\"why\":\"more than different color to perceive the difference\"},{\"sc\":\"1.4.11\",\"why\":\"This might be text, icons or both.\"}]}",
+  "usage": {
+   "input_tokens": 1382,
+   "output_tokens": 500,
+   "total_tokens": 1882
+  },
+  "ms": 2679
+ },
+ {
+  "id": 19,
+  "suggestions": [
+   {
+    "sc": "2.1.1",
+    "level": "A",
+    "name": "Keyboard",
+    "why": "cannot select a row with any common key (Space or Enter)"
+   },
+   {
+    "sc": "2.4.3",
+    "level": "A",
+    "name": "Focus Order",
+    "why": "Focus moves to next row (unexpected, but not necessarily a failure)"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"2.1.1\",\"why\":\"cannot select a row with any common key (Space or Enter)\"},{\"sc\":\"2.4.3\",\"why\":\"Focus moves to next row (unexpected, but not necessarily a failure)\"}]}",
+  "usage": {
+   "input_tokens": 1723,
+   "output_tokens": 633,
+   "total_tokens": 2356
+  },
+  "ms": 3087
+ },
+ {
+  "id": 20,
+  "suggestions": [
+   {
+    "sc": "4.1.2",
+    "level": "A",
+    "name": "Name, Role, Value",
+    "why": "the UI isn't announced as a tablist when it receives focus"
+   },
+   {
+    "sc": "2.1.1",
+    "level": "A",
+    "name": "Keyboard",
+    "why": "the inactive tabs are impossible to focus"
+   },
+   {
+    "sc": "1.3.1",
+    "level": "A",
+    "name": "Info and Relationships",
+    "why": "none of the UI is rendered using semantically interactive elements"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"4.1.2\",\"why\":\"the UI isn't announced as a tablist when it receives focus\"},{\"sc\":\"2.1.1\",\"why\":\"the inactive tabs are impossible to focus\"},{\"sc\":\"1.3.1\",\"why\":\"none of the UI is rendered using semantically interactive elements\"}]}",
+  "usage": {
+   "input_tokens": 1611,
+   "output_tokens": 495,
+   "total_tokens": 2106
+  },
+  "ms": 2287
+ },
+ {
+  "id": 21,
+  "suggestions": [
+   {
+    "sc": "2.1.2",
+    "level": "A",
+    "name": "No Keyboard Trap",
+    "why": "you are not able to leave the field of the spinner"
+   },
+   {
+    "sc": "2.1.1",
+    "level": "A",
+    "name": "Keyboard",
+    "why": "If you move through the fields of the Input-Showcase using the tab key"
+   },
+   {
+    "sc": "4.1.2",
+    "level": "A",
+    "name": "Name, Role, Value",
+    "why": "you are not able to leave it by using tab or shift + tab"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"2.1.2\",\"why\":\"you are not able to leave the field of the spinner\"},{\"sc\":\"2.1.1\",\"why\":\"If you move through the fields of the Input-Showcase using the tab key\"},{\"sc\":\"4.1.2\",\"why\":\"you are not able to leave it by using tab or shift + tab\"}]}",
+  "usage": {
+   "input_tokens": 1453,
+   "output_tokens": 206,
+   "total_tokens": 1659
+  },
+  "ms": 1395
+ },
+ {
+  "id": 23,
+  "suggestions": [
+   {
+    "sc": "2.4.7",
+    "level": "AA",
+    "name": "Focus Visible",
+    "why": "there is no visual indication of focus"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"2.4.7\",\"why\":\"there is no visual indication of focus\"}]}",
+  "usage": {
+   "input_tokens": 1519,
+   "output_tokens": 134,
+   "total_tokens": 1653
+  },
+  "ms": 1186
+ },
+ {
+  "id": 24,
+  "suggestions": [
+   {
+    "sc": "4.1.2",
+    "level": "A",
+    "name": "Name, Role, Value",
+    "why": "The screen reader does not announce the open and close state"
+   },
+   {
+    "sc": "1.3.1",
+    "level": "A",
+    "name": "Info and Relationships",
+    "why": "The screen reader must announce the open and close state of the keyboard instruction button."
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"4.1.2\",\"why\":\"The screen reader does not announce the open and close state\"},{\"sc\":\"1.3.1\",\"why\":\"The screen reader must announce the open and close state of the keyboard instruction button.\"}]}",
+  "usage": {
+   "input_tokens": 1459,
+   "output_tokens": 415,
+   "total_tokens": 1874
+  },
+  "ms": 2167
+ },
+ {
+  "id": 25,
+  "suggestions": [
+   {
+    "sc": "2.4.7",
+    "level": "AA",
+    "name": "Focus Visible",
+    "why": "Focus is not visible on some of the interactive controls"
+   },
+   {
+    "sc": "1.4.11",
+    "level": "AA",
+    "name": "Non-text Contrast",
+    "why": "a rectangular border should appear around the control"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"2.4.7\",\"why\":\"Focus is not visible on some of the interactive controls\"},{\"sc\":\"1.4.11\",\"why\":\"a rectangular border should appear around the control\"}]}",
+  "usage": {
+   "input_tokens": 1735,
+   "output_tokens": 374,
+   "total_tokens": 2109
+  },
+  "ms": 1969
+ },
+ {
+  "id": 26,
+  "suggestions": [
+   {
+    "sc": "1.4.4",
+    "level": "AA",
+    "name": "Resize Text",
+    "why": "the text inside Ionic apps is always the same size"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"1.4.4\",\"why\":\"the text inside Ionic apps is always the same size\"}]}",
+  "usage": {
+   "input_tokens": 2240,
+   "output_tokens": 293,
+   "total_tokens": 2533
+  },
+  "ms": 1949
+ },
+ {
+  "id": 28,
+  "suggestions": [
+   {
+    "sc": "1.4.1",
+    "level": "A",
+    "name": "Use of Color",
+    "why": "There is content that uses color alone to visually indicate information."
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"1.4.1\",\"why\":\"There is content that uses color alone to visually indicate information.\"}]}",
+  "usage": {
+   "input_tokens": 1638,
+   "output_tokens": 490,
+   "total_tokens": 2128
+  },
+  "ms": 2772
+ },
+ {
+  "id": 29,
+  "suggestions": [],
+  "raw": "{\"suggestions\":[{\"sc\":\"4.1.3\",\"why\":\"it is important",
+  "usage": {
+   "input_tokens": 2140,
+   "output_tokens": 800,
+   "total_tokens": 2940
+  },
+  "ms": 3890
+ },
+ {
+  "id": 31,
+  "suggestions": [
+   {
+    "sc": "4.1.2",
+    "level": "A",
+    "name": "Name, Role, Value",
+    "why": "The 'back to top' icon in the footer is missing an accessible name. The link is empty."
+   },
+   {
+    "sc": "2.4.4",
+    "level": "A",
+    "name": "Link Purpose (In Context)",
+    "why": "Add hidden text 'back to top' or an aria-label=\"back to top\"."
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"4.1.2\",\"why\":\"The 'back to top' icon in the footer is missing an accessible name. The link is empty.\"},{\"sc\":\"2.4.4\",\"why\":\"Add hidden text 'back to top' or an aria-label=\\\"back to top\\\".\"}]}",
+  "usage": {
+   "input_tokens": 1461,
+   "output_tokens": 232,
+   "total_tokens": 1693
+  },
+  "ms": 1503
+ },
+ {
+  "id": 32,
+  "suggestions": [
+   {
+    "sc": "2.4.3",
+    "level": "A",
+    "name": "Focus Order",
+    "why": "Modalkomponenten setter fokus p\u00e5 modalelementet n\u00e5r det \u00e5pnes istedenfor innholdet"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"2.4.3\",\"why\":\"Modalkomponenten setter fokus p\u00e5 modalelementet n\u00e5r det \u00e5pnes istedenfor innholdet\"}]}",
+  "usage": {
+   "input_tokens": 1803,
+   "output_tokens": 439,
+   "total_tokens": 2242
+  },
+  "ms": 2501
+ },
+ {
+  "id": 33,
+  "suggestions": [
+   {
+    "sc": "4.1.1",
+    "level": "A",
+    "name": "Parsing (obsolete in WCAG 2.2)",
+    "why": "this causes a \"duplicate ID\" violation"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"4.1.1\",\"why\":\"this causes a \\\"duplicate ID\\\" violation\"}]}",
+  "usage": {
+   "input_tokens": 1806,
+   "output_tokens": 445,
+   "total_tokens": 2251
+  },
+  "ms": 2549
+ },
+ {
+  "id": 34,
+  "suggestions": [
+   {
+    "sc": "1.1.1",
+    "level": "A",
+    "name": "Non-text Content",
+    "why": "the icons in the CKEditor disappear after a user applies a custom user style sheet"
+   },
+   {
+    "sc": "1.4.11",
+    "level": "AA",
+    "name": "Non-text Contrast",
+    "why": "the icons for the various editor buttons (e.g. Bold, Italic, Underline, etc.) disappear"
+   },
+   {
+    "sc": "4.1.2",
+    "level": "A",
+    "name": "Name, Role, Value",
+    "why": "the expected result is that icons are replaced with fallback text"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"1.1.1\",\"why\":\"the icons in the CKEditor disappear after a user applies a custom user style sheet\"},{\"sc\":\"1.4.11\",\"why\":\"the icons for the various editor buttons (e.g. Bold, Italic, Underline, etc.) disappear\"},{\"sc\":\"4.1.2\",\"why\":\"the expected result is that icons are replaced with fallback text\"}]}",
+  "usage": {
+   "input_tokens": 1599,
+   "output_tokens": 517,
+   "total_tokens": 2116
+  },
+  "ms": 2937
+ },
+ {
+  "id": 35,
+  "suggestions": [
+   {
+    "sc": "2.4.3",
+    "level": "A",
+    "name": "Focus Order",
+    "why": "Focus is returned to the body tag when the account Popover is closed"
+   },
+   {
+    "sc": "2.4.7",
+    "level": "AA",
+    "name": "Focus Visible",
+    "why": "Verify the body tag has keyboard focus."
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"2.4.3\",\"why\":\"Focus is returned to the body tag when the account Popover is closed\"},{\"sc\":\"2.4.7\",\"why\":\"Verify the body tag has keyboard focus.\"}]}",
+  "usage": {
+   "input_tokens": 1505,
+   "output_tokens": 364,
+   "total_tokens": 1869
+  },
+  "ms": 2155
+ },
+ {
+  "id": 36,
+  "suggestions": [
+   {
+    "sc": "2.2.2",
+    "level": "A",
+    "name": "Pause, Stop, Hide",
+    "why": "If the carousel/gallery must update automatically, we recommend providing a \"Play/Pause\" control that stops the autoplaying behaviour."
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"2.2.2\",\"why\":\"If the carousel/gallery must update automatically, we recommend providing a \\\"Play/Pause\\\" control that stops the autoplaying behaviour.\"}]}",
+  "usage": {
+   "input_tokens": 2226,
+   "output_tokens": 614,
+   "total_tokens": 2840
+  },
+  "ms": 3170
+ },
+ {
+  "id": 37,
+  "suggestions": [],
+  "raw": "{\"suggestions\":[]}",
+  "usage": {
+   "input_tokens": 2268,
+   "output_tokens": 64,
+   "total_tokens": 2332
+  },
+  "ms": 969
+ },
+ {
+  "id": 38,
+  "suggestions": [
+   {
+    "sc": "1.4.3",
+    "level": "AA",
+    "name": "Contrast (Minimum)",
+    "why": "Los botones de la app fallan en contraste por mucho"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"1.4.3\",\"why\":\"Los botones de la app fallan en contraste por mucho\"}]}",
+  "usage": {
+   "input_tokens": 1309,
+   "output_tokens": 195,
+   "total_tokens": 1504
+  },
+  "ms": 1462
+ },
+ {
+  "id": 39,
+  "suggestions": [
+   {
+    "sc": "4.1.2",
+    "level": "A",
+    "name": "Name, Role, Value",
+    "why": "announced as a link rather than a combobox"
+   },
+   {
+    "sc": "1.3.1",
+    "level": "A",
+    "name": "Info and Relationships",
+    "why": "a link which announced as 'Search design system'"
+   },
+   {
+    "sc": "2.4.3",
+    "level": "A",
+    "name": "Focus Order",
+    "why": "I was not able to locate the autocomplete within the tab order"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"4.1.2\",\"why\":\"announced as a link rather than a combobox\"},{\"sc\":\"1.3.1\",\"why\":\"a link which announced as 'Search design system'\"},{\"sc\":\"2.4.3\",\"why\":\"I was not able to locate the autocomplete within the tab order\"}]}",
+  "usage": {
+   "input_tokens": 1627,
+   "output_tokens": 563,
+   "total_tokens": 2190
+  },
+  "ms": 2618
+ },
+ {
+  "id": 40,
+  "suggestions": [
+   {
+    "sc": "1.3.1",
+    "level": "A",
+    "name": "Info and Relationships",
+    "why": "Cards should have a semantically correct header level (or no header level if appropriate)"
+   },
+   {
+    "sc": "4.1.2",
+    "level": "A",
+    "name": "Name, Role, Value",
+    "why": "CTAs in cards should be semantic links styled like buttons"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"1.3.1\",\"why\":\"Cards should have a semantically correct header level (or no header level if appropriate)\"},{\"sc\":\"4.1.2\",\"why\":\"CTAs in cards should be semantic links styled like buttons\"}]}",
+  "usage": {
+   "input_tokens": 1358,
+   "output_tokens": 283,
+   "total_tokens": 1641
+  },
+  "ms": 1775
+ },
+ {
+  "id": 41,
+  "suggestions": [
+   {
+    "sc": "2.4.3",
+    "level": "A",
+    "name": "Focus Order",
+    "why": "Focus is not set explicitly to the correct form field when \"Start here\" was activated"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"2.4.3\",\"why\":\"Focus is not set explicitly to the correct form field when \\\"Start here\\\" was activated\"}]}",
+  "usage": {
+   "input_tokens": 1426,
+   "output_tokens": 362,
+   "total_tokens": 1788
+  },
+  "ms": 2311
+ },
+ {
+  "id": 42,
+  "suggestions": [
+   {
+    "sc": "3.3.1",
+    "level": "A",
+    "name": "Error Identification",
+    "why": "Error messages are not associated with their form fields"
+   },
+   {
+    "sc": "1.3.1",
+    "level": "A",
+    "name": "Info and Relationships",
+    "why": "error messages displayed when a form is sent with incomplete or incorrectly completed fields are not programmatically associated"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"3.3.1\",\"why\":\"Error messages are not associated with their form fields\"},{\"sc\":\"1.3.1\",\"why\":\"error messages displayed when a form is sent with incomplete or incorrectly completed fields are not programmatically associated\"}]}",
+  "usage": {
+   "input_tokens": 1953,
+   "output_tokens": 313,
+   "total_tokens": 2266
+  },
+  "ms": 2116
+ },
+ {
+  "id": 43,
+  "suggestions": [
+   {
+    "sc": "1.4.13",
+    "level": "AA",
+    "name": "Content on Hover or Focus",
+    "why": "tooltip is dismissed when moving the pointer to hover over tooltip content"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"1.4.13\",\"why\":\"tooltip is dismissed when moving the pointer to hover over tooltip content\"}]}",
+  "usage": {
+   "input_tokens": 1873,
+   "output_tokens": 295,
+   "total_tokens": 2168
+  },
+  "ms": 1710
+ },
+ {
+  "id": 44,
+  "suggestions": [
+   {
+    "sc": "2.2.2",
+    "level": "A",
+    "name": "Pause, Stop, Hide",
+    "why": "a user can only pause the slide show by hovering over it"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"2.2.2\",\"why\":\"a user can only pause the slide show by hovering over it\"}]}",
+  "usage": {
+   "input_tokens": 1799,
+   "output_tokens": 653,
+   "total_tokens": 2452
+  },
+  "ms": 3312
+ },
+ {
+  "id": 45,
+  "suggestions": [
+   {
+    "sc": "4.1.2",
+    "level": "A",
+    "name": "Name, Role, Value",
+    "why": "I was unable to swipe to the options once they appeared"
+   },
+   {
+    "sc": "1.3.2",
+    "level": "A",
+    "name": "Meaningful Sequence",
+    "why": "needed to explore by touch to locate the available options"
+   },
+   {
+    "sc": "2.4.3",
+    "level": "A",
+    "name": "Focus Order",
+    "why": "Options cannot be accessed, this was an issue with displayMenu: 'overlay' turned on"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"4.1.2\",\"why\":\"I was unable to swipe to the options once they appeared\"},{\"sc\":\"1.3.2\",\"why\":\"needed to explore by touch to locate the available options\"},{\"sc\":\"2.4.3\",\"why\":\"Options cannot be accessed, this was an issue with displayMenu: 'overlay' turned on\"}]}",
+  "usage": {
+   "input_tokens": 1441,
+   "output_tokens": 488,
+   "total_tokens": 1929
+  },
+  "ms": 2787
+ },
+ {
+  "id": 46,
+  "suggestions": [
+   {
+    "sc": "4.1.2",
+    "level": "A",
+    "name": "Name, Role, Value",
+    "why": "Expose clickable elements in viz as tab elements, where currently active shows as active to screenreaders"
+   },
+   {
+    "sc": "1.1.1",
+    "level": "A",
+    "name": "Non-text Content",
+    "why": "Dashboard view visualization interactive elements do not have descriptions for screen readers."
+   },
+   {
+    "sc": "1.3.1",
+    "level": "A",
+    "name": "Info and Relationships",
+    "why": "Add text description with percentage for example \"16% of reduction potential is covered by heating actions\""
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"4.1.2\",\"why\":\"Expose clickable elements in viz as tab elements, where currently active shows as active to screenreaders\"},{\"sc\":\"1.1.1\",\"why\":\"Dashboard view visualization interactive elements do not have descriptions for screen readers.\"},{\"sc\":\"1.3.1\",\"why\":\"Add text description with percentage for example \\\"16% of reduction potential is covered by heating actions\\\"\"}]}",
+  "usage": {
+   "input_tokens": 1336,
+   "output_tokens": 380,
+   "total_tokens": 1716
+  },
+  "ms": 2014
+ },
+ {
+  "id": 47,
+  "suggestions": [
+   {
+    "sc": "1.3.1",
+    "level": "A",
+    "name": "Info and Relationships",
+    "why": "There are hidden heading elements instead of using/matching the visual titles"
+   },
+   {
+    "sc": "2.4.6",
+    "level": "AA",
+    "name": "Headings and Labels",
+    "why": "This causes screen readers to read out the program names twice."
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"1.3.1\",\"why\":\"There are hidden heading elements instead of using/matching the visual titles\"},{\"sc\":\"2.4.6\",\"why\":\"This causes screen readers to read out the program names twice.\"}]}",
+  "usage": {
+   "input_tokens": 1460,
+   "output_tokens": 417,
+   "total_tokens": 1877
+  },
+  "ms": 2331
+ },
+ {
+  "id": 51,
+  "suggestions": [
+   {
+    "sc": "1.4.12",
+    "level": "AA",
+    "name": "Text Spacing",
+    "why": "line-height must be \"at least 1.5 times the font size\""
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"1.4.12\",\"why\":\"line-height must be \\\"at least 1.5 times the font size\\\"\"}]}",
+  "usage": {
+   "input_tokens": 1316,
+   "output_tokens": 304,
+   "total_tokens": 1620
+  },
+  "ms": 2426
+ },
+ {
+  "id": 52,
+  "suggestions": [
+   {
+    "sc": "1.1.1",
+    "level": "A",
+    "name": "Non-text Content",
+    "why": "The aria-label values for the timeline icons are not context specific."
+   },
+   {
+    "sc": "1.3.2",
+    "level": "A",
+    "name": "Meaningful Sequence",
+    "why": "these icons are read before the textual content that describes them"
+   },
+   {
+    "sc": "1.3.1",
+    "level": "A",
+    "name": "Info and Relationships",
+    "why": "Screen reader users will hear these phrases"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"1.1.1\",\"why\":\"The aria-label values for the timeline icons are not context specific.\"},{\"sc\":\"1.3.2\",\"why\":\"these icons are read before the textual content that describes them\"},{\"sc\":\"1.3.1\",\"why\":\"Screen reader users will hear these phrases\"}]}",
+  "usage": {
+   "input_tokens": 1612,
+   "output_tokens": 546,
+   "total_tokens": 2158
+  },
+  "ms": 2659
+ },
+ {
+  "id": 55,
+  "suggestions": [
+   {
+    "sc": "1.4.13",
+    "level": "AA",
+    "name": "Content on Hover or Focus",
+    "why": "a mechanism to dismiss the additional content without moving pointer hover or keyboard focus"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"1.4.13\",\"why\":\"a mechanism to dismiss the additional content without moving pointer hover or keyboard focus\"}]}",
+  "usage": {
+   "input_tokens": 1703,
+   "output_tokens": 321,
+   "total_tokens": 2024
+  },
+  "ms": 2105
+ },
+ {
+  "id": 57,
+  "suggestions": [
+   {
+    "sc": "4.1.2",
+    "level": "A",
+    "name": "Name, Role, Value",
+    "why": "Ensures buttons have discernible text"
+   },
+   {
+    "sc": "1.1.1",
+    "level": "A",
+    "name": "Non-text Content",
+    "why": "Element does not have inner text that is visible to screen readers"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"4.1.2\",\"why\":\"Ensures buttons have discernible text\"},{\"sc\":\"1.1.1\",\"why\":\"Element does not have inner text that is visible to screen readers\"}]}",
+  "usage": {
+   "input_tokens": 2150,
+   "output_tokens": 330,
+   "total_tokens": 2480
+  },
+  "ms": 2084
+ },
+ {
+  "id": 58,
+  "suggestions": [
+   {
+    "sc": "1.1.1",
+    "level": "A",
+    "name": "Non-text Content",
+    "why": "The external link icon has no text-alternative."
+   },
+   {
+    "sc": "2.4.4",
+    "level": "A",
+    "name": "Link Purpose (In Context)",
+    "why": "a screenreader user cannot know the link is external"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"1.1.1\",\"why\":\"The external link icon has no text-alternative.\"},{\"sc\":\"2.4.4\",\"why\":\"a screenreader user cannot know the link is external\"}]}",
+  "usage": {
+   "input_tokens": 1457,
+   "output_tokens": 411,
+   "total_tokens": 1868
+  },
+  "ms": 2296
+ },
+ {
+  "id": 59,
+  "suggestions": [
+   {
+    "sc": "1.4.13",
+    "level": "AA",
+    "name": "Content on Hover or Focus",
+    "why": "Observe that tooltip does not disappear"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"1.4.13\",\"why\":\"Observe that tooltip does not disappear\"}]}",
+  "usage": {
+   "input_tokens": 1537,
+   "output_tokens": 312,
+   "total_tokens": 1849
+  },
+  "ms": 1872
+ },
+ {
+  "id": 61,
+  "suggestions": [
+   {
+    "sc": "1.4.5",
+    "level": "AA",
+    "name": "Images of Text",
+    "why": "this text is not provided in any other means other than in the image"
+   },
+   {
+    "sc": "1.1.1",
+    "level": "A",
+    "name": "Non-text Content",
+    "why": "alt attribute which does not provide users with the text content"
+   },
+   {
+    "sc": "1.4.4",
+    "level": "AA",
+    "name": "Resize Text",
+    "why": "Some users rely on altering the font, colour and size of text"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"1.4.5\",\"why\":\"this text is not provided in any other means other than in the image\"},{\"sc\":\"1.1.1\",\"why\":\"alt attribute which does not provide users with the text content\"},{\"sc\":\"1.4.4\",\"why\":\"Some users rely on altering the font, colour and size of text\"}]}",
+  "usage": {
+   "input_tokens": 1574,
+   "output_tokens": 586,
+   "total_tokens": 2160
+  },
+  "ms": 2937
+ },
+ {
+  "id": 62,
+  "suggestions": [
+   {
+    "sc": "2.1.1",
+    "level": "A",
+    "name": "Keyboard",
+    "why": "pressing `TAB` in the focused cell does not set keyboard focus on a button"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"2.1.1\",\"why\":\"pressing `TAB` in the focused cell does not set keyboard focus on a button\"}]}",
+  "usage": {
+   "input_tokens": 1764,
+   "output_tokens": 640,
+   "total_tokens": 2404
+  },
+  "ms": 3042
+ },
+ {
+  "id": 64,
+  "suggestions": [
+   {
+    "sc": "2.5.2",
+    "level": "A",
+    "name": "Pointer Cancellation",
+    "why": "Tabs are activated on down-event"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"2.5.2\",\"why\":\"Tabs are activated on down-event\"}]}",
+  "usage": {
+   "input_tokens": 1438,
+   "output_tokens": 228,
+   "total_tokens": 1666
+  },
+  "ms": 1676
+ },
+ {
+  "id": 65,
+  "suggestions": [
+   {
+    "sc": "1.3.1",
+    "level": "A",
+    "name": "Info and Relationships",
+    "why": "The 'aside' landmark had been incorrectly placed within the"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"1.3.1\",\"why\":\"The 'aside' landmark had been incorrectly placed within the\"}]}",
+  "usage": {
+   "input_tokens": 1635,
+   "output_tokens": 350,
+   "total_tokens": 1985
+  },
+  "ms": 2062
+ },
+ {
+  "id": 67,
+  "suggestions": [
+   {
+    "sc": "4.1.2",
+    "level": "A",
+    "name": "Name, Role, Value",
+    "why": "output contains empty hyperlinks"
+   },
+   {
+    "sc": "2.4.4",
+    "level": "A",
+    "name": "Link Purpose (In Context)",
+    "why": "the hyperlink that has become empty"
+   },
+   {
+    "sc": "1.1.1",
+    "level": "A",
+    "name": "Non-text Content",
+    "why": "an article starting with a hyperlinked image"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"4.1.2\",\"why\":\"output contains empty hyperlinks\"},{\"sc\":\"2.4.4\",\"why\":\"the hyperlink that has become empty\"},{\"sc\":\"1.1.1\",\"why\":\"an article starting with a hyperlinked image\"}]}",
+  "usage": {
+   "input_tokens": 1735,
+   "output_tokens": 419,
+   "total_tokens": 2154
+  },
+  "ms": 2282
+ },
+ {
+  "id": 68,
+  "suggestions": [
+   {
+    "sc": "1.4.3",
+    "level": "AA",
+    "name": "Contrast (Minimum)",
+    "why": "which has an insufficient color contrast ratio of 3.42:1"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"1.4.3\",\"why\":\"which has an insufficient color contrast ratio of 3.42:1\"}]}",
+  "usage": {
+   "input_tokens": 1878,
+   "output_tokens": 315,
+   "total_tokens": 2193
+  },
+  "ms": 1784
+ },
+ {
+  "id": 69,
+  "suggestions": [
+   {
+    "sc": "1.4.13",
+    "level": "AA",
+    "name": "Content on Hover or Focus",
+    "why": "Being able to dismiss the tooltip without moving the mouse"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"1.4.13\",\"why\":\"Being able to dismiss the tooltip without moving the mouse\"}]}",
+  "usage": {
+   "input_tokens": 1473,
+   "output_tokens": 529,
+   "total_tokens": 2002
+  },
+  "ms": 2342
+ },
+ {
+  "id": 72,
+  "suggestions": [
+   {
+    "sc": "2.2.2",
+    "level": "A",
+    "name": "Pause, Stop, Hide",
+    "why": "The animation plays constantly and there is no way to stop it"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"2.2.2\",\"why\":\"The animation plays constantly and there is no way to stop it\"}]}",
+  "usage": {
+   "input_tokens": 1469,
+   "output_tokens": 302,
+   "total_tokens": 1771
+  },
+  "ms": 1907
+ },
+ {
+  "id": 73,
+  "suggestions": [
+   {
+    "sc": "1.2.2",
+    "level": "A",
+    "name": "Captions (Prerecorded)",
+    "why": "Provide captions for pre-recorded audio content."
+   },
+   {
+    "sc": "1.2.1",
+    "level": "A",
+    "name": "Audio-only and Video-only (Prerecorded)",
+    "why": "Are we currently generating captions, if an audio file contains speech?"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"1.2.2\",\"why\":\"Provide captions for pre-recorded audio content.\"},{\"sc\":\"1.2.1\",\"why\":\"Are we currently generating captions, if an audio file contains speech?\"}]}",
+  "usage": {
+   "input_tokens": 1552,
+   "output_tokens": 443,
+   "total_tokens": 1995
+  },
+  "ms": 2426
+ },
+ {
+  "id": 74,
+  "suggestions": [
+   {
+    "sc": "1.4.3",
+    "level": "AA",
+    "name": "Contrast (Minimum)",
+    "why": "Footer: * Home **(&ge; 4.5:1 CCR)**"
+   },
+   {
+    "sc": "1.4.11",
+    "level": "AA",
+    "name": "Non-text Contrast",
+    "why": "Computer Science CS233 Fall 2018 **(&ge; 3:1 CCR)**"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"1.4.3\",\"why\":\"Footer: * Home **(&ge; 4.5:1 CCR)**\"},{\"sc\":\"1.4.11\",\"why\":\"Computer Science CS233 Fall 2018 **(&ge; 3:1 CCR)**\"}]}",
+  "usage": {
+   "input_tokens": 1397,
+   "output_tokens": 462,
+   "total_tokens": 1859
+  },
+  "ms": 2497
+ },
+ {
+  "id": 75,
+  "suggestions": [
+   {
+    "sc": "1.4.11",
+    "level": "AA",
+    "name": "Non-text Contrast",
+    "why": "The selected color needs to be lighter in dark theme (currently it's 2.2:1)"
+   },
+   {
+    "sc": "1.4.3",
+    "level": "AA",
+    "name": "Contrast (Minimum)",
+    "why": "Update `ListViewItemBackgroundSelected` to use the new"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"1.4.11\",\"why\":\"The selected color needs to be lighter in dark theme (currently it's 2.2:1)\"},{\"sc\":\"1.4.3\",\"why\":\"Update `ListViewItemBackgroundSelected` to use the new\"}]}",
+  "usage": {
+   "input_tokens": 1596,
+   "output_tokens": 415,
+   "total_tokens": 2011
+  },
+  "ms": 2449
+ },
+ {
+  "id": 76,
+  "suggestions": [
+   {
+    "sc": "2.4.1",
+    "level": "A",
+    "name": "Bypass Blocks",
+    "why": "a skip to main link will be required for mobility AT users"
+   },
+   {
+    "sc": "2.4.3",
+    "level": "A",
+    "name": "Focus Order",
+    "why": "activating the link moves the focus to the main content"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"2.4.1\",\"why\":\"a skip to main link will be required for mobility AT users\"},{\"sc\":\"2.4.3\",\"why\":\"activating the link moves the focus to the main content\"}]}",
+  "usage": {
+   "input_tokens": 1676,
+   "output_tokens": 513,
+   "total_tokens": 2189
+  },
+  "ms": 2715
+ },
+ {
+  "id": 77,
+  "suggestions": [
+   {
+    "sc": "1.4.3",
+    "level": "AA",
+    "name": "Contrast (Minimum)",
+    "why": "Focus state when pressed is unreadable and does not pass contrast min requirements."
+   },
+   {
+    "sc": "2.4.7",
+    "level": "AA",
+    "name": "Focus Visible",
+    "why": "Focus states should be accessible."
+   },
+   {
+    "sc": "1.4.11",
+    "level": "AA",
+    "name": "Non-text Contrast",
+    "why": "To have pressed state still be readable for users"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"1.4.3\",\"why\":\"Focus state when pressed is unreadable and does not pass contrast min requirements.\"},{\"sc\":\"2.4.7\",\"why\":\"Focus states should be accessible.\"},{\"sc\":\"1.4.11\",\"why\":\"To have pressed state still be readable for users\"}]}",
+  "usage": {
+   "input_tokens": 1386,
+   "output_tokens": 353,
+   "total_tokens": 1739
+  },
+  "ms": 1855
+ },
+ {
+  "id": 78,
+  "suggestions": [
+   {
+    "sc": "1.4.3",
+    "level": "AA",
+    "name": "Contrast (Minimum)",
+    "why": "Contrast ratio: 1.61:1"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"1.4.3\",\"why\":\"Contrast ratio: 1.61:1\"}]}",
+  "usage": {
+   "input_tokens": 1423,
+   "output_tokens": 346,
+   "total_tokens": 1769
+  },
+  "ms": 2277
+ },
+ {
+  "id": 79,
+  "suggestions": [
+   {
+    "sc": "1.4.1",
+    "level": "A",
+    "name": "Use of Color",
+    "why": "Only indication that sort is \"on\" is that a portion of sort icon turns blue."
+   },
+   {
+    "sc": "1.4.11",
+    "level": "AA",
+    "name": "Non-text Contrast",
+    "why": "a portion of sort icon turns blue"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"1.4.1\",\"why\":\"Only indication that sort is \\\"on\\\" is that a portion of sort icon turns blue.\"},{\"sc\":\"1.4.11\",\"why\":\"a portion of sort icon turns blue\"}]}",
+  "usage": {
+   "input_tokens": 1410,
+   "output_tokens": 498,
+   "total_tokens": 1908
+  },
+  "ms": 2625
+ },
+ {
+  "id": 80,
+  "suggestions": [
+   {
+    "sc": "1.1.1",
+    "level": "A",
+    "name": "Non-text Content",
+    "why": "use CSS generated content to create and place the caret"
+   },
+   {
+    "sc": "1.4.11",
+    "level": "AA",
+    "name": "Non-text Contrast",
+    "why": "Caret is a rectangle with Windows High Contrast Mode"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"1.1.1\",\"why\":\"use CSS generated content to create and place the caret\"},{\"sc\":\"1.4.11\",\"why\":\"Caret is a rectangle with Windows High Contrast Mode\"}]}",
+  "usage": {
+   "input_tokens": 1349,
+   "output_tokens": 566,
+   "total_tokens": 1915
+  },
+  "ms": 3717
+ },
+ {
+  "id": 81,
+  "suggestions": [
+   {
+    "sc": "1.3.1",
+    "level": "A",
+    "name": "Info and Relationships",
+    "why": "the `<h5>` elements (Filter by Terms, Filter by Subject) aren\u2019t properly nested"
+   },
+   {
+    "sc": "2.4.6",
+    "level": "AA",
+    "name": "Headings and Labels",
+    "why": "these probably shouldn't be headings at all from a semantic standpoint"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"1.3.1\",\"why\":\"the `<h5>` elements (Filter by Terms, Filter by Subject) aren\u2019t properly nested\"},{\"sc\":\"2.4.6\",\"why\":\"these probably shouldn't be headings at all from a semantic standpoint\"}]}",
+  "usage": {
+   "input_tokens": 1330,
+   "output_tokens": 465,
+   "total_tokens": 1795
+  },
+  "ms": 2322
+ },
+ {
+  "id": 82,
+  "suggestions": [
+   {
+    "sc": "2.5.3",
+    "level": "A",
+    "name": "Label in Name",
+    "why": "the accessible name should match (or at least start with) the visible label"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"2.5.3\",\"why\":\"the accessible name should match (or at least start with) the visible label\"}]}",
+  "usage": {
+   "input_tokens": 1482,
+   "output_tokens": 319,
+   "total_tokens": 1801
+  },
+  "ms": 1908
+ },
+ {
+  "id": 83,
+  "suggestions": [
+   {
+    "sc": "1.3.1",
+    "level": "A",
+    "name": "Info and Relationships",
+    "why": "Text formatting such as font size or weight may provide a visual appearance of Headings"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"1.3.1\",\"why\":\"Text formatting such as font size or weight may provide a visual appearance of Headings\"}]}",
+  "usage": {
+   "input_tokens": 1379,
+   "output_tokens": 493,
+   "total_tokens": 1872
+  },
+  "ms": 2662
+ },
+ {
+  "id": 84,
+  "suggestions": [
+   {
+    "sc": "3.2.3",
+    "level": "AA",
+    "name": "Consistent Navigation",
+    "why": "These should still work consistently after reordering the items."
+   },
+   {
+    "sc": "1.3.2",
+    "level": "A",
+    "name": "Meaningful Sequence",
+    "why": "narrow navigation should match wide navigation"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"3.2.3\",\"why\":\"These should still work consistently after reordering the items.\"},{\"sc\":\"1.3.2\",\"why\":\"narrow navigation should match wide navigation\"}]}",
+  "usage": {
+   "input_tokens": 1322,
+   "output_tokens": 403,
+   "total_tokens": 1725
+  },
+  "ms": 2178
+ },
+ {
+  "id": 85,
+  "suggestions": [
+   {
+    "sc": "1.1.1",
+    "level": "A",
+    "name": "Non-text Content",
+    "why": "doesn't provide a text alternative for the waveform component"
+   },
+   {
+    "sc": "4.1.2",
+    "level": "A",
+    "name": "Name, Role, Value",
+    "why": "is it enough to just provide some type of `aria read only` element on the component"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"1.1.1\",\"why\":\"doesn't provide a text alternative for the waveform component\"},{\"sc\":\"4.1.2\",\"why\":\"is it enough to just provide some type of `aria read only` element on the component\"}]}",
+  "usage": {
+   "input_tokens": 1471,
+   "output_tokens": 359,
+   "total_tokens": 1830
+  },
+  "ms": 2005
+ },
+ {
+  "id": 86,
+  "suggestions": [
+   {
+    "sc": "1.3.1",
+    "level": "A",
+    "name": "Info and Relationships",
+    "why": "does not have any children <li>"
+   },
+   {
+    "sc": "4.1.2",
+    "level": "A",
+    "name": "Name, Role, Value",
+    "why": "<ul class=\"dropdown-menu inner show\" role=\"presentation\">"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"1.3.1\",\"why\":\"does not have any children <li>\"},{\"sc\":\"4.1.2\",\"why\":\"<ul class=\\\"dropdown-menu inner show\\\" role=\\\"presentation\\\">\"}]}",
+  "usage": {
+   "input_tokens": 1402,
+   "output_tokens": 437,
+   "total_tokens": 1839
+  },
+  "ms": 2391
+ },
+ {
+  "id": 88,
+  "suggestions": [
+   {
+    "sc": "4.1.2",
+    "level": "A",
+    "name": "Name, Role, Value",
+    "why": "Required ARIA child role not present: doc-endnote"
+   },
+   {
+    "sc": "1.3.1",
+    "level": "A",
+    "name": "Info and Relationships",
+    "why": "<section class=\"footnotes\" role=\"doc-endnotes\">"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"4.1.2\",\"why\":\"Required ARIA child role not present: doc-endnote\"},{\"sc\":\"1.3.1\",\"why\":\"<section class=\\\"footnotes\\\" role=\\\"doc-endnotes\\\">\"}]}",
+  "usage": {
+   "input_tokens": 1408,
+   "output_tokens": 256,
+   "total_tokens": 1664
+  },
+  "ms": 1577
+ },
+ {
+  "id": 89,
+  "suggestions": [
+   {
+    "sc": "4.1.2",
+    "level": "A",
+    "name": "Name, Role, Value",
+    "why": "Thus, it has `role=\"feed\"` but does not have any children"
+   },
+   {
+    "sc": "1.3.1",
+    "level": "A",
+    "name": "Info and Relationships",
+    "why": "Initially, the chat history is empty with no messages."
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"4.1.2\",\"why\":\"Thus, it has `role=\\\"feed\\\"` but does not have any children\"},{\"sc\":\"1.3.1\",\"why\":\"Initially, the chat history is empty with no messages.\"}]}",
+  "usage": {
+   "input_tokens": 1716,
+   "output_tokens": 381,
+   "total_tokens": 2097
+  },
+  "ms": 2160
+ },
+ {
+  "id": 90,
+  "suggestions": [],
+  "raw": "{\"suggestions\":[]}",
+  "usage": {
+   "input_tokens": 1342,
+   "output_tokens": 107,
+   "total_tokens": 1449
+  },
+  "ms": 1055
+ },
+ {
+  "id": 91,
+  "suggestions": [
+   {
+    "sc": "4.1.2",
+    "level": "A",
+    "name": "Name, Role, Value",
+    "why": "The hamburger button has no context on the link to expand the Layer Controls"
+   },
+   {
+    "sc": "2.4.4",
+    "level": "A",
+    "name": "Link Purpose (In Context)",
+    "why": "The hamburger button has no context on the link to expand the Layer Controls"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"4.1.2\",\"why\":\"The hamburger button has no context on the link to expand the Layer Controls\"},{\"sc\":\"2.4.4\",\"why\":\"The hamburger button has no context on the link to expand the Layer Controls\"}]}",
+  "usage": {
+   "input_tokens": 1864,
+   "output_tokens": 404,
+   "total_tokens": 2268
+  },
+  "ms": 2200
+ },
+ {
+  "id": 92,
+  "suggestions": [
+   {
+    "sc": "1.4.1",
+    "level": "A",
+    "name": "Use of Color",
+    "why": "the colour coding of the submissions grid appears all grey to them"
+   },
+   {
+    "sc": "1.4.11",
+    "level": "AA",
+    "name": "Non-text Contrast",
+    "why": "Use colour blind friendly pallette in the submissions grid"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"1.4.1\",\"why\":\"the colour coding of the submissions grid appears all grey to them\"},{\"sc\":\"1.4.11\",\"why\":\"Use colour blind friendly pallette in the submissions grid\"}]}",
+  "usage": {
+   "input_tokens": 1354,
+   "output_tokens": 264,
+   "total_tokens": 1618
+  },
+  "ms": 1935
+ },
+ {
+  "id": 93,
+  "suggestions": [
+   {
+    "sc": "4.1.2",
+    "level": "A",
+    "name": "Name, Role, Value",
+    "why": "you cannot double tap on the arrow in the right corner to close"
+   },
+   {
+    "sc": "2.5.8",
+    "level": "AA",
+    "name": "Target Size (Minimum)",
+    "why": "Tapping near the arrow opens the how it works screens"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"4.1.2\",\"why\":\"you cannot double tap on the arrow in the right corner to close\"},{\"sc\":\"2.5.8\",\"why\":\"Tapping near the arrow opens the how it works screens\"}]}",
+  "usage": {
+   "input_tokens": 1410,
+   "output_tokens": 524,
+   "total_tokens": 1934
+  },
+  "ms": 2819
+ },
+ {
+  "id": 94,
+  "suggestions": [
+   {
+    "sc": "1.3.1",
+    "level": "A",
+    "name": "Info and Relationships",
+    "why": "labels and form elements needs to linked via for and id attributes"
+   },
+   {
+    "sc": "4.1.2",
+    "level": "A",
+    "name": "Name, Role, Value",
+    "why": "labels and form elements needs to linked via for and id attributes"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"1.3.1\",\"why\":\"labels and form elements needs to linked via for and id attributes\"},{\"sc\":\"4.1.2\",\"why\":\"labels and form elements needs to linked via for and id attributes\"}]}",
+  "usage": {
+   "input_tokens": 1310,
+   "output_tokens": 358,
+   "total_tokens": 1668
+  },
+  "ms": 1957
+ },
+ {
+  "id": 96,
+  "suggestions": [
+   {
+    "sc": "1.4.11",
+    "level": "AA",
+    "name": "Non-text Contrast",
+    "why": "outline appearance contrast does not meet WCAG ratio"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"1.4.11\",\"why\":\"outline appearance contrast does not meet WCAG ratio\"}]}",
+  "usage": {
+   "input_tokens": 1313,
+   "output_tokens": 275,
+   "total_tokens": 1588
+  },
+  "ms": 1724
+ },
+ {
+  "id": 97,
+  "suggestions": [
+   {
+    "sc": "4.1.2",
+    "level": "A",
+    "name": "Name, Role, Value",
+    "why": "Assistive technologies will not be able to programmatically identify these grids"
+   },
+   {
+    "sc": "1.3.1",
+    "level": "A",
+    "name": "Info and Relationships",
+    "why": "there is no possibility to edit or provide any aria-label or aria-labelledby"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"4.1.2\",\"why\":\"Assistive technologies will not be able to programmatically identify these grids\"},{\"sc\":\"1.3.1\",\"why\":\"there is no possibility to edit or provide any aria-label or aria-labelledby\"}]}",
+  "usage": {
+   "input_tokens": 1678,
+   "output_tokens": 461,
+   "total_tokens": 2139
+  },
+  "ms": 2094
+ },
+ {
+  "id": 98,
+  "suggestions": [
+   {
+    "sc": "1.3.1",
+    "level": "A",
+    "name": "Info and Relationships",
+    "why": "Currently our `<MissingSkills />` component uses a `<strong>` tag to add emphasis to the title."
+   },
+   {
+    "sc": "2.4.6",
+    "level": "AA",
+    "name": "Headings and Labels",
+    "why": "this should be converted to a heading since the intended use is to organize the structure of the page"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"1.3.1\",\"why\":\"Currently our `<MissingSkills />` component uses a `<strong>` tag to add emphasis to the title.\"},{\"sc\":\"2.4.6\",\"why\":\"this should be converted to a heading since the intended use is to organize the structure of the page\"}]}",
+  "usage": {
+   "input_tokens": 1634,
+   "output_tokens": 449,
+   "total_tokens": 2083
+  },
+  "ms": 2580
+ },
+ {
+  "id": 99,
+  "suggestions": [
+   {
+    "sc": "2.4.3",
+    "level": "A",
+    "name": "Focus Order",
+    "why": "focus remains in the input field"
+   },
+   {
+    "sc": "1.3.2",
+    "level": "A",
+    "name": "Meaningful Sequence",
+    "why": "In order to access the options a user need to press \u201cshift+tab\u201d key multiple times."
+   },
+   {
+    "sc": "4.1.3",
+    "level": "AA",
+    "name": "Status Messages",
+    "why": "Screen reader reads the appearance of the new content but does not read the location"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"2.4.3\",\"why\":\"focus remains in the input field\"},{\"sc\":\"1.3.2\",\"why\":\"In order to access the options a user need to press \u201cshift+tab\u201d key multiple times.\"},{\"sc\":\"4.1.3\",\"why\":\"Screen reader reads the appearance of the new content but does not read the location\"}]}",
+  "usage": {
+   "input_tokens": 1506,
+   "output_tokens": 680,
+   "total_tokens": 2186
+  },
+  "ms": 3362
+ },
+ {
+  "id": 100,
+  "suggestions": [
+   {
+    "sc": "4.1.1",
+    "level": "A",
+    "name": "Parsing (obsolete in WCAG 2.2)",
+    "why": "multiple instances of duplicate IDs"
+   }
+  ],
+  "raw": "{\"suggestions\":[{\"sc\":\"4.1.1\",\"why\":\"multiple instances of duplicate IDs\"}]}",
+  "usage": {
+   "input_tokens": 1469,
+   "output_tokens": 531,
+   "total_tokens": 2000
+  },
+  "ms": 2669
+ }
+]

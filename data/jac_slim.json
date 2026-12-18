@@ -1,0 +1,5105 @@
+[
+{
+"key": "ACCESS-1956",
+"fields": {
+"created": "2024-09-17T03:47:58.000+0000",
+"duedate": null,
+"resolutiondate": "2025-06-17T17:59:16.000+0000",
+"has_word": false
+}
+},
+{
+"key": "ACCESS-2431",
+"fields": {
+"created": "2025-09-16T15:17:17.000+0000",
+"duedate": null,
+"resolutiondate": "2025-09-19T18:56:31.000+0000",
+"has_word": false
+}
+},
+{
+"key": "AI-1315",
+"fields": {
+"created": "2026-03-04T09:38:10.000+0000",
+"duedate": null,
+"resolutiondate": "2026-07-03T04:33:09.000+0000",
+"has_word": true
+}
+},
+{
+"key": "AI-1329",
+"fields": {
+"created": "2026-03-20T05:23:02.000+0000",
+"duedate": null,
+"resolutiondate": "2026-05-12T05:19:46.000+0000",
+"has_word": true
+}
+},
+{
+"key": "AI-1337",
+"fields": {
+"created": "2026-04-27T04:06:14.000+0000",
+"duedate": null,
+"resolutiondate": "2026-04-28T06:26:52.000+0000",
+"has_word": true
+}
+},
+{
+"key": "AI-1353",
+"fields": {
+"created": "2026-07-13T05:11:20.000+0000",
+"duedate": null,
+"resolutiondate": "2026-07-26T21:00:45.000+0000",
+"has_word": true
+}
+},
+{
+"key": "AI-1370",
+"fields": {
+"created": "2026-10-15T10:34:26.000+0000",
+"duedate": null,
+"resolutiondate": "2026-10-29T20:45:20.000+0000",
+"has_word": true
+}
+},
+{
+"key": "ANALYTICS-374",
+"fields": {
+"created": "2025-01-10T06:14:47.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "ANALYTICS-747",
+"fields": {
+"created": "2026-12-03T11:04:24.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "ATLAS-139",
+"fields": {
+"created": "2025-02-05T10:21:58.000+0000",
+"duedate": null,
+"resolutiondate": "2025-02-20T02:27:25.000+0000",
+"has_word": true
+}
+},
+{
+"key": "ATLAS-326",
+"fields": {
+"created": "2026-03-13T06:27:57.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "AUTO-2053",
+"fields": {
+"created": "2025-09-09T12:48:03.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": false
+}
+},
+{
+"key": "AUTO-2327",
+"fields": {
+"created": "2026-04-15T07:28:56.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "AX-218",
+"fields": {
+"created": "2025-02-03T17:48:03.000+0000",
+"duedate": null,
+"resolutiondate": "2025-02-07T01:10:58.000+0000",
+"has_word": true
+}
+},
+{
+"key": "AX-769",
+"fields": {
+"created": "2024-10-16T04:30:44.000+0000",
+"duedate": null,
+"resolutiondate": "2024-10-22T18:50:34.000+0000",
+"has_word": true
+}
+},
+{
+"key": "AX-801",
+"fields": {
+"created": "2024-10-11T07:05:32.000+0000",
+"duedate": null,
+"resolutiondate": "2024-10-22T18:51:34.000+0000",
+"has_word": true
+}
+},
+{
+"key": "AX-804",
+"fields": {
+"created": "2025-03-05T10:13:06.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "AX-825",
+"fields": {
+"created": "2024-10-16T06:56:43.000+0000",
+"duedate": null,
+"resolutiondate": "2024-10-23T15:32:19.000+0000",
+"has_word": true
+}
+},
+{
+"key": "AX-1108",
+"fields": {
+"created": "2024-09-09T21:27:38.000+0000",
+"duedate": null,
+"resolutiondate": "2025-06-17T17:59:17.000+0000",
+"has_word": false
+}
+},
+{
+"key": "AX-1881",
+"fields": {
+"created": "2025-11-07T14:19:25.000+0000",
+"duedate": null,
+"resolutiondate": "2026-02-09T22:38:17.000+0000",
+"has_word": false
+}
+},
+{
+"key": "AX-1892",
+"fields": {
+"created": "2026-02-10T07:45:38.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": false
+}
+},
+{
+"key": "AX-1926",
+"fields": {
+"created": "2026-03-03T05:07:05.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": false
+}
+},
+{
+"key": "AX-2068",
+"fields": {
+"created": "2026-05-27T03:46:28.000+0000",
+"duedate": null,
+"resolutiondate": "2026-06-24T06:48:57.000+0000",
+"has_word": true
+}
+},
+{
+"key": "BAM-26511",
+"fields": {
+"created": "2026-08-21T10:16:09.000+0000",
+"duedate": null,
+"resolutiondate": "2026-09-03T06:18:13.000+0000",
+"has_word": true
+}
+},
+{
+"key": "BCLOUD-23455",
+"fields": {
+"created": "2024-10-23T07:22:25.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "BCLOUD-23628",
+"fields": {
+"created": "2025-03-26T08:02:11.000+0000",
+"duedate": null,
+"resolutiondate": "2025-04-02T23:50:58.000+0000",
+"has_word": true
+}
+},
+{
+"key": "BCLOUD-23629",
+"fields": {
+"created": "2025-03-26T10:22:23.000+0000",
+"duedate": null,
+"resolutiondate": "2025-04-09T18:07:19.000+0000",
+"has_word": true
+}
+},
+{
+"key": "BCLOUD-23632",
+"fields": {
+"created": "2025-03-27T03:51:49.000+0000",
+"duedate": null,
+"resolutiondate": "2026-08-06T17:18:57.000+0000",
+"has_word": true
+}
+},
+{
+"key": "BCLOUD-23633",
+"fields": {
+"created": "2025-03-27T04:12:22.000+0000",
+"duedate": null,
+"resolutiondate": "2025-03-28T14:38:50.000+0000",
+"has_word": true
+}
+},
+{
+"key": "BCLOUD-23775",
+"fields": {
+"created": "2025-06-26T09:08:41.000+0000",
+"duedate": null,
+"resolutiondate": "2025-10-24T15:43:58.000+0000",
+"has_word": true
+}
+},
+{
+"key": "BCLOUD-23987",
+"fields": {
+"created": "2026-01-28T06:25:11.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "BCLOUD-24261",
+"fields": {
+"created": "2026-10-05T10:39:06.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "BCLOUD-24262",
+"fields": {
+"created": "2026-10-06T05:40:59.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "BSERV-19700",
+"fields": {
+"created": "2024-10-23T13:02:21.000+0000",
+"duedate": null,
+"resolutiondate": "2025-04-08T05:27:45.000+0000",
+"has_word": true
+}
+},
+{
+"key": "BSERV-19708",
+"fields": {
+"created": "2024-10-28T05:32:28.000+0000",
+"duedate": null,
+"resolutiondate": "2025-01-15T21:24:30.000+0000",
+"has_word": true
+}
+},
+{
+"key": "BSERV-19709",
+"fields": {
+"created": "2024-10-28T07:31:13.000+0000",
+"duedate": null,
+"resolutiondate": "2026-03-22T21:50:51.000+0000",
+"has_word": true
+}
+},
+{
+"key": "BSERV-19710",
+"fields": {
+"created": "2024-10-28T10:47:47.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "CLOUD-12051",
+"fields": {
+"created": "2024-09-26T11:19:53.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": false
+}
+},
+{
+"key": "CLOUD-12074",
+"fields": {
+"created": "2024-10-10T09:36:20.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": false
+}
+},
+{
+"key": "CLOUD-12342",
+"fields": {
+"created": "2025-04-23T11:42:45.000+0000",
+"duedate": null,
+"resolutiondate": "2025-04-23T15:34:10.000+0000",
+"has_word": false
+}
+},
+{
+"key": "CLOUD-12410",
+"fields": {
+"created": "2025-05-13T10:34:44.000+0000",
+"duedate": null,
+"resolutiondate": "2025-06-09T23:46:22.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CLOUD-12818",
+"fields": {
+"created": "2026-01-19T13:04:47.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": false
+}
+},
+{
+"key": "CLOUD-12887",
+"fields": {
+"created": "2026-03-23T07:02:40.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "CLOUD-12891",
+"fields": {
+"created": "2026-03-31T09:07:22.000+0000",
+"duedate": null,
+"resolutiondate": "2026-06-21T23:52:01.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CLOUD-13034",
+"fields": {
+"created": "2026-09-26T00:04:39.000+0000",
+"duedate": null,
+"resolutiondate": "2026-10-02T02:33:35.000+0000",
+"has_word": false
+}
+},
+{
+"key": "CLOUD-13050",
+"fields": {
+"created": "2026-09-07T13:59:24.000+0000",
+"duedate": "2026-10-05",
+"resolutiondate": "2026-11-16T06:04:21.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-79400",
+"fields": {
+"created": "2024-08-27T08:04:12.000+0000",
+"duedate": null,
+"resolutiondate": "2025-04-29T17:12:17.000+0000",
+"has_word": false
+}
+},
+{
+"key": "CONFCLOUD-79881",
+"fields": {
+"created": "2024-10-22T05:57:40.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": false
+}
+},
+{
+"key": "CONFCLOUD-80088",
+"fields": {
+"created": "2024-11-13T08:08:06.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-80186",
+"fields": {
+"created": "2024-11-25T05:28:41.000+0000",
+"duedate": "2024-12-26",
+"resolutiondate": "2024-12-02T22:33:56.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-80187",
+"fields": {
+"created": "2024-11-25T09:14:08.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-80201",
+"fields": {
+"created": "2024-11-26T09:00:19.000+0000",
+"duedate": "2024-12-24",
+"resolutiondate": "2024-12-17T16:48:16.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-80290",
+"fields": {
+"created": "2024-12-08T06:05:28.000+0000",
+"duedate": "2025-01-05",
+"resolutiondate": "2024-12-26T21:05:47.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-80306",
+"fields": {
+"created": "2024-12-10T06:28:10.000+0000",
+"duedate": "2025-01-07",
+"resolutiondate": "2025-01-07T04:58:08.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-80310",
+"fields": {
+"created": "2024-12-10T11:02:34.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-80322",
+"fields": {
+"created": "2024-12-11T06:46:39.000+0000",
+"duedate": null,
+"resolutiondate": "2024-12-13T22:18:02.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-80325",
+"fields": {
+"created": "2024-12-11T10:04:27.000+0000",
+"duedate": "2025-01-08",
+"resolutiondate": "2024-12-23T18:30:56.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-80363",
+"fields": {
+"created": "2024-12-15T08:38:20.000+0000",
+"duedate": null,
+"resolutiondate": "2026-05-18T18:25:10.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-80381",
+"fields": {
+"created": "2024-12-18T06:20:58.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-80401",
+"fields": {
+"created": "2024-12-20T04:29:50.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-80406",
+"fields": {
+"created": "2024-12-20T10:05:09.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-80414",
+"fields": {
+"created": "2024-12-23T08:46:10.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-80430",
+"fields": {
+"created": "2024-12-26T11:04:02.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-80437",
+"fields": {
+"created": "2024-12-27T09:32:33.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-80446",
+"fields": {
+"created": "2024-12-30T05:23:36.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-80504",
+"fields": {
+"created": "2025-01-09T10:55:11.000+0000",
+"duedate": "2025-02-06",
+"resolutiondate": "2025-05-01T05:11:56.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-80505",
+"fields": {
+"created": "2025-01-09T12:02:31.000+0000",
+"duedate": "2025-02-06",
+"resolutiondate": "2025-01-28T16:18:51.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-80529",
+"fields": {
+"created": "2025-01-13T10:36:48.000+0000",
+"duedate": null,
+"resolutiondate": "2025-01-14T01:51:27.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-80530",
+"fields": {
+"created": "2025-01-13T10:44:39.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-80592",
+"fields": {
+"created": "2025-01-21T14:41:09.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": false
+}
+},
+{
+"key": "CONFCLOUD-80697",
+"fields": {
+"created": "2025-02-02T12:28:50.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-80717",
+"fields": {
+"created": "2025-02-04T04:42:06.000+0000",
+"duedate": "2025-03-04",
+"resolutiondate": "2025-02-13T16:47:28.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-80804",
+"fields": {
+"created": "2025-02-13T06:53:01.000+0000",
+"duedate": "2025-03-21",
+"resolutiondate": "2025-03-22T01:20:01.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-80805",
+"fields": {
+"created": "2025-02-13T07:37:27.000+0000",
+"duedate": null,
+"resolutiondate": "2025-02-21T02:11:01.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-80853",
+"fields": {
+"created": "2025-02-20T09:12:58.000+0000",
+"duedate": "2025-03-27",
+"resolutiondate": "2025-03-26T15:43:04.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-80906",
+"fields": {
+"created": "2025-02-26T09:41:22.000+0000",
+"duedate": "2025-03-26",
+"resolutiondate": "2025-03-05T16:55:07.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-80994",
+"fields": {
+"created": "2025-03-06T10:46:09.000+0000",
+"duedate": "2025-04-03",
+"resolutiondate": "2025-03-30T22:25:38.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-80996",
+"fields": {
+"created": "2025-03-06T11:37:50.000+0000",
+"duedate": "2025-04-03",
+"resolutiondate": "2025-03-28T18:06:20.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-81011",
+"fields": {
+"created": "2025-03-07T09:40:21.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-81047",
+"fields": {
+"created": "2025-03-11T09:43:17.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-81058",
+"fields": {
+"created": "2025-03-12T04:36:29.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-81061",
+"fields": {
+"created": "2025-03-12T10:29:04.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-81106",
+"fields": {
+"created": "2025-03-17T09:16:25.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-81192",
+"fields": {
+"created": "2025-03-25T07:08:36.000+0000",
+"duedate": "2026-10-01",
+"resolutiondate": "2026-09-25T03:56:43.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-81212",
+"fields": {
+"created": "2025-03-26T09:15:28.000+0000",
+"duedate": "2025-04-24",
+"resolutiondate": "2025-04-22T23:48:10.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-81232",
+"fields": {
+"created": "2025-03-27T13:20:47.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": false
+}
+},
+{
+"key": "CONFCLOUD-81363",
+"fields": {
+"created": "2025-04-09T13:03:17.000+0000",
+"duedate": "2025-05-08",
+"resolutiondate": "2025-05-08T23:07:13.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-82049",
+"fields": {
+"created": "2025-06-23T05:27:57.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-82507",
+"fields": {
+"created": "2025-08-12T12:48:25.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-83124",
+"fields": {
+"created": "2025-11-07T11:02:41.000+0000",
+"duedate": "2025-12-05",
+"resolutiondate": "2025-11-20T21:13:48.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-83131",
+"fields": {
+"created": "2025-11-10T06:22:17.000+0000",
+"duedate": "2025-12-08",
+"resolutiondate": "2025-11-24T20:09:03.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-83168",
+"fields": {
+"created": "2025-11-14T09:39:09.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-83242",
+"fields": {
+"created": "2025-11-25T09:43:12.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-83275",
+"fields": {
+"created": "2025-11-28T07:08:56.000+0000",
+"duedate": "2026-02-06",
+"resolutiondate": "2026-02-17T18:11:38.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-83420",
+"fields": {
+"created": "2025-12-23T11:31:34.000+0000",
+"duedate": null,
+"resolutiondate": "2026-03-02T04:18:09.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-83586",
+"fields": {
+"created": "2026-01-27T11:01:48.000+0000",
+"duedate": null,
+"resolutiondate": "2026-09-02T19:31:34.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-83599",
+"fields": {
+"created": "2026-01-28T10:27:33.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-83672",
+"fields": {
+"created": "2026-02-05T06:52:30.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-83685",
+"fields": {
+"created": "2026-02-06T06:21:25.000+0000",
+"duedate": null,
+"resolutiondate": "2026-02-27T19:34:07.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-83738",
+"fields": {
+"created": "2026-02-13T04:55:54.000+0000",
+"duedate": "2026-03-13",
+"resolutiondate": "2026-02-27T16:09:56.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-83740",
+"fields": {
+"created": "2026-02-13T06:55:59.000+0000",
+"duedate": "2026-04-02",
+"resolutiondate": "2026-03-31T01:15:27.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-83752",
+"fields": {
+"created": "2026-02-16T06:50:23.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-83753",
+"fields": {
+"created": "2026-02-16T07:08:05.000+0000",
+"duedate": "2026-03-18",
+"resolutiondate": "2026-03-23T18:10:31.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-83755",
+"fields": {
+"created": "2026-02-16T10:49:49.000+0000",
+"duedate": "2026-03-16",
+"resolutiondate": "2026-03-04T17:36:39.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-83763",
+"fields": {
+"created": "2026-02-17T04:51:31.000+0000",
+"duedate": "2026-03-17",
+"resolutiondate": "2026-02-26T23:47:57.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-83791",
+"fields": {
+"created": "2026-02-19T12:06:32.000+0000",
+"duedate": "2026-03-19",
+"resolutiondate": "2026-03-19T06:05:07.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-83812",
+"fields": {
+"created": "2026-02-23T04:12:27.000+0000",
+"duedate": "2026-03-24",
+"resolutiondate": "2026-04-14T20:53:11.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-83855",
+"fields": {
+"created": "2026-02-27T05:19:25.000+0000",
+"duedate": "2026-04-02",
+"resolutiondate": "2026-03-06T07:01:12.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-83857",
+"fields": {
+"created": "2026-02-27T10:04:40.000+0000",
+"duedate": "2026-04-01",
+"resolutiondate": "2026-03-23T19:27:47.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-83858",
+"fields": {
+"created": "2026-02-27T10:43:04.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-83869",
+"fields": {
+"created": "2026-03-02T06:58:49.000+0000",
+"duedate": "2026-04-02",
+"resolutiondate": "2026-03-16T18:21:54.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-83870",
+"fields": {
+"created": "2026-03-02T07:50:55.000+0000",
+"duedate": "2026-08-14",
+"resolutiondate": "2026-08-13T19:09:40.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-83873",
+"fields": {
+"created": "2026-03-02T09:59:51.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-83912",
+"fields": {
+"created": "2026-03-05T04:55:58.000+0000",
+"duedate": "2026-04-02",
+"resolutiondate": "2026-04-10T05:06:02.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-83942",
+"fields": {
+"created": "2026-03-10T12:28:28.000+0000",
+"duedate": "2026-04-28",
+"resolutiondate": "2026-04-22T00:19:03.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-83951",
+"fields": {
+"created": "2026-03-11T07:02:13.000+0000",
+"duedate": "2026-04-08",
+"resolutiondate": "2026-04-01T20:17:45.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-83957",
+"fields": {
+"created": "2026-03-11T11:35:43.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-83978",
+"fields": {
+"created": "2026-03-13T09:58:31.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-84260",
+"fields": {
+"created": "2026-04-22T05:04:01.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-84583",
+"fields": {
+"created": "2026-06-17T06:54:50.000+0000",
+"duedate": null,
+"resolutiondate": "2026-06-25T16:49:44.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-84585",
+"fields": {
+"created": "2026-06-17T08:23:19.000+0000",
+"duedate": null,
+"resolutiondate": "2026-06-23T06:25:35.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-84586",
+"fields": {
+"created": "2026-06-17T09:33:20.000+0000",
+"duedate": null,
+"resolutiondate": "2026-08-11T20:26:36.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-84622",
+"fields": {
+"created": "2026-06-24T11:14:23.000+0000",
+"duedate": null,
+"resolutiondate": "2026-07-29T16:49:38.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-84627",
+"fields": {
+"created": "2026-06-25T06:37:39.000+0000",
+"duedate": null,
+"resolutiondate": "2026-07-29T16:49:11.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-84629",
+"fields": {
+"created": "2026-06-25T07:23:31.000+0000",
+"duedate": null,
+"resolutiondate": "2026-08-13T16:19:39.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-84739",
+"fields": {
+"created": "2026-07-15T08:26:30.000+0000",
+"duedate": "2026-08-12",
+"resolutiondate": "2026-08-13T16:19:07.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-84817",
+"fields": {
+"created": "2026-07-29T13:09:07.000+0000",
+"duedate": "2026-08-26",
+"resolutiondate": "2026-08-23T22:45:25.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-84849",
+"fields": {
+"created": "2026-08-07T05:39:57.000+0000",
+"duedate": null,
+"resolutiondate": "2026-10-07T21:52:20.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-84915",
+"fields": {
+"created": "2026-08-19T11:22:27.000+0000",
+"duedate": "2026-11-18",
+"resolutiondate": "2026-11-12T18:05:49.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-85025",
+"fields": {
+"created": "2026-09-04T12:17:26.000+0000",
+"duedate": "2026-10-02",
+"resolutiondate": "2026-09-14T15:41:13.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-85026",
+"fields": {
+"created": "2026-09-04T13:06:08.000+0000",
+"duedate": "2026-10-02",
+"resolutiondate": "2026-09-09T18:42:08.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-85032",
+"fields": {
+"created": "2026-09-07T06:35:05.000+0000",
+"duedate": "2026-10-05",
+"resolutiondate": "2026-10-19T19:31:33.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-85033",
+"fields": {
+"created": "2026-09-07T11:34:28.000+0000",
+"duedate": "2026-10-05",
+"resolutiondate": "2026-10-07T17:59:22.000+0000",
+"has_word": false
+}
+},
+{
+"key": "CONFCLOUD-85042",
+"fields": {
+"created": "2026-09-08T09:56:14.000+0000",
+"duedate": "2026-10-06",
+"resolutiondate": "2026-09-08T22:24:15.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-85047",
+"fields": {
+"created": "2026-09-08T13:59:49.000+0000",
+"duedate": "2026-10-06",
+"resolutiondate": "2026-10-08T17:46:21.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-85058",
+"fields": {
+"created": "2026-09-09T10:12:05.000+0000",
+"duedate": "2026-10-07",
+"resolutiondate": "2026-10-08T17:31:43.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-85059",
+"fields": {
+"created": "2026-09-09T10:28:15.000+0000",
+"duedate": "2026-10-07",
+"resolutiondate": "2026-10-14T14:17:08.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-85060",
+"fields": {
+"created": "2026-09-09T11:42:05.000+0000",
+"duedate": "2026-10-07",
+"resolutiondate": "2026-10-05T19:29:04.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-85061",
+"fields": {
+"created": "2026-09-09T13:13:34.000+0000",
+"duedate": "2026-10-07",
+"resolutiondate": "2026-10-14T14:17:13.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-85062",
+"fields": {
+"created": "2026-09-09T14:24:37.000+0000",
+"duedate": "2026-10-07",
+"resolutiondate": "2026-10-12T06:04:45.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-85068",
+"fields": {
+"created": "2026-09-10T06:22:00.000+0000",
+"duedate": "2026-10-08",
+"resolutiondate": "2026-10-22T16:43:48.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-85069",
+"fields": {
+"created": "2026-09-10T06:33:49.000+0000",
+"duedate": "2026-10-08",
+"resolutiondate": "2026-10-05T15:34:22.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-85071",
+"fields": {
+"created": "2026-09-10T08:30:56.000+0000",
+"duedate": "2026-10-08",
+"resolutiondate": "2026-10-09T18:51:43.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-85073",
+"fields": {
+"created": "2026-09-10T12:17:57.000+0000",
+"duedate": "2026-10-09",
+"resolutiondate": "2026-10-19T19:34:06.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-85076",
+"fields": {
+"created": "2026-09-11T04:15:12.000+0000",
+"duedate": "2026-10-09",
+"resolutiondate": "2026-10-19T19:36:16.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-85078",
+"fields": {
+"created": "2026-09-11T07:11:23.000+0000",
+"duedate": "2026-12-31",
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-85080",
+"fields": {
+"created": "2026-09-11T10:16:10.000+0000",
+"duedate": "2026-10-09",
+"resolutiondate": "2026-09-29T07:52:54.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-85166",
+"fields": {
+"created": "2026-09-24T13:05:29.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-85217",
+"fields": {
+"created": "2026-10-05T11:41:07.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": false
+}
+},
+{
+"key": "CONFCLOUD-85224",
+"fields": {
+"created": "2026-10-06T05:21:14.000+0000",
+"duedate": "2026-11-03",
+"resolutiondate": "2026-11-02T18:36:03.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-85227",
+"fields": {
+"created": "2026-10-06T13:18:34.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-85554",
+"fields": {
+"created": "2026-12-03T06:29:14.000+0000",
+"duedate": "2026-12-31",
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-85555",
+"fields": {
+"created": "2026-12-03T07:13:19.000+0000",
+"duedate": "2026-12-31",
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "CONFCLOUD-85567",
+"fields": {
+"created": "2026-12-04T11:42:11.000+0000",
+"duedate": "2027-01-01",
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "CONFSERVER-98280",
+"fields": {
+"created": "2024-10-21T06:32:59.000+0000",
+"duedate": null,
+"resolutiondate": "2025-04-01T09:34:45.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFSERVER-98281",
+"fields": {
+"created": "2024-10-21T11:05:28.000+0000",
+"duedate": "2025-01-22",
+"resolutiondate": "2025-02-04T11:14:36.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFSERVER-98282",
+"fields": {
+"created": "2024-10-21T12:35:43.000+0000",
+"duedate": "2025-01-22",
+"resolutiondate": "2025-02-04T11:14:28.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFSERVER-98303",
+"fields": {
+"created": "2024-10-23T07:59:13.000+0000",
+"duedate": "2025-01-22",
+"resolutiondate": "2025-02-04T11:14:12.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFSERVER-99589",
+"fields": {
+"created": "2025-04-14T05:09:12.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "CONFSERVER-99601",
+"fields": {
+"created": "2025-04-16T10:03:48.000+0000",
+"duedate": "2025-06-16",
+"resolutiondate": "2025-07-01T07:25:58.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFSERVER-99624",
+"fields": {
+"created": "2025-04-24T06:48:27.000+0000",
+"duedate": "2025-06-24",
+"resolutiondate": "2025-07-01T07:25:55.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFSERVER-99625",
+"fields": {
+"created": "2025-04-24T10:30:55.000+0000",
+"duedate": "2025-06-24",
+"resolutiondate": "2025-07-01T07:25:57.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFSERVER-99627",
+"fields": {
+"created": "2025-04-25T04:09:40.000+0000",
+"duedate": "2025-06-25",
+"resolutiondate": "2025-07-01T07:25:55.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFSERVER-99628",
+"fields": {
+"created": "2025-04-25T05:35:42.000+0000",
+"duedate": "2025-06-25",
+"resolutiondate": "2025-07-01T07:25:54.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFSERVER-99629",
+"fields": {
+"created": "2025-04-25T06:31:22.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "CONFSERVER-99637",
+"fields": {
+"created": "2025-04-29T06:58:08.000+0000",
+"duedate": "2025-06-29",
+"resolutiondate": "2025-07-01T07:25:56.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFSERVER-99640",
+"fields": {
+"created": "2025-04-30T06:16:00.000+0000",
+"duedate": "2025-06-30",
+"resolutiondate": "2025-07-01T07:25:55.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFSERVER-99642",
+"fields": {
+"created": "2025-04-30T10:41:16.000+0000",
+"duedate": "2025-06-30",
+"resolutiondate": "2025-07-01T07:25:58.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFSERVER-99655",
+"fields": {
+"created": "2025-05-06T04:45:34.000+0000",
+"duedate": "2025-08-04",
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "CONFSERVER-99745",
+"fields": {
+"created": "2025-05-12T10:15:05.000+0000",
+"duedate": "2025-07-12",
+"resolutiondate": "2025-07-01T07:25:55.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFSERVER-99861",
+"fields": {
+"created": "2025-05-28T14:23:37.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": false
+}
+},
+{
+"key": "CONFSERVER-101469",
+"fields": {
+"created": "2025-11-11T05:38:30.000+0000",
+"duedate": null,
+"resolutiondate": "2026-02-03T08:51:08.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFSERVER-103835",
+"fields": {
+"created": "2026-05-15T12:54:33.000+0000",
+"duedate": null,
+"resolutiondate": "2026-07-09T13:18:35.000+0000",
+"has_word": true
+}
+},
+{
+"key": "CONFSERVER-104486",
+"fields": {
+"created": "2026-09-30T07:20:34.000+0000",
+"duedate": "2026-12-29",
+"resolutiondate": "2026-12-01T12:31:45.000+0000",
+"has_word": false
+}
+},
+{
+"key": "CONFSERVER-104487",
+"fields": {
+"created": "2026-10-01T06:30:22.000+0000",
+"duedate": "2026-12-30",
+"resolutiondate": "2026-12-01T12:31:45.000+0000",
+"has_word": true
+}
+},
+{
+"key": "ECO-596",
+"fields": {
+"created": "2024-12-16T05:42:05.000+0000",
+"duedate": null,
+"resolutiondate": "2026-04-23T20:05:06.000+0000",
+"has_word": true
+}
+},
+{
+"key": "ECO-604",
+"fields": {
+"created": "2024-12-08T06:57:17.000+0000",
+"duedate": null,
+"resolutiondate": "2025-02-06T11:05:29.000+0000",
+"has_word": true
+}
+},
+{
+"key": "ECO-654",
+"fields": {
+"created": "2025-02-05T12:18:08.000+0000",
+"duedate": "2025-03-06",
+"resolutiondate": "2025-02-19T05:11:35.000+0000",
+"has_word": true
+}
+},
+{
+"key": "ECO-1120",
+"fields": {
+"created": "2025-10-28T00:03:06.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": false
+}
+},
+{
+"key": "ECO-1195",
+"fields": {
+"created": "2025-12-11T11:20:27.000+0000",
+"duedate": null,
+"resolutiondate": "2026-01-05T04:35:15.000+0000",
+"has_word": true
+}
+},
+{
+"key": "FORMDC-843",
+"fields": {
+"created": "2025-04-04T06:48:09.000+0000",
+"duedate": null,
+"resolutiondate": "2025-07-12T07:16:33.000+0000",
+"has_word": true
+}
+},
+{
+"key": "FORMDC-844",
+"fields": {
+"created": "2025-04-07T06:12:05.000+0000",
+"duedate": null,
+"resolutiondate": "2025-07-12T07:16:58.000+0000",
+"has_word": true
+}
+},
+{
+"key": "FORMDC-845",
+"fields": {
+"created": "2025-05-21T00:57:49.000+0000",
+"duedate": null,
+"resolutiondate": "2025-07-12T07:16:43.000+0000",
+"has_word": true
+}
+},
+{
+"key": "I18N-4461",
+"fields": {
+"created": "2025-06-02T12:05:13.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "ID-9122",
+"fields": {
+"created": "2025-12-31T04:58:49.000+0000",
+"duedate": null,
+"resolutiondate": "2026-01-21T04:20:42.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JIRAAUTOSERVER-1099",
+"fields": {
+"created": "2025-01-17T16:23:04.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": false
+}
+},
+{
+"key": "JPD-271",
+"fields": {
+"created": "2025-01-10T05:43:24.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JPD-285",
+"fields": {
+"created": "2025-02-24T11:53:08.000+0000",
+"duedate": null,
+"resolutiondate": "2025-07-30T13:16:49.000+0000",
+"has_word": false
+}
+},
+{
+"key": "JPD-321",
+"fields": {
+"created": "2025-04-30T07:21:27.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": false
+}
+},
+{
+"key": "JPD-323",
+"fields": {
+"created": "2025-05-02T13:56:15.000+0000",
+"duedate": null,
+"resolutiondate": "2025-05-09T09:41:02.000+0000",
+"has_word": false
+}
+},
+{
+"key": "JRACLOUD-84629",
+"fields": {
+"created": "2024-09-03T04:38:32.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-84711",
+"fields": {
+"created": "2024-09-12T09:05:31.000+0000",
+"duedate": null,
+"resolutiondate": "2025-05-13T11:10:08.000+0000",
+"has_word": false
+}
+},
+{
+"key": "JRACLOUD-84940",
+"fields": {
+"created": "2024-10-09T10:34:24.000+0000",
+"duedate": null,
+"resolutiondate": "2024-10-17T23:10:55.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-85089",
+"fields": {
+"created": "2024-10-28T17:20:36.000+0000",
+"duedate": null,
+"resolutiondate": "2024-10-30T06:31:45.000+0000",
+"has_word": false
+}
+},
+{
+"key": "JRACLOUD-85092",
+"fields": {
+"created": "2024-10-29T04:45:54.000+0000",
+"duedate": null,
+"resolutiondate": "2024-11-03T22:21:08.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-85157",
+"fields": {
+"created": "2024-11-05T12:01:34.000+0000",
+"duedate": null,
+"resolutiondate": "2024-11-06T05:45:45.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-85163",
+"fields": {
+"created": "2024-11-06T08:33:11.000+0000",
+"duedate": null,
+"resolutiondate": "2025-11-06T05:11:52.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-85165",
+"fields": {
+"created": "2024-11-06T09:29:24.000+0000",
+"duedate": null,
+"resolutiondate": "2024-11-29T08:44:40.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-85168",
+"fields": {
+"created": "2024-11-06T11:08:19.000+0000",
+"duedate": null,
+"resolutiondate": "2024-12-03T21:05:15.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-85169",
+"fields": {
+"created": "2024-11-06T11:22:24.000+0000",
+"duedate": null,
+"resolutiondate": "2024-11-26T10:15:52.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-85171",
+"fields": {
+"created": "2024-11-06T11:45:33.000+0000",
+"duedate": null,
+"resolutiondate": "2025-11-06T05:11:51.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-85187",
+"fields": {
+"created": "2024-11-07T04:57:15.000+0000",
+"duedate": null,
+"resolutiondate": "2024-12-05T02:54:04.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-85188",
+"fields": {
+"created": "2024-11-07T05:26:13.000+0000",
+"duedate": null,
+"resolutiondate": "2024-12-07T14:29:52.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-85268",
+"fields": {
+"created": "2024-11-05T06:53:37.000+0000",
+"duedate": null,
+"resolutiondate": "2025-11-05T05:11:51.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-85269",
+"fields": {
+"created": "2024-11-05T05:11:59.000+0000",
+"duedate": null,
+"resolutiondate": "2025-11-05T05:11:51.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-85330",
+"fields": {
+"created": "2024-11-27T07:25:02.000+0000",
+"duedate": null,
+"resolutiondate": "2025-12-08T05:23:27.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-85363",
+"fields": {
+"created": "2024-12-02T15:19:29.000+0000",
+"duedate": null,
+"resolutiondate": "2025-01-16T07:46:41.000+0000",
+"has_word": false
+}
+},
+{
+"key": "JRACLOUD-85406",
+"fields": {
+"created": "2024-12-04T09:25:05.000+0000",
+"duedate": null,
+"resolutiondate": "2025-12-10T05:23:26.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-85518",
+"fields": {
+"created": "2024-12-18T06:00:30.000+0000",
+"duedate": null,
+"resolutiondate": "2026-01-05T05:38:21.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-85551",
+"fields": {
+"created": "2024-12-09T07:29:35.000+0000",
+"duedate": "2025-02-14",
+"resolutiondate": "2025-02-11T23:11:00.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-87139",
+"fields": {
+"created": "2024-10-22T06:11:05.000+0000",
+"duedate": null,
+"resolutiondate": "2024-12-03T03:50:23.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-90506",
+"fields": {
+"created": "2024-12-03T09:01:00.000+0000",
+"duedate": null,
+"resolutiondate": "2025-12-03T05:21:27.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-91682",
+"fields": {
+"created": "2024-12-13T05:41:24.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-91882",
+"fields": {
+"created": "2025-01-08T04:49:56.000+0000",
+"duedate": null,
+"resolutiondate": "2025-01-09T07:16:06.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-91886",
+"fields": {
+"created": "2024-11-07T10:10:04.000+0000",
+"duedate": null,
+"resolutiondate": "2025-11-10T05:12:57.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-91887",
+"fields": {
+"created": "2024-11-07T06:40:28.000+0000",
+"duedate": null,
+"resolutiondate": "2025-11-10T05:12:57.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-91888",
+"fields": {
+"created": "2025-01-07T11:55:38.000+0000",
+"duedate": null,
+"resolutiondate": "2025-01-08T06:08:54.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-91933",
+"fields": {
+"created": "2025-01-13T10:18:00.000+0000",
+"duedate": null,
+"resolutiondate": "2025-02-11T15:28:14.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-91934",
+"fields": {
+"created": "2025-01-14T04:56:20.000+0000",
+"duedate": null,
+"resolutiondate": "2025-02-05T23:16:51.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-92185",
+"fields": {
+"created": "2025-02-03T11:52:35.000+0000",
+"duedate": null,
+"resolutiondate": "2026-01-12T07:00:07.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-92276",
+"fields": {
+"created": "2025-02-06T01:38:50.000+0000",
+"duedate": null,
+"resolutiondate": "2026-02-18T06:00:56.000+0000",
+"has_word": false
+}
+},
+{
+"key": "JRACLOUD-92285",
+"fields": {
+"created": "2024-12-03T10:12:12.000+0000",
+"duedate": null,
+"resolutiondate": "2024-12-11T10:41:54.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-92545",
+"fields": {
+"created": "2024-12-13T04:26:48.000+0000",
+"duedate": null,
+"resolutiondate": "2025-02-11T09:33:57.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-92546",
+"fields": {
+"created": "2025-01-13T10:26:43.000+0000",
+"duedate": null,
+"resolutiondate": "2026-01-13T05:24:25.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-92975",
+"fields": {
+"created": "2024-12-15T07:52:04.000+0000",
+"duedate": null,
+"resolutiondate": "2025-12-17T05:26:21.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-93141",
+"fields": {
+"created": "2025-02-14T07:00:47.000+0000",
+"duedate": null,
+"resolutiondate": "2025-02-18T00:55:15.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-93280",
+"fields": {
+"created": "2025-02-18T11:10:02.000+0000",
+"duedate": null,
+"resolutiondate": "2025-04-21T06:11:35.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-93357",
+"fields": {
+"created": "2025-02-20T22:33:02.000+0000",
+"duedate": null,
+"resolutiondate": "2025-04-14T05:09:23.000+0000",
+"has_word": false
+}
+},
+{
+"key": "JRACLOUD-93501",
+"fields": {
+"created": "2025-03-05T09:23:16.000+0000",
+"duedate": null,
+"resolutiondate": "2025-03-31T07:30:23.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-93503",
+"fields": {
+"created": "2025-03-05T10:10:00.000+0000",
+"duedate": null,
+"resolutiondate": "2025-04-02T12:57:06.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-93644",
+"fields": {
+"created": "2025-03-14T13:30:42.000+0000",
+"duedate": null,
+"resolutiondate": "2025-12-08T23:27:35.000+0000",
+"has_word": false
+}
+},
+{
+"key": "JRACLOUD-93813",
+"fields": {
+"created": "2025-03-27T05:54:14.000+0000",
+"duedate": null,
+"resolutiondate": "2025-05-13T05:11:29.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-94047",
+"fields": {
+"created": "2025-04-11T05:48:12.000+0000",
+"duedate": null,
+"resolutiondate": "2025-05-14T07:10:47.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-94174",
+"fields": {
+"created": "2025-04-22T05:06:14.000+0000",
+"duedate": null,
+"resolutiondate": "2025-05-01T05:32:56.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-94178",
+"fields": {
+"created": "2025-04-22T10:27:17.000+0000",
+"duedate": null,
+"resolutiondate": "2025-05-01T05:30:31.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-94456",
+"fields": {
+"created": "2025-05-09T10:40:52.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": false
+}
+},
+{
+"key": "JRACLOUD-94480",
+"fields": {
+"created": "2025-05-09T07:38:36.000+0000",
+"duedate": null,
+"resolutiondate": "2025-05-27T09:13:28.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-94744",
+"fields": {
+"created": "2024-09-03T09:37:42.000+0000",
+"duedate": null,
+"resolutiondate": "2025-09-03T04:44:48.000+0000",
+"has_word": false
+}
+},
+{
+"key": "JRACLOUD-94851",
+"fields": {
+"created": "2025-02-03T13:14:58.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": false
+}
+},
+{
+"key": "JRACLOUD-94901",
+"fields": {
+"created": "2025-06-10T06:12:05.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-94974",
+"fields": {
+"created": "2025-06-12T10:38:55.000+0000",
+"duedate": null,
+"resolutiondate": "2025-12-22T05:06:24.000+0000",
+"has_word": false
+}
+},
+{
+"key": "JRACLOUD-95034",
+"fields": {
+"created": "2025-06-16T06:29:59.000+0000",
+"duedate": null,
+"resolutiondate": "2025-06-17T08:34:40.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-95056",
+"fields": {
+"created": "2025-06-18T08:23:52.000+0000",
+"duedate": null,
+"resolutiondate": "2026-10-26T04:45:05.000+0000",
+"has_word": false
+}
+},
+{
+"key": "JRACLOUD-95419",
+"fields": {
+"created": "2025-07-16T07:54:15.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": false
+}
+},
+{
+"key": "JRACLOUD-95569",
+"fields": {
+"created": "2025-07-29T10:29:51.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-95648",
+"fields": {
+"created": "2025-08-05T11:13:53.000+0000",
+"duedate": null,
+"resolutiondate": "2025-10-27T02:20:08.000+0000",
+"has_word": false
+}
+},
+{
+"key": "JRACLOUD-95817",
+"fields": {
+"created": "2025-08-20T09:47:16.000+0000",
+"duedate": null,
+"resolutiondate": "2025-09-05T12:23:06.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-95958",
+"fields": {
+"created": "2025-09-03T06:52:18.000+0000",
+"duedate": null,
+"resolutiondate": "2025-09-25T23:33:22.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-96071",
+"fields": {
+"created": "2025-09-15T06:47:07.000+0000",
+"duedate": "2025-10-31",
+"resolutiondate": "2025-10-27T07:06:56.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-96537",
+"fields": {
+"created": "2025-10-29T10:22:56.000+0000",
+"duedate": null,
+"resolutiondate": "2026-11-13T00:41:16.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-96598",
+"fields": {
+"created": "2025-11-06T05:22:01.000+0000",
+"duedate": null,
+"resolutiondate": "2025-12-01T01:44:17.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-96813",
+"fields": {
+"created": "2025-11-26T09:34:44.000+0000",
+"duedate": null,
+"resolutiondate": "2025-12-12T10:56:15.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-97097",
+"fields": {
+"created": "2025-12-29T11:02:40.000+0000",
+"duedate": null,
+"resolutiondate": "2026-01-07T06:42:55.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-97138",
+"fields": {
+"created": "2026-01-07T09:53:31.000+0000",
+"duedate": null,
+"resolutiondate": "2026-01-07T23:19:12.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-97203",
+"fields": {
+"created": "2025-12-12T08:43:48.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-97739",
+"fields": {
+"created": "2026-03-10T08:06:47.000+0000",
+"duedate": null,
+"resolutiondate": "2026-04-22T06:41:42.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-97740",
+"fields": {
+"created": "2026-03-10T09:49:00.000+0000",
+"duedate": null,
+"resolutiondate": "2026-04-02T01:17:14.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-97752",
+"fields": {
+"created": "2026-03-11T03:47:24.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-97766",
+"fields": {
+"created": "2026-03-10T04:40:23.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-97777",
+"fields": {
+"created": "2026-03-12T11:49:26.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-97839",
+"fields": {
+"created": "2026-03-18T12:29:28.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-97864",
+"fields": {
+"created": "2026-03-20T06:31:13.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-97870",
+"fields": {
+"created": "2026-03-20T10:20:18.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-97876",
+"fields": {
+"created": "2026-03-23T03:58:44.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-97877",
+"fields": {
+"created": "2026-03-23T06:30:11.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-97882",
+"fields": {
+"created": "2026-03-23T08:20:52.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-97885",
+"fields": {
+"created": "2026-03-23T10:45:16.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-97886",
+"fields": {
+"created": "2026-03-23T10:45:59.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-97899",
+"fields": {
+"created": "2026-03-24T11:42:45.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-97910",
+"fields": {
+"created": "2026-03-20T12:28:27.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-97916",
+"fields": {
+"created": "2026-03-25T06:49:48.000+0000",
+"duedate": "2026-06-30",
+"resolutiondate": "2026-06-30T06:22:57.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-97920",
+"fields": {
+"created": "2026-03-25T11:47:13.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-97923",
+"fields": {
+"created": "2026-03-25T12:52:23.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-97937",
+"fields": {
+"created": "2026-03-26T09:38:19.000+0000",
+"duedate": null,
+"resolutiondate": "2026-05-18T03:56:04.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-97938",
+"fields": {
+"created": "2026-03-26T10:55:44.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-97948",
+"fields": {
+"created": "2026-03-20T05:00:41.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-97949",
+"fields": {
+"created": "2026-03-27T06:19:59.000+0000",
+"duedate": null,
+"resolutiondate": "2026-08-09T23:19:01.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-98018",
+"fields": {
+"created": "2026-04-07T04:57:01.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-98019",
+"fields": {
+"created": "2026-04-07T07:13:24.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-98021",
+"fields": {
+"created": "2026-04-07T10:01:54.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-98071",
+"fields": {
+"created": "2026-04-15T04:12:11.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-98085",
+"fields": {
+"created": "2026-04-16T07:06:56.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-98132",
+"fields": {
+"created": "2026-03-19T09:31:57.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-98193",
+"fields": {
+"created": "2026-04-28T07:15:59.000+0000",
+"duedate": null,
+"resolutiondate": "2026-05-21T17:00:41.000+0000",
+"has_word": false
+}
+},
+{
+"key": "JRACLOUD-98285",
+"fields": {
+"created": "2026-05-07T11:25:33.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-98293",
+"fields": {
+"created": "2026-05-08T08:03:03.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-98297",
+"fields": {
+"created": "2026-05-08T12:12:18.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-98329",
+"fields": {
+"created": "2026-05-14T04:03:52.000+0000",
+"duedate": "2026-06-30",
+"resolutiondate": "2026-06-29T06:35:38.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-98330",
+"fields": {
+"created": "2026-05-14T11:18:15.000+0000",
+"duedate": null,
+"resolutiondate": "2026-05-26T06:45:26.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-98339",
+"fields": {
+"created": "2026-05-15T04:32:11.000+0000",
+"duedate": null,
+"resolutiondate": "2026-06-09T23:34:24.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-98380",
+"fields": {
+"created": "2026-05-21T09:25:11.000+0000",
+"duedate": "2026-06-30",
+"resolutiondate": "2026-06-29T05:37:49.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-98384",
+"fields": {
+"created": "2026-05-21T12:09:04.000+0000",
+"duedate": "2026-06-30",
+"resolutiondate": "2026-06-26T10:48:32.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-98403",
+"fields": {
+"created": "2026-05-26T07:40:29.000+0000",
+"duedate": null,
+"resolutiondate": "2026-06-23T01:32:20.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-98414",
+"fields": {
+"created": "2026-05-27T09:08:07.000+0000",
+"duedate": null,
+"resolutiondate": "2026-07-08T14:42:34.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-98425",
+"fields": {
+"created": "2026-05-28T03:54:53.000+0000",
+"duedate": null,
+"resolutiondate": "2026-06-22T04:33:59.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-98426",
+"fields": {
+"created": "2026-05-28T05:44:17.000+0000",
+"duedate": null,
+"resolutiondate": "2026-06-24T10:23:51.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-98428",
+"fields": {
+"created": "2026-05-28T06:55:55.000+0000",
+"duedate": null,
+"resolutiondate": "2026-06-19T00:18:48.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-98441",
+"fields": {
+"created": "2026-05-29T05:09:45.000+0000",
+"duedate": null,
+"resolutiondate": "2026-06-02T00:09:55.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-98445",
+"fields": {
+"created": "2026-05-29T06:55:39.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-98448",
+"fields": {
+"created": "2026-05-29T12:49:05.000+0000",
+"duedate": null,
+"resolutiondate": "2026-06-23T01:35:00.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-98453",
+"fields": {
+"created": "2026-06-01T06:21:27.000+0000",
+"duedate": null,
+"resolutiondate": "2026-06-28T09:33:52.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-98515",
+"fields": {
+"created": "2026-06-05T11:27:39.000+0000",
+"duedate": null,
+"resolutiondate": "2026-06-23T01:35:36.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-98541",
+"fields": {
+"created": "2026-06-09T05:15:02.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-98543",
+"fields": {
+"created": "2026-06-09T07:47:31.000+0000",
+"duedate": null,
+"resolutiondate": "2026-10-26T23:03:19.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-98554",
+"fields": {
+"created": "2026-06-10T11:28:40.000+0000",
+"duedate": null,
+"resolutiondate": "2026-07-12T23:12:05.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-98571",
+"fields": {
+"created": "2026-06-11T10:15:15.000+0000",
+"duedate": null,
+"resolutiondate": "2026-06-29T03:43:55.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-98574",
+"fields": {
+"created": "2026-06-11T11:17:00.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-98575",
+"fields": {
+"created": "2026-06-11T12:18:45.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-98580",
+"fields": {
+"created": "2026-06-12T04:13:58.000+0000",
+"duedate": null,
+"resolutiondate": "2026-07-08T03:48:12.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-98581",
+"fields": {
+"created": "2026-06-12T07:15:49.000+0000",
+"duedate": null,
+"resolutiondate": "2026-07-13T07:43:51.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-98594",
+"fields": {
+"created": "2026-06-15T12:25:04.000+0000",
+"duedate": "2026-08-07",
+"resolutiondate": "2026-07-27T23:11:58.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-98614",
+"fields": {
+"created": "2026-06-17T05:41:17.000+0000",
+"duedate": null,
+"resolutiondate": "2026-07-02T04:58:02.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-98775",
+"fields": {
+"created": "2026-07-06T09:40:31.000+0000",
+"duedate": null,
+"resolutiondate": "2026-07-15T04:31:38.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-98852",
+"fields": {
+"created": "2026-07-14T04:49:00.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-98881",
+"fields": {
+"created": "2026-07-16T04:51:56.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-98963",
+"fields": {
+"created": "2026-07-23T17:25:26.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": false
+}
+},
+{
+"key": "JRACLOUD-99154",
+"fields": {
+"created": "2026-08-11T11:23:23.000+0000",
+"duedate": null,
+"resolutiondate": "2026-09-07T06:07:39.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-99229",
+"fields": {
+"created": "2026-08-19T09:33:34.000+0000",
+"duedate": null,
+"resolutiondate": "2026-09-07T11:00:42.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-99345",
+"fields": {
+"created": "2026-08-28T11:00:45.000+0000",
+"duedate": null,
+"resolutiondate": "2026-09-28T04:08:25.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-99544",
+"fields": {
+"created": "2026-09-17T05:46:59.000+0000",
+"duedate": null,
+"resolutiondate": "2026-10-15T03:48:50.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-99648",
+"fields": {
+"created": "2026-09-28T06:38:20.000+0000",
+"duedate": null,
+"resolutiondate": "2026-10-26T05:46:48.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-99650",
+"fields": {
+"created": "2026-09-28T07:19:55.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-99652",
+"fields": {
+"created": "2026-09-28T07:39:16.000+0000",
+"duedate": null,
+"resolutiondate": "2026-10-26T06:31:34.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-99653",
+"fields": {
+"created": "2026-09-28T08:26:49.000+0000",
+"duedate": "2026-10-26",
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-99655",
+"fields": {
+"created": "2026-09-28T10:29:36.000+0000",
+"duedate": null,
+"resolutiondate": "2026-10-25T17:35:46.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-99659",
+"fields": {
+"created": "2026-09-28T12:15:35.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-99669",
+"fields": {
+"created": "2026-09-29T07:13:24.000+0000",
+"duedate": null,
+"resolutiondate": "2026-10-26T06:33:21.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-99670",
+"fields": {
+"created": "2026-09-29T07:54:36.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-99672",
+"fields": {
+"created": "2026-09-29T08:31:34.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-99676",
+"fields": {
+"created": "2026-09-29T11:38:40.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-99726",
+"fields": {
+"created": "2026-10-06T06:09:53.000+0000",
+"duedate": null,
+"resolutiondate": "2026-10-08T10:46:20.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-99858",
+"fields": {
+"created": "2026-10-16T10:14:42.000+0000",
+"duedate": null,
+"resolutiondate": "2026-11-12T05:46:39.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-99870",
+"fields": {
+"created": "2026-10-19T08:02:45.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-99904",
+"fields": {
+"created": "2026-10-21T07:21:27.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-99983",
+"fields": {
+"created": "2026-10-22T11:49:52.000+0000",
+"duedate": null,
+"resolutiondate": "2026-11-03T10:07:16.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-100194",
+"fields": {
+"created": "2026-11-25T05:45:34.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-100199",
+"fields": {
+"created": "2026-11-25T07:49:26.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-100202",
+"fields": {
+"created": "2026-11-25T13:43:49.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-100203",
+"fields": {
+"created": "2026-11-25T14:05:15.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-100213",
+"fields": {
+"created": "2026-11-26T05:45:43.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-100214",
+"fields": {
+"created": "2026-11-26T06:51:37.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-100220",
+"fields": {
+"created": "2026-11-26T10:22:07.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-100240",
+"fields": {
+"created": "2026-11-30T06:05:49.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-100242",
+"fields": {
+"created": "2026-11-30T12:13:16.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRACLOUD-100268",
+"fields": {
+"created": "2026-12-01T11:57:02.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRASERVER-78129",
+"fields": {
+"created": "2024-10-10T15:13:53.000+0000",
+"duedate": null,
+"resolutiondate": "2024-12-20T08:51:02.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRASERVER-78132",
+"fields": {
+"created": "2024-10-11T10:20:37.000+0000",
+"duedate": null,
+"resolutiondate": "2024-12-20T08:51:02.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRASERVER-78136",
+"fields": {
+"created": "2024-10-14T10:01:08.000+0000",
+"duedate": null,
+"resolutiondate": "2025-02-07T11:26:20.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRASERVER-78137",
+"fields": {
+"created": "2024-10-14T12:03:26.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRASERVER-78145",
+"fields": {
+"created": "2024-10-18T07:28:10.000+0000",
+"duedate": null,
+"resolutiondate": "2024-10-22T08:37:28.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRASERVER-78161",
+"fields": {
+"created": "2024-10-24T10:04:29.000+0000",
+"duedate": null,
+"resolutiondate": "2025-01-22T11:09:24.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRASERVER-78168",
+"fields": {
+"created": "2024-10-25T04:35:30.000+0000",
+"duedate": null,
+"resolutiondate": "2024-11-07T11:07:03.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRASERVER-78195",
+"fields": {
+"created": "2024-10-04T05:42:58.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRASERVER-78210",
+"fields": {
+"created": "2024-11-11T06:56:00.000+0000",
+"duedate": null,
+"resolutiondate": "2025-01-08T10:16:08.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRASERVER-78211",
+"fields": {
+"created": "2024-11-11T10:57:09.000+0000",
+"duedate": null,
+"resolutiondate": "2025-02-12T12:31:45.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRASERVER-78219",
+"fields": {
+"created": "2024-11-13T10:09:50.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRASERVER-78230",
+"fields": {
+"created": "2024-11-19T05:14:21.000+0000",
+"duedate": null,
+"resolutiondate": "2024-11-19T09:55:04.000+0000",
+"has_word": false
+}
+},
+{
+"key": "JRASERVER-78245",
+"fields": {
+"created": "2024-11-22T06:42:33.000+0000",
+"duedate": null,
+"resolutiondate": "2025-01-22T11:09:23.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRASERVER-78251",
+"fields": {
+"created": "2024-10-21T07:49:21.000+0000",
+"duedate": null,
+"resolutiondate": "2025-08-14T14:37:32.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRASERVER-78252",
+"fields": {
+"created": "2024-11-25T05:59:16.000+0000",
+"duedate": null,
+"resolutiondate": "2025-01-22T11:09:23.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRASERVER-78333",
+"fields": {
+"created": "2024-12-12T04:59:01.000+0000",
+"duedate": null,
+"resolutiondate": "2024-12-17T09:33:30.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRASERVER-78640",
+"fields": {
+"created": "2025-02-26T11:07:14.000+0000",
+"duedate": null,
+"resolutiondate": "2025-03-30T20:41:16.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRASERVER-78642",
+"fields": {
+"created": "2025-02-27T09:32:16.000+0000",
+"duedate": null,
+"resolutiondate": "2025-04-01T10:15:31.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRASERVER-78652",
+"fields": {
+"created": "2025-03-04T05:49:24.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRASERVER-78711",
+"fields": {
+"created": "2025-03-28T05:23:35.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRASERVER-78811",
+"fields": {
+"created": "2025-05-15T11:16:07.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRASERVER-78828",
+"fields": {
+"created": "2025-05-22T05:37:44.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRASERVER-78830",
+"fields": {
+"created": "2025-05-22T09:49:44.000+0000",
+"duedate": null,
+"resolutiondate": "2025-07-21T17:28:32.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRASERVER-78832",
+"fields": {
+"created": "2025-05-23T06:02:21.000+0000",
+"duedate": null,
+"resolutiondate": "2025-08-06T11:20:35.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRASERVER-78841",
+"fields": {
+"created": "2025-05-28T09:23:27.000+0000",
+"duedate": null,
+"resolutiondate": "2025-06-30T10:52:34.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRASERVER-78846",
+"fields": {
+"created": "2025-05-30T05:05:06.000+0000",
+"duedate": null,
+"resolutiondate": "2025-07-23T12:18:55.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRASERVER-78847",
+"fields": {
+"created": "2025-05-30T08:53:09.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRASERVER-78860",
+"fields": {
+"created": "2025-06-06T09:22:59.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRASERVER-79061",
+"fields": {
+"created": "2025-09-01T10:19:24.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRASERVER-79074",
+"fields": {
+"created": "2025-09-08T11:26:56.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRASERVER-79076",
+"fields": {
+"created": "2025-09-09T04:15:21.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRASERVER-79083",
+"fields": {
+"created": "2025-09-10T09:22:17.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRASERVER-79286",
+"fields": {
+"created": "2026-02-05T05:05:33.000+0000",
+"duedate": null,
+"resolutiondate": "2026-03-04T10:09:04.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRASERVER-79428",
+"fields": {
+"created": "2026-06-04T04:11:26.000+0000",
+"duedate": null,
+"resolutiondate": "2026-07-07T10:38:55.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRASERVER-79435",
+"fields": {
+"created": "2026-06-23T08:20:32.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JRASERVER-79436",
+"fields": {
+"created": "2026-06-24T04:39:56.000+0000",
+"duedate": null,
+"resolutiondate": "2026-08-04T11:37:29.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRASERVER-79439",
+"fields": {
+"created": "2026-06-25T04:10:11.000+0000",
+"duedate": null,
+"resolutiondate": "2026-08-04T11:37:29.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRASERVER-79443",
+"fields": {
+"created": "2026-06-30T09:36:17.000+0000",
+"duedate": null,
+"resolutiondate": "2026-08-04T11:37:28.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRASERVER-79446",
+"fields": {
+"created": "2026-07-01T05:00:22.000+0000",
+"duedate": null,
+"resolutiondate": "2026-08-04T11:37:28.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JRASERVER-79579",
+"fields": {
+"created": "2026-10-29T14:13:41.000+0000",
+"duedate": null,
+"resolutiondate": "2026-11-10T06:38:49.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-15258",
+"fields": {
+"created": "2024-11-05T09:34:05.000+0000",
+"duedate": null,
+"resolutiondate": "2024-11-06T22:18:35.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-15259",
+"fields": {
+"created": "2024-11-05T10:54:46.000+0000",
+"duedate": null,
+"resolutiondate": "2024-11-26T06:06:10.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-15260",
+"fields": {
+"created": "2024-11-05T11:54:04.000+0000",
+"duedate": null,
+"resolutiondate": "2026-01-01T11:59:19.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-15266",
+"fields": {
+"created": "2024-11-06T04:42:39.000+0000",
+"duedate": null,
+"resolutiondate": "2026-12-04T02:19:06.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-15269",
+"fields": {
+"created": "2024-11-06T08:48:29.000+0000",
+"duedate": null,
+"resolutiondate": "2024-12-09T05:58:01.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-15270",
+"fields": {
+"created": "2024-11-06T09:42:13.000+0000",
+"duedate": null,
+"resolutiondate": "2025-02-20T03:35:28.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-15273",
+"fields": {
+"created": "2024-11-06T10:59:28.000+0000",
+"duedate": null,
+"resolutiondate": "2024-11-06T22:32:02.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-15280",
+"fields": {
+"created": "2024-11-07T04:41:17.000+0000",
+"duedate": null,
+"resolutiondate": "2025-02-17T00:43:00.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-15282",
+"fields": {
+"created": "2024-11-07T06:05:30.000+0000",
+"duedate": null,
+"resolutiondate": "2025-02-17T00:44:00.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-15284",
+"fields": {
+"created": "2024-11-07T10:22:47.000+0000",
+"duedate": null,
+"resolutiondate": "2026-07-29T07:55:29.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-15452",
+"fields": {
+"created": "2024-11-28T06:10:38.000+0000",
+"duedate": null,
+"resolutiondate": "2024-12-10T04:36:48.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-15455",
+"fields": {
+"created": "2024-11-28T09:35:57.000+0000",
+"duedate": null,
+"resolutiondate": "2024-12-10T21:01:00.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-15520",
+"fields": {
+"created": "2024-12-08T07:29:15.000+0000",
+"duedate": null,
+"resolutiondate": "2026-02-01T12:12:50.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-15524",
+"fields": {
+"created": "2024-12-09T08:06:37.000+0000",
+"duedate": null,
+"resolutiondate": "2026-02-02T12:13:51.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-15528",
+"fields": {
+"created": "2024-12-09T11:02:35.000+0000",
+"duedate": null,
+"resolutiondate": "2024-12-11T04:17:09.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-15556",
+"fields": {
+"created": "2024-12-11T15:08:52.000+0000",
+"duedate": null,
+"resolutiondate": "2025-01-03T07:13:56.000+0000",
+"has_word": false
+}
+},
+{
+"key": "JSDCLOUD-15588",
+"fields": {
+"created": "2024-12-17T09:56:40.000+0000",
+"duedate": null,
+"resolutiondate": "2025-01-13T22:44:30.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-15623",
+"fields": {
+"created": "2024-12-20T03:36:42.000+0000",
+"duedate": null,
+"resolutiondate": "2025-01-06T03:34:22.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-15624",
+"fields": {
+"created": "2024-12-20T05:11:12.000+0000",
+"duedate": null,
+"resolutiondate": "2025-10-29T11:28:53.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-15632",
+"fields": {
+"created": "2024-12-19T01:54:26.000+0000",
+"duedate": null,
+"resolutiondate": "2024-12-23T07:57:47.000+0000",
+"has_word": false
+}
+},
+{
+"key": "JSDCLOUD-15650",
+"fields": {
+"created": "2024-12-26T07:29:57.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-15668",
+"fields": {
+"created": "2024-12-30T08:46:16.000+0000",
+"duedate": null,
+"resolutiondate": "2025-01-23T01:19:22.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-15802",
+"fields": {
+"created": "2025-01-27T05:46:17.000+0000",
+"duedate": null,
+"resolutiondate": "2025-04-07T07:14:38.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-15803",
+"fields": {
+"created": "2025-01-27T06:19:30.000+0000",
+"duedate": null,
+"resolutiondate": "2025-04-21T13:37:57.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-15818",
+"fields": {
+"created": "2025-01-28T04:40:02.000+0000",
+"duedate": null,
+"resolutiondate": "2025-01-28T07:26:12.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-15819",
+"fields": {
+"created": "2025-01-28T05:34:22.000+0000",
+"duedate": null,
+"resolutiondate": "2025-01-28T07:20:42.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-15869",
+"fields": {
+"created": "2025-02-03T12:29:50.000+0000",
+"duedate": null,
+"resolutiondate": "2025-09-19T04:12:41.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-15889",
+"fields": {
+"created": "2025-02-05T07:25:54.000+0000",
+"duedate": null,
+"resolutiondate": "2025-03-02T10:11:52.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-15990",
+"fields": {
+"created": "2025-02-18T05:22:22.000+0000",
+"duedate": null,
+"resolutiondate": "2025-03-13T10:40:14.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-16274",
+"fields": {
+"created": "2025-03-25T06:26:05.000+0000",
+"duedate": null,
+"resolutiondate": "2025-04-03T23:53:52.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-16471",
+"fields": {
+"created": "2025-04-22T09:19:18.000+0000",
+"duedate": null,
+"resolutiondate": "2025-05-16T02:10:40.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-16476",
+"fields": {
+"created": "2025-04-22T11:47:36.000+0000",
+"duedate": null,
+"resolutiondate": "2025-05-16T02:11:02.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-16587",
+"fields": {
+"created": "2025-05-07T02:30:00.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": false
+}
+},
+{
+"key": "JSDCLOUD-17400",
+"fields": {
+"created": "2025-08-07T10:30:22.000+0000",
+"duedate": null,
+"resolutiondate": "2025-09-08T07:00:00.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-17401",
+"fields": {
+"created": "2025-08-07T12:42:10.000+0000",
+"duedate": null,
+"resolutiondate": "2025-09-18T09:31:48.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-17404",
+"fields": {
+"created": "2025-08-08T06:48:32.000+0000",
+"duedate": null,
+"resolutiondate": "2025-09-08T07:00:14.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-17703",
+"fields": {
+"created": "2025-09-25T10:36:44.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-17707",
+"fields": {
+"created": "2025-09-25T11:55:23.000+0000",
+"duedate": null,
+"resolutiondate": "2026-09-10T10:21:02.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-17708",
+"fields": {
+"created": "2025-09-25T12:49:15.000+0000",
+"duedate": null,
+"resolutiondate": "2026-08-19T05:58:42.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-17713",
+"fields": {
+"created": "2025-09-26T09:14:00.000+0000",
+"duedate": null,
+"resolutiondate": "2026-09-10T11:33:17.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-17714",
+"fields": {
+"created": "2025-09-26T09:45:13.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-17715",
+"fields": {
+"created": "2025-09-26T11:03:15.000+0000",
+"duedate": null,
+"resolutiondate": "2025-10-28T09:15:57.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-17716",
+"fields": {
+"created": "2025-09-26T12:19:14.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-17720",
+"fields": {
+"created": "2025-09-29T04:55:00.000+0000",
+"duedate": null,
+"resolutiondate": "2026-09-10T11:33:40.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-17721",
+"fields": {
+"created": "2025-09-29T04:59:19.000+0000",
+"duedate": null,
+"resolutiondate": "2025-10-31T02:36:37.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-17723",
+"fields": {
+"created": "2025-09-29T06:45:16.000+0000",
+"duedate": null,
+"resolutiondate": "2026-09-10T11:34:12.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-17725",
+"fields": {
+"created": "2025-09-29T07:22:33.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-17728",
+"fields": {
+"created": "2025-09-29T09:20:00.000+0000",
+"duedate": null,
+"resolutiondate": "2025-10-30T06:44:06.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-17732",
+"fields": {
+"created": "2025-09-30T07:04:25.000+0000",
+"duedate": null,
+"resolutiondate": "2026-09-10T11:33:56.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-17737",
+"fields": {
+"created": "2025-09-30T11:35:38.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-17742",
+"fields": {
+"created": "2025-10-01T10:10:42.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-17755",
+"fields": {
+"created": "2025-10-03T11:59:27.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-17769",
+"fields": {
+"created": "2025-10-07T06:59:30.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-17770",
+"fields": {
+"created": "2025-10-07T09:10:34.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-17773",
+"fields": {
+"created": "2025-10-07T10:47:27.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-17784",
+"fields": {
+"created": "2025-10-08T09:35:16.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-17785",
+"fields": {
+"created": "2025-10-08T10:40:46.000+0000",
+"duedate": null,
+"resolutiondate": "2026-09-10T07:58:49.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-17796",
+"fields": {
+"created": "2025-10-09T10:03:53.000+0000",
+"duedate": null,
+"resolutiondate": "2026-09-10T07:31:28.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-17803",
+"fields": {
+"created": "2025-10-10T04:41:46.000+0000",
+"duedate": null,
+"resolutiondate": "2026-09-17T09:56:31.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-17805",
+"fields": {
+"created": "2025-10-10T06:16:55.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-17807",
+"fields": {
+"created": "2025-10-10T10:36:56.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-17816",
+"fields": {
+"created": "2025-10-13T06:55:24.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-17818",
+"fields": {
+"created": "2025-10-13T09:45:49.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-17822",
+"fields": {
+"created": "2025-10-14T12:07:13.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-17892",
+"fields": {
+"created": "2025-10-27T06:59:48.000+0000",
+"duedate": null,
+"resolutiondate": "2026-10-29T12:27:01.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-17895",
+"fields": {
+"created": "2025-10-27T09:55:55.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-17896",
+"fields": {
+"created": "2025-10-27T10:41:56.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-18755",
+"fields": {
+"created": "2026-04-03T10:03:44.000+0000",
+"duedate": null,
+"resolutiondate": "2026-04-08T06:41:35.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-18975",
+"fields": {
+"created": "2026-05-18T12:28:22.000+0000",
+"duedate": null,
+"resolutiondate": "2026-10-23T00:29:27.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-19340",
+"fields": {
+"created": "2026-07-28T04:06:44.000+0000",
+"duedate": null,
+"resolutiondate": "2026-08-24T00:12:18.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-19399",
+"fields": {
+"created": "2026-08-05T11:54:35.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": false
+}
+},
+{
+"key": "JSDCLOUD-19456",
+"fields": {
+"created": "2026-08-14T06:05:52.000+0000",
+"duedate": null,
+"resolutiondate": "2026-09-07T06:47:54.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-19474",
+"fields": {
+"created": "2026-08-18T08:33:13.000+0000",
+"duedate": null,
+"resolutiondate": "2026-09-08T02:12:24.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-19493",
+"fields": {
+"created": "2026-08-21T07:04:00.000+0000",
+"duedate": null,
+"resolutiondate": "2026-11-02T11:47:19.000+0000",
+"has_word": false
+}
+},
+{
+"key": "JSDCLOUD-19683",
+"fields": {
+"created": "2026-09-23T02:41:49.000+0000",
+"duedate": null,
+"resolutiondate": "2026-10-12T09:47:16.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-19763",
+"fields": {
+"created": "2026-10-06T06:44:33.000+0000",
+"duedate": null,
+"resolutiondate": "2026-12-01T23:10:03.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-19789",
+"fields": {
+"created": "2026-06-29T08:13:14.000+0000",
+"duedate": null,
+"resolutiondate": "2026-10-26T09:32:15.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-19857",
+"fields": {
+"created": "2026-10-22T11:06:20.000+0000",
+"duedate": null,
+"resolutiondate": "2026-10-29T12:17:09.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-19860",
+"fields": {
+"created": "2026-10-22T12:34:41.000+0000",
+"duedate": null,
+"resolutiondate": "2026-11-18T12:56:20.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-19861",
+"fields": {
+"created": "2026-10-22T13:18:26.000+0000",
+"duedate": null,
+"resolutiondate": "2026-10-29T12:16:22.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-19864",
+"fields": {
+"created": "2026-10-23T07:51:38.000+0000",
+"duedate": null,
+"resolutiondate": "2026-10-30T10:50:57.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDCLOUD-19872",
+"fields": {
+"created": "2026-10-26T11:49:40.000+0000",
+"duedate": null,
+"resolutiondate": "2026-10-29T12:17:26.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDSERVER-14993",
+"fields": {
+"created": "2023-12-22T07:04:30.000+0000",
+"duedate": null,
+"resolutiondate": "2024-08-09T06:23:57.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDSERVER-15602",
+"fields": {
+"created": "2024-10-03T14:27:05.000+0000",
+"duedate": null,
+"resolutiondate": "2024-11-20T15:49:34.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDSERVER-15605",
+"fields": {
+"created": "2024-10-04T05:01:08.000+0000",
+"duedate": null,
+"resolutiondate": "2024-11-20T15:49:34.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDSERVER-15606",
+"fields": {
+"created": "2024-10-04T05:12:05.000+0000",
+"duedate": null,
+"resolutiondate": "2024-11-20T15:49:34.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDSERVER-15607",
+"fields": {
+"created": "2024-10-04T05:20:13.000+0000",
+"duedate": null,
+"resolutiondate": "2024-11-20T15:49:34.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDSERVER-16024",
+"fields": {
+"created": "2025-02-07T05:55:19.000+0000",
+"duedate": null,
+"resolutiondate": "2025-03-05T14:30:27.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDSERVER-16055",
+"fields": {
+"created": "2025-02-24T06:21:15.000+0000",
+"duedate": null,
+"resolutiondate": "2025-04-07T06:00:58.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDSERVER-16057",
+"fields": {
+"created": "2025-02-24T10:45:14.000+0000",
+"duedate": null,
+"resolutiondate": "2025-04-07T06:07:32.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDSERVER-16060",
+"fields": {
+"created": "2025-02-25T06:44:42.000+0000",
+"duedate": null,
+"resolutiondate": "2025-03-12T06:29:31.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDSERVER-16062",
+"fields": {
+"created": "2025-02-25T10:41:26.000+0000",
+"duedate": null,
+"resolutiondate": "2025-04-07T06:07:25.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDSERVER-16063",
+"fields": {
+"created": "2025-02-26T04:31:51.000+0000",
+"duedate": null,
+"resolutiondate": "2025-04-07T23:59:46.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDSERVER-16130",
+"fields": {
+"created": "2025-03-28T04:32:32.000+0000",
+"duedate": null,
+"resolutiondate": "2025-05-20T11:28:27.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDSERVER-16139",
+"fields": {
+"created": "2025-04-03T05:53:24.000+0000",
+"duedate": null,
+"resolutiondate": "2025-06-01T22:23:25.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSDSERVER-16378",
+"fields": {
+"created": "2025-08-25T11:26:03.000+0000",
+"duedate": null,
+"resolutiondate": "2025-09-24T16:01:04.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSWCLOUD-27436",
+"fields": {
+"created": "2024-11-05T04:14:15.000+0000",
+"duedate": null,
+"resolutiondate": "2024-12-02T22:59:09.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSWSERVER-26519",
+"fields": {
+"created": "2025-09-01T10:19:04.000+0000",
+"duedate": null,
+"resolutiondate": "2025-09-09T10:26:40.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSWSERVER-26530",
+"fields": {
+"created": "2025-09-11T07:29:41.000+0000",
+"duedate": null,
+"resolutiondate": "2025-11-06T15:04:57.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSWSERVER-26534",
+"fields": {
+"created": "2025-09-09T11:08:11.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JSWSERVER-26539",
+"fields": {
+"created": "2025-09-17T11:03:43.000+0000",
+"duedate": null,
+"resolutiondate": "2025-11-06T15:04:57.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSWSERVER-26541",
+"fields": {
+"created": "2025-09-17T10:11:26.000+0000",
+"duedate": null,
+"resolutiondate": "2025-11-06T15:04:56.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSWSERVER-26542",
+"fields": {
+"created": "2025-09-18T05:32:38.000+0000",
+"duedate": null,
+"resolutiondate": "2025-11-06T15:04:56.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSWSERVER-26543",
+"fields": {
+"created": "2025-09-18T09:37:53.000+0000",
+"duedate": null,
+"resolutiondate": "2025-09-30T07:01:24.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JSWSERVER-26595",
+"fields": {
+"created": "2025-11-11T10:14:03.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JSWSERVER-26597",
+"fields": {
+"created": "2025-11-13T06:30:27.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JSWSERVER-26646",
+"fields": {
+"created": "2025-12-18T19:42:56.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "JSWSERVER-26651",
+"fields": {
+"created": "2025-12-26T05:57:10.000+0000",
+"duedate": null,
+"resolutiondate": "2026-02-12T04:53:08.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JWMCLOUD-806",
+"fields": {
+"created": "2024-10-09T06:25:58.000+0000",
+"duedate": null,
+"resolutiondate": "2025-10-09T04:58:15.000+0000",
+"has_word": false
+}
+},
+{
+"key": "JWMCLOUD-841",
+"fields": {
+"created": "2025-01-06T06:16:04.000+0000",
+"duedate": null,
+"resolutiondate": "2025-01-20T23:12:15.000+0000",
+"has_word": true
+}
+},
+{
+"key": "JWMCLOUD-866",
+"fields": {
+"created": "2025-03-20T09:00:29.000+0000",
+"duedate": null,
+"resolutiondate": "2026-04-22T02:20:07.000+0000",
+"has_word": true
+}
+},
+{
+"key": "MIG-2191",
+"fields": {
+"created": "2024-11-20T04:19:47.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "MIG-2192",
+"fields": {
+"created": "2024-11-19T12:28:36.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "MIG-2193",
+"fields": {
+"created": "2024-11-19T12:12:10.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "MIG-2272",
+"fields": {
+"created": "2024-11-18T10:49:28.000+0000",
+"duedate": null,
+"resolutiondate": "2025-06-10T01:17:38.000+0000",
+"has_word": true
+}
+},
+{
+"key": "MIG-2273",
+"fields": {
+"created": "2024-11-19T05:19:16.000+0000",
+"duedate": null,
+"resolutiondate": "2025-06-10T01:17:51.000+0000",
+"has_word": true
+}
+},
+{
+"key": "MIG-2274",
+"fields": {
+"created": "2024-11-19T06:53:23.000+0000",
+"duedate": null,
+"resolutiondate": "2025-06-10T01:17:57.000+0000",
+"has_word": true
+}
+},
+{
+"key": "OPSGENIE-2438",
+"fields": {
+"created": "2024-12-18T14:18:43.000+0000",
+"duedate": null,
+"resolutiondate": "2025-01-12T09:42:13.000+0000",
+"has_word": false
+}
+},
+{
+"key": "ROVO-978",
+"fields": {
+"created": "2026-06-16T04:36:52.000+0000",
+"duedate": null,
+"resolutiondate": "2026-11-02T21:37:22.000+0000",
+"has_word": true
+}
+},
+{
+"key": "ROVO-1261",
+"fields": {
+"created": "2026-09-08T10:11:17.000+0000",
+"duedate": "2026-10-06",
+"resolutiondate": "2026-10-05T20:52:42.000+0000",
+"has_word": true
+}
+},
+{
+"key": "SRCTREE-8215",
+"fields": {
+"created": "2025-06-30T18:46:44.000+0000",
+"duedate": null,
+"resolutiondate": "2026-12-01T01:36:02.000+0000",
+"has_word": false
+}
+},
+{
+"key": "SRCTREE-8276",
+"fields": {
+"created": "2026-07-10T12:29:23.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": false
+}
+},
+{
+"key": "SRCTREEWIN-14484",
+"fields": {
+"created": "2024-09-18T18:10:01.000+0000",
+"duedate": null,
+"resolutiondate": "2025-04-04T07:08:39.000+0000",
+"has_word": false
+}
+},
+{
+"key": "SRCTREEWIN-14497",
+"fields": {
+"created": "2024-11-25T12:49:31.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": false
+}
+},
+{
+"key": "SRCTREEWIN-14509",
+"fields": {
+"created": "2024-12-12T19:28:25.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": false
+}
+},
+{
+"key": "SRCTREEWIN-14524",
+"fields": {
+"created": "2025-02-13T12:53:49.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": false
+}
+},
+{
+"key": "SRCTREEWIN-14532",
+"fields": {
+"created": "2025-03-07T18:37:33.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": false
+}
+},
+{
+"key": "SRCTREEWIN-14535",
+"fields": {
+"created": "2025-03-13T13:49:27.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": false
+}
+},
+{
+"key": "SRCTREEWIN-14552",
+"fields": {
+"created": "2025-05-19T10:47:05.000+0000",
+"duedate": null,
+"resolutiondate": "2025-05-20T11:25:41.000+0000",
+"has_word": true
+}
+},
+{
+"key": "SRCTREEWIN-14594",
+"fields": {
+"created": "2025-08-19T11:14:15.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": false
+}
+},
+{
+"key": "SRCTREEWIN-14661",
+"fields": {
+"created": "2026-01-16T12:04:18.000+0000",
+"duedate": null,
+"resolutiondate": "2026-03-16T06:52:26.000+0000",
+"has_word": false
+}
+},
+{
+"key": "SRCTREEWIN-14735",
+"fields": {
+"created": "2026-06-25T04:15:21.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": false
+}
+},
+{
+"key": "SRCTREEWIN-14758",
+"fields": {
+"created": "2026-09-07T06:21:02.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "STATUS-860",
+"fields": {
+"created": "2024-09-04T09:05:53.000+0000",
+"duedate": null,
+"resolutiondate": "2024-09-16T11:11:56.000+0000",
+"has_word": false
+}
+},
+{
+"key": "STATUS-909",
+"fields": {
+"created": "2024-12-10T05:36:57.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "STATUS-910",
+"fields": {
+"created": "2024-12-10T07:15:13.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "STATUS-911",
+"fields": {
+"created": "2024-12-10T08:32:30.000+0000",
+"duedate": null,
+"resolutiondate": "2025-02-24T09:23:11.000+0000",
+"has_word": true
+}
+},
+{
+"key": "STATUS-917",
+"fields": {
+"created": "2025-01-06T13:06:09.000+0000",
+"duedate": null,
+"resolutiondate": "2025-02-24T04:27:54.000+0000",
+"has_word": true
+}
+},
+{
+"key": "STATUS-920",
+"fields": {
+"created": "2025-01-07T05:36:09.000+0000",
+"duedate": null,
+"resolutiondate": "2026-05-29T06:52:30.000+0000",
+"has_word": true
+}
+},
+{
+"key": "STATUS-921",
+"fields": {
+"created": "2025-01-08T07:00:27.000+0000",
+"duedate": null,
+"resolutiondate": "2026-05-29T06:52:30.000+0000",
+"has_word": true
+}
+},
+{
+"key": "STATUS-926",
+"fields": {
+"created": "2025-01-20T11:29:15.000+0000",
+"duedate": null,
+"resolutiondate": "2025-02-24T09:22:01.000+0000",
+"has_word": true
+}
+},
+{
+"key": "STATUS-928",
+"fields": {
+"created": "2025-01-22T11:41:35.000+0000",
+"duedate": null,
+"resolutiondate": "2025-02-24T09:23:58.000+0000",
+"has_word": true
+}
+},
+{
+"key": "STATUS-929",
+"fields": {
+"created": "2025-01-27T05:09:52.000+0000",
+"duedate": null,
+"resolutiondate": "2026-04-27T11:18:35.000+0000",
+"has_word": true
+}
+},
+{
+"key": "STATUS-934",
+"fields": {
+"created": "2025-01-31T05:06:12.000+0000",
+"duedate": null,
+"resolutiondate": "2025-12-05T07:58:16.000+0000",
+"has_word": true
+}
+},
+{
+"key": "STATUS-940",
+"fields": {
+"created": "2025-02-04T10:04:25.000+0000",
+"duedate": null,
+"resolutiondate": "2026-06-16T07:02:57.000+0000",
+"has_word": true
+}
+},
+{
+"key": "STATUS-941",
+"fields": {
+"created": "2025-02-04T10:27:34.000+0000",
+"duedate": null,
+"resolutiondate": "2026-05-29T06:52:30.000+0000",
+"has_word": true
+}
+},
+{
+"key": "STATUS-942",
+"fields": {
+"created": "2025-02-07T10:56:07.000+0000",
+"duedate": null,
+"resolutiondate": "2025-02-28T05:37:35.000+0000",
+"has_word": true
+}
+},
+{
+"key": "STATUS-949",
+"fields": {
+"created": "2025-02-18T04:56:52.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "STATUS-962",
+"fields": {
+"created": "2025-03-07T06:58:30.000+0000",
+"duedate": null,
+"resolutiondate": "2026-05-29T06:52:30.000+0000",
+"has_word": true
+}
+},
+{
+"key": "STATUS-967",
+"fields": {
+"created": "2025-03-21T05:38:26.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "STATUS-970",
+"fields": {
+"created": "2025-03-27T04:38:49.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "STATUS-980",
+"fields": {
+"created": "2025-04-16T09:55:58.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "STATUS-1014",
+"fields": {
+"created": "2025-07-31T11:05:15.000+0000",
+"duedate": null,
+"resolutiondate": "2025-11-21T07:16:13.000+0000",
+"has_word": true
+}
+},
+{
+"key": "STATUS-1015",
+"fields": {
+"created": "2025-07-31T11:29:12.000+0000",
+"duedate": null,
+"resolutiondate": "2025-11-21T07:16:30.000+0000",
+"has_word": true
+}
+},
+{
+"key": "STATUS-1016",
+"fields": {
+"created": "2025-07-31T11:48:08.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "STATUS-1017",
+"fields": {
+"created": "2025-07-31T12:13:34.000+0000",
+"duedate": null,
+"resolutiondate": "2025-11-21T07:09:09.000+0000",
+"has_word": true
+}
+},
+{
+"key": "STATUS-1018",
+"fields": {
+"created": "2025-08-01T05:19:29.000+0000",
+"duedate": null,
+"resolutiondate": "2026-09-02T09:47:57.000+0000",
+"has_word": true
+}
+},
+{
+"key": "STATUS-1019",
+"fields": {
+"created": "2025-08-01T07:19:42.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "STATUS-1020",
+"fields": {
+"created": "2025-08-01T09:10:59.000+0000",
+"duedate": null,
+"resolutiondate": "2026-09-02T09:48:05.000+0000",
+"has_word": true
+}
+},
+{
+"key": "STATUS-1021",
+"fields": {
+"created": "2025-08-01T09:23:30.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "STATUS-1022",
+"fields": {
+"created": "2025-08-01T09:38:26.000+0000",
+"duedate": null,
+"resolutiondate": "2026-09-02T09:48:13.000+0000",
+"has_word": true
+}
+},
+{
+"key": "STATUS-1023",
+"fields": {
+"created": "2025-08-01T10:40:53.000+0000",
+"duedate": null,
+"resolutiondate": "2025-11-21T07:08:56.000+0000",
+"has_word": true
+}
+},
+{
+"key": "STATUS-1025",
+"fields": {
+"created": "2025-08-01T11:59:22.000+0000",
+"duedate": null,
+"resolutiondate": "2025-11-26T05:50:11.000+0000",
+"has_word": true
+}
+},
+{
+"key": "STATUS-1026",
+"fields": {
+"created": "2025-08-04T09:09:40.000+0000",
+"duedate": null,
+"resolutiondate": "2026-09-02T09:48:22.000+0000",
+"has_word": true
+}
+},
+{
+"key": "STATUS-1027",
+"fields": {
+"created": "2025-08-04T09:16:42.000+0000",
+"duedate": null,
+"resolutiondate": "2025-11-26T05:26:57.000+0000",
+"has_word": true
+}
+},
+{
+"key": "STATUS-1028",
+"fields": {
+"created": "2025-08-04T10:01:35.000+0000",
+"duedate": null,
+"resolutiondate": "2025-12-09T04:58:09.000+0000",
+"has_word": true
+}
+},
+{
+"key": "STATUS-1029",
+"fields": {
+"created": "2025-08-05T03:45:32.000+0000",
+"duedate": null,
+"resolutiondate": "2025-12-08T06:30:10.000+0000",
+"has_word": true
+}
+},
+{
+"key": "STATUS-1030",
+"fields": {
+"created": "2025-08-05T11:27:48.000+0000",
+"duedate": null,
+"resolutiondate": "2025-12-04T10:24:26.000+0000",
+"has_word": true
+}
+},
+{
+"key": "STATUS-1031",
+"fields": {
+"created": "2025-08-05T12:36:23.000+0000",
+"duedate": null,
+"resolutiondate": "2025-12-04T12:19:54.000+0000",
+"has_word": true
+}
+},
+{
+"key": "STATUS-1032",
+"fields": {
+"created": "2025-08-06T09:48:05.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "STATUS-1076",
+"fields": {
+"created": "2026-02-27T04:37:03.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "STATUS-1102",
+"fields": {
+"created": "2026-08-31T10:46:18.000+0000",
+"duedate": null,
+"resolutiondate": "2026-09-08T05:10:25.000+0000",
+"has_word": true
+}
+},
+{
+"key": "STATUS-1104",
+"fields": {
+"created": "2026-09-01T11:02:50.000+0000",
+"duedate": null,
+"resolutiondate": "2026-09-08T05:28:40.000+0000",
+"has_word": true
+}
+},
+{
+"key": "TRELLO-975",
+"fields": {
+"created": "2025-02-06T04:51:14.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "TRELLO-979",
+"fields": {
+"created": "2025-02-07T04:00:45.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "TRELLO-1276",
+"fields": {
+"created": "2025-05-30T15:03:05.000+0000",
+"duedate": null,
+"resolutiondate": "2025-06-17T21:27:46.000+0000",
+"has_word": false
+}
+},
+{
+"key": "TRELLO-1281",
+"fields": {
+"created": "2025-06-02T08:44:28.000+0000",
+"duedate": null,
+"resolutiondate": "2025-10-14T16:14:54.000+0000",
+"has_word": false
+}
+},
+{
+"key": "TRELLO-1288",
+"fields": {
+"created": "2025-06-03T07:04:36.000+0000",
+"duedate": null,
+"resolutiondate": "2025-06-03T07:25:58.000+0000",
+"has_word": false
+}
+},
+{
+"key": "TRELLO-1318",
+"fields": {
+"created": "2025-06-13T13:44:44.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+},
+{
+"key": "TRELLO-1348",
+"fields": {
+"created": "2025-06-26T07:19:58.000+0000",
+"duedate": null,
+"resolutiondate": "2025-07-02T16:13:41.000+0000",
+"has_word": false
+}
+},
+{
+"key": "TRELLO-1705",
+"fields": {
+"created": "2026-01-30T10:06:18.000+0000",
+"duedate": null,
+"resolutiondate": "2026-08-17T23:17:54.000+0000",
+"has_word": true
+}
+},
+{
+"key": "TRELLO-1929",
+"fields": {
+"created": "2026-11-16T07:29:59.000+0000",
+"duedate": null,
+"resolutiondate": null,
+"has_word": true
+}
+}
+]

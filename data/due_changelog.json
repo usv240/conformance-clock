@@ -1,0 +1,971 @@
+[
+{
+"k": "CLOUD-13050",
+"created": "2026-09-07 13:59:24",
+"due_set": "2026-09-07 13:59:24",
+"due_set_days": 0,
+"first_status": [
+"2026-10-22 04:26:38",
+"In Progress"
+],
+"res": "Fixed",
+"resolved": "2026-11-16T06:04:21.794+0000"
+},
+{
+"k": "CONFCLOUD-80186",
+"created": "2024-11-25 05:28:41",
+"due_set": "2024-11-25 05:28:41",
+"due_set_days": 0,
+"first_status": null,
+"res": "Duplicate",
+"resolved": "2024-12-02T22:33:56.135+0000"
+},
+{
+"k": "CONFCLOUD-80201",
+"created": "2024-11-26 09:00:19",
+"due_set": "2024-11-26 09:00:20",
+"due_set_days": 0,
+"first_status": [
+"2024-12-13 23:15:21",
+"In Progress"
+],
+"res": "Fixed",
+"resolved": "2024-12-17T16:48:16.302+0000"
+},
+{
+"k": "CONFCLOUD-80290",
+"created": "2024-12-08 06:05:28",
+"due_set": "2024-12-08 06:12:20",
+"due_set_days": 0,
+"first_status": [
+"2024-12-26 17:49:39",
+"In Progress"
+],
+"res": "Fixed",
+"resolved": "2024-12-26T21:05:47.315+0000"
+},
+{
+"k": "CONFCLOUD-80306",
+"created": "2024-12-10 06:28:10",
+"due_set": "2024-12-10 06:28:10",
+"due_set_days": 0,
+"first_status": [
+"2024-12-12 04:09:14",
+"Long Term Backlog"
+],
+"res": "Fixed",
+"resolved": "2025-01-07T04:58:08.635+0000"
+},
+{
+"k": "CONFCLOUD-80325",
+"created": "2024-12-11 10:04:27",
+"due_set": "2024-12-11 10:04:28",
+"due_set_days": 0,
+"first_status": [
+"2024-12-20 17:17:10",
+"In Progress"
+],
+"res": "Fixed",
+"resolved": "2024-12-23T18:30:56.726+0000"
+},
+{
+"k": "CONFCLOUD-80504",
+"created": "2025-01-09 10:55:11",
+"due_set": "2025-01-09 12:09:05",
+"due_set_days": 0,
+"first_status": [
+"2025-03-27 02:32:00",
+"In Progress"
+],
+"res": "Fixed",
+"resolved": "2025-05-01T05:11:56.465+0000"
+},
+{
+"k": "CONFCLOUD-80505",
+"created": "2025-01-09 12:02:31",
+"due_set": "2025-01-09 12:08:33",
+"due_set_days": 0,
+"first_status": [
+"2025-01-13 22:47:42",
+"In Progress"
+],
+"res": "Fixed",
+"resolved": "2025-01-28T16:18:51.982+0000"
+},
+{
+"k": "CONFCLOUD-80717",
+"created": "2025-02-04 04:42:06",
+"due_set": "2025-02-04 04:43:12",
+"due_set_days": 0,
+"first_status": [
+"2025-02-12 21:27:51",
+"In Progress"
+],
+"res": "Fixed",
+"resolved": "2025-02-13T16:47:28.286+0000"
+},
+{
+"k": "CONFCLOUD-80804",
+"created": "2025-02-13 06:53:01",
+"due_set": "2025-02-13 07:09:26",
+"due_set_days": 0,
+"first_status": [
+"2025-02-13 22:56:03",
+"Short Term Backlog"
+],
+"res": "Fixed",
+"resolved": "2025-03-22T01:20:01.973+0000"
+},
+{
+"k": "CONFCLOUD-80853",
+"created": "2025-02-20 09:12:58",
+"due_set": "2025-02-20 10:36:46",
+"due_set_days": 0,
+"first_status": [
+"2025-03-25 20:19:03",
+"In Progress"
+],
+"res": "Fixed",
+"resolved": "2025-03-26T15:43:04.313+0000"
+},
+{
+"k": "CONFCLOUD-80906",
+"created": "2025-02-26 09:41:22",
+"due_set": "2025-02-26 09:48:25",
+"due_set_days": 0,
+"first_status": null,
+"res": "Fixed",
+"resolved": "2025-03-05T16:55:07.005+0000"
+},
+{
+"k": "CONFCLOUD-80994",
+"created": "2025-03-06 10:46:09",
+"due_set": "2025-03-06 11:44:29",
+"due_set_days": 0,
+"first_status": null,
+"res": "Fixed",
+"resolved": "2025-03-30T22:25:38.603+0000"
+},
+{
+"k": "CONFCLOUD-80996",
+"created": "2025-03-06 11:37:50",
+"due_set": "2025-03-06 11:44:53",
+"due_set_days": 0,
+"first_status": null,
+"res": "Fixed",
+"resolved": "2025-03-28T18:06:20.721+0000"
+},
+{
+"k": "CONFCLOUD-81192",
+"created": "2025-03-25 07:08:36",
+"due_set": "2026-09-03 07:06:59",
+"due_set_days": 526,
+"first_status": [
+"2025-03-27 04:30:43",
+"Short Term Backlog"
+],
+"res": "Fixed",
+"resolved": "2026-09-25T03:56:43.459+0000"
+},
+{
+"k": "CONFCLOUD-81212",
+"created": "2025-03-26 09:15:28",
+"due_set": "2025-03-27 06:14:00",
+"due_set_days": 0,
+"first_status": null,
+"res": "Duplicate",
+"resolved": "2025-04-22T23:48:10.563+0000"
+},
+{
+"k": "CONFCLOUD-81363",
+"created": "2025-04-09 13:03:17",
+"due_set": "2025-04-10 06:06:27",
+"due_set_days": 0,
+"first_status": [
+"2025-05-04 23:52:24",
+"Long Term Backlog"
+],
+"res": "Fixed",
+"resolved": "2025-05-08T23:07:13.275+0000"
+},
+{
+"k": "CONFCLOUD-83124",
+"created": "2025-11-07 11:02:41",
+"due_set": "2025-11-07 12:48:03",
+"due_set_days": 0,
+"first_status": [
+"2025-11-10 17:24:52",
+"In Progress"
+],
+"res": "Fixed",
+"resolved": "2025-11-20T21:13:48.028+0000"
+},
+{
+"k": "CONFCLOUD-83131",
+"created": "2025-11-10 06:22:17",
+"due_set": "2025-11-10 09:23:44",
+"due_set_days": 0,
+"first_status": [
+"2025-11-19 22:30:04",
+"In Progress"
+],
+"res": "Fixed",
+"resolved": "2025-11-24T20:09:03.743+0000"
+},
+{
+"k": "CONFCLOUD-83275",
+"created": "2025-11-28 07:08:56",
+"due_set": "2025-11-28 11:42:35",
+"due_set_days": 0,
+"first_status": null,
+"res": "Fixed",
+"resolved": "2026-02-17T18:11:38.121+0000"
+},
+{
+"k": "CONFCLOUD-83738",
+"created": "2026-02-13 04:55:54",
+"due_set": "2026-02-13 06:00:22",
+"due_set_days": 0,
+"first_status": [
+"2026-02-13 17:29:02",
+"Short Term Backlog"
+],
+"res": "Fixed",
+"resolved": "2026-02-27T16:09:56.196+0000"
+},
+{
+"k": "CONFCLOUD-83740",
+"created": "2026-02-13 06:55:59",
+"due_set": "2026-02-13 13:55:18",
+"due_set_days": 0,
+"first_status": [
+"2026-02-16 01:13:34",
+"Long Term Backlog"
+],
+"res": "Fixed",
+"resolved": "2026-03-31T01:15:27.330+0000"
+},
+{
+"k": "CONFCLOUD-83753",
+"created": "2026-02-16 07:08:05",
+"due_set": "2026-02-16 10:54:54",
+"due_set_days": 0,
+"first_status": [
+"2026-03-18 19:28:10",
+"In Progress"
+],
+"res": "Fixed",
+"resolved": "2026-03-23T18:10:31.475+0000"
+},
+{
+"k": "CONFCLOUD-83755",
+"created": "2026-02-16 10:49:49",
+"due_set": "2026-02-16 10:55:15",
+"due_set_days": 0,
+"first_status": [
+"2026-02-17 23:50:32",
+"Short Term Backlog"
+],
+"res": "Fixed",
+"resolved": "2026-03-04T17:36:39.256+0000"
+},
+{
+"k": "CONFCLOUD-83763",
+"created": "2026-02-17 04:51:31",
+"due_set": "2026-02-17 11:52:10",
+"due_set_days": 0,
+"first_status": [
+"2026-02-17 23:51:03",
+"Short Term Backlog"
+],
+"res": "Fixed",
+"resolved": "2026-02-26T23:47:57.673+0000"
+},
+{
+"k": "CONFCLOUD-83791",
+"created": "2026-02-19 12:06:32",
+"due_set": "2026-02-19 12:17:48",
+"due_set_days": 0,
+"first_status": [
+"2026-03-18 22:37:39",
+"In Progress"
+],
+"res": "Fixed",
+"resolved": "2026-03-19T06:05:07.513+0000"
+},
+{
+"k": "CONFCLOUD-83812",
+"created": "2026-02-23 04:12:27",
+"due_set": "2026-02-23 09:12:51",
+"due_set_days": 0,
+"first_status": [
+"2026-02-24 09:58:19",
+"Long Term Backlog"
+],
+"res": "Fixed",
+"resolved": "2026-04-14T20:53:11.900+0000"
+},
+{
+"k": "CONFCLOUD-83855",
+"created": "2026-02-27 05:19:25",
+"due_set": "2026-02-27 10:28:59",
+"due_set_days": 0,
+"first_status": [
+"2026-02-27 17:48:07",
+"Long Term Backlog"
+],
+"res": "Fixed",
+"resolved": "2026-03-06T07:01:12.520+0000"
+},
+{
+"k": "CONFCLOUD-83857",
+"created": "2026-02-27 10:04:40",
+"due_set": "2026-02-27 10:13:32",
+"due_set_days": 0,
+"first_status": [
+"2026-03-23 19:27:11",
+"In Progress"
+],
+"res": "Fixed",
+"resolved": "2026-03-23T19:27:47.218+0000"
+},
+{
+"k": "CONFCLOUD-83869",
+"created": "2026-03-02 06:58:49",
+"due_set": "2026-03-02 06:58:49",
+"due_set_days": 0,
+"first_status": [
+"2026-03-02 17:02:30",
+"Long Term Backlog"
+],
+"res": "Won't Fix",
+"resolved": "2026-03-16T18:21:54.937+0000"
+},
+{
+"k": "CONFCLOUD-83870",
+"created": "2026-03-02 07:50:55",
+"due_set": "2026-07-16 18:25:07",
+"due_set_days": 136,
+"first_status": [
+"2026-03-02 17:03:58",
+"Long Term Backlog"
+],
+"res": "Fixed",
+"resolved": "2026-08-13T19:09:40.162+0000"
+},
+{
+"k": "CONFCLOUD-83912",
+"created": "2026-03-05 04:55:58",
+"due_set": "2026-03-05 07:19:58",
+"due_set_days": 0,
+"first_status": [
+"2026-03-23 23:17:44",
+"Long Term Backlog"
+],
+"res": "Fixed",
+"resolved": "2026-04-10T05:06:02.650+0000"
+},
+{
+"k": "CONFCLOUD-83942",
+"created": "2026-03-10 12:28:28",
+"due_set": "2026-03-10 12:28:28",
+"due_set_days": 0,
+"first_status": [
+"2026-03-18 02:46:52",
+"In Progress"
+],
+"res": "Fixed",
+"resolved": "2026-04-22T00:19:03.701+0000"
+},
+{
+"k": "CONFCLOUD-83951",
+"created": "2026-03-11 07:02:13",
+"due_set": "2026-03-11 11:16:42",
+"due_set_days": 0,
+"first_status": [
+"2026-03-23 20:32:03",
+"In Progress"
+],
+"res": "Fixed",
+"resolved": "2026-04-01T20:17:45.929+0000"
+},
+{
+"k": "CONFCLOUD-84739",
+"created": "2026-07-15 08:26:30",
+"due_set": "2026-07-15 08:26:31",
+"due_set_days": 0,
+"first_status": [
+"2026-08-12 23:47:17",
+"In Progress"
+],
+"res": "Fixed",
+"resolved": "2026-08-13T16:19:07.336+0000"
+},
+{
+"k": "CONFCLOUD-84817",
+"created": "2026-07-29 13:09:07",
+"due_set": "2026-07-29 13:09:07",
+"due_set_days": 0,
+"first_status": [
+"2026-07-30 21:59:04",
+"Short Term Backlog"
+],
+"res": "Fixed",
+"resolved": "2026-08-23T22:45:25.649+0000"
+},
+{
+"k": "CONFCLOUD-84915",
+"created": "2026-08-19 11:22:27",
+"due_set": "2026-08-19 11:22:27",
+"due_set_days": 0,
+"first_status": [
+"2026-08-27 00:45:56",
+"In Progress"
+],
+"res": "Fixed",
+"resolved": "2026-11-12T18:05:49.842+0000"
+},
+{
+"k": "CONFCLOUD-85025",
+"created": "2026-09-04 12:17:26",
+"due_set": "2026-09-04 12:17:27",
+"due_set_days": 0,
+"first_status": [
+"2026-09-04 20:23:00",
+"In Progress"
+],
+"res": "Fixed",
+"resolved": "2026-09-14T15:41:13.414+0000"
+},
+{
+"k": "CONFCLOUD-85026",
+"created": "2026-09-04 13:06:08",
+"due_set": "2026-09-04 13:06:09",
+"due_set_days": 0,
+"first_status": [
+"2026-09-04 20:22:51",
+"In Progress"
+],
+"res": "Fixed",
+"resolved": "2026-09-09T18:42:08.087+0000"
+},
+{
+"k": "CONFCLOUD-85032",
+"created": "2026-09-07 06:35:05",
+"due_set": "2026-09-07 06:35:06",
+"due_set_days": 0,
+"first_status": [
+"2026-10-06 00:30:46",
+"In Progress"
+],
+"res": "Fixed",
+"resolved": "2026-10-19T19:31:33.375+0000"
+},
+{
+"k": "CONFCLOUD-85033",
+"created": "2026-09-07 11:34:28",
+"due_set": "2026-09-07 13:43:54",
+"due_set_days": 0,
+"first_status": null,
+"res": "Won't Fix",
+"resolved": "2026-10-07T17:59:22.214+0000"
+},
+{
+"k": "CONFCLOUD-85042",
+"created": "2026-09-08 09:56:14",
+"due_set": "2026-09-08 09:56:14",
+"due_set_days": 0,
+"first_status": null,
+"res": "Won't Fix",
+"resolved": "2026-09-08T22:24:15.128+0000"
+},
+{
+"k": "CONFCLOUD-85047",
+"created": "2026-09-08 13:59:49",
+"due_set": "2026-09-08 13:59:50",
+"due_set_days": 0,
+"first_status": null,
+"res": "Fixed",
+"resolved": "2026-10-08T17:46:21.041+0000"
+},
+{
+"k": "CONFCLOUD-85058",
+"created": "2026-09-09 10:12:05",
+"due_set": "2026-09-09 10:12:05",
+"due_set_days": 0,
+"first_status": [
+"2026-10-06 16:36:05",
+"In Progress"
+],
+"res": "Fixed",
+"resolved": "2026-10-08T17:31:43.232+0000"
+},
+{
+"k": "CONFCLOUD-85059",
+"created": "2026-09-09 10:28:15",
+"due_set": "2026-09-09 10:28:15",
+"due_set_days": 0,
+"first_status": [
+"2026-09-30 23:02:52",
+"In Progress"
+],
+"res": "Fixed",
+"resolved": "2026-10-14T14:17:08.603+0000"
+},
+{
+"k": "CONFCLOUD-85060",
+"created": "2026-09-09 11:42:05",
+"due_set": "2026-09-09 11:42:06",
+"due_set_days": 0,
+"first_status": [
+"2026-09-21 19:06:13",
+"In Progress"
+],
+"res": "Fixed",
+"resolved": "2026-10-05T19:29:04.724+0000"
+},
+{
+"k": "CONFCLOUD-85061",
+"created": "2026-09-09 13:13:34",
+"due_set": "2026-09-09 13:13:34",
+"due_set_days": 0,
+"first_status": [
+"2026-10-05 22:11:47",
+"In Progress"
+],
+"res": "Fixed",
+"resolved": "2026-10-14T14:17:13.552+0000"
+},
+{
+"k": "CONFCLOUD-85062",
+"created": "2026-09-09 14:24:37",
+"due_set": "2026-09-09 14:24:38",
+"due_set_days": 0,
+"first_status": [
+"2026-10-09 05:36:07",
+"Long Term Backlog"
+],
+"res": "Fixed",
+"resolved": "2026-10-12T06:04:45.035+0000"
+},
+{
+"k": "CONFCLOUD-85068",
+"created": "2026-09-10 06:22:00",
+"due_set": "2026-09-10 10:50:36",
+"due_set_days": 0,
+"first_status": [
+"2026-09-15 18:21:45",
+"In Progress"
+],
+"res": "Fixed",
+"resolved": "2026-10-22T16:43:48.197+0000"
+},
+{
+"k": "CONFCLOUD-85069",
+"created": "2026-09-10 06:33:49",
+"due_set": "2026-09-10 06:33:50",
+"due_set_days": 0,
+"first_status": [
+"2026-10-01 18:13:53",
+"In Progress"
+],
+"res": "Fixed",
+"resolved": "2026-10-05T15:34:22.909+0000"
+},
+{
+"k": "CONFCLOUD-85071",
+"created": "2026-09-10 08:30:56",
+"due_set": "2026-09-10 08:30:57",
+"due_set_days": 0,
+"first_status": [
+"2026-09-11 14:54:58",
+"Short Term Backlog"
+],
+"res": "Fixed",
+"resolved": "2026-10-09T18:51:43.854+0000"
+},
+{
+"k": "CONFCLOUD-85073",
+"created": "2026-09-10 12:17:57",
+"due_set": "2026-09-10 12:17:58",
+"due_set_days": 0,
+"first_status": [
+"2026-09-15 17:52:40",
+"In Progress"
+],
+"res": "Fixed",
+"resolved": "2026-10-19T19:34:06.083+0000"
+},
+{
+"k": "CONFCLOUD-85076",
+"created": "2026-09-11 04:15:12",
+"due_set": "2026-09-11 07:11:40",
+"due_set_days": 0,
+"first_status": [
+"2026-10-08 17:29:28",
+"Short Term Backlog"
+],
+"res": "Fixed",
+"resolved": "2026-10-19T19:36:16.877+0000"
+},
+{
+"k": "CONFCLOUD-85078",
+"created": "2026-09-11 07:11:23",
+"due_set": "2026-09-11 10:00:53",
+"due_set_days": 0,
+"first_status": [
+"2026-09-22 00:03:45",
+"In Progress"
+],
+"res": null,
+"resolved": null
+},
+{
+"k": "CONFCLOUD-85080",
+"created": "2026-09-11 10:16:10",
+"due_set": "2026-09-11 10:54:26",
+"due_set_days": 0,
+"first_status": [
+"2026-09-22 00:05:32",
+"In Progress"
+],
+"res": "Fixed",
+"resolved": "2026-09-29T07:52:54.276+0000"
+},
+{
+"k": "CONFCLOUD-85224",
+"created": "2026-10-06 05:21:14",
+"due_set": "2026-10-06 05:21:15",
+"due_set_days": 0,
+"first_status": null,
+"res": "Invalid",
+"resolved": "2026-11-02T18:36:03.027+0000"
+},
+{
+"k": "CONFCLOUD-85554",
+"created": "2026-12-03 06:29:14",
+"due_set": "2026-12-03 06:29:14",
+"due_set_days": 0,
+"first_status": [
+"2026-12-04 18:22:24",
+"In Progress"
+],
+"res": null,
+"resolved": null
+},
+{
+"k": "CONFCLOUD-85555",
+"created": "2026-12-03 07:13:19",
+"due_set": "2026-12-03 07:13:20",
+"due_set_days": 0,
+"first_status": null,
+"res": null,
+"resolved": null
+},
+{
+"k": "CONFCLOUD-85567",
+"created": "2026-12-04 11:42:11",
+"due_set": "2026-12-04 11:42:11",
+"due_set_days": 0,
+"first_status": null,
+"res": null,
+"resolved": null
+},
+{
+"k": "CONFSERVER-98281",
+"created": "2024-10-21 11:05:28",
+"due_set": "2024-10-30 22:52:51",
+"due_set_days": 9,
+"first_status": [
+"2024-12-19 00:25:40",
+"In Progress"
+],
+"res": "Fixed",
+"resolved": "2025-02-04T11:14:36.145+0000"
+},
+{
+"k": "CONFSERVER-98282",
+"created": "2024-10-21 12:35:43",
+"due_set": "2024-10-30 22:52:41",
+"due_set_days": 9,
+"first_status": [
+"2025-01-06 02:32:40",
+"In Progress"
+],
+"res": "Fixed",
+"resolved": "2025-02-04T11:14:28.982+0000"
+},
+{
+"k": "CONFSERVER-98303",
+"created": "2024-10-23 07:59:13",
+"due_set": "2024-10-30 22:52:27",
+"due_set_days": 7,
+"first_status": [
+"2024-12-13 04:26:37",
+"In Progress"
+],
+"res": "Fixed",
+"resolved": "2025-02-04T11:14:12.198+0000"
+},
+{
+"k": "CONFSERVER-99601",
+"created": "2025-04-16 10:03:48",
+"due_set": "2025-05-23 01:18:40",
+"due_set_days": 36,
+"first_status": [
+"2025-05-23 01:24:20",
+"Short Term Backlog"
+],
+"res": "Fixed",
+"resolved": "2025-07-01T07:25:58.766+0000"
+},
+{
+"k": "CONFSERVER-99624",
+"created": "2025-04-24 06:48:27",
+"due_set": "2025-05-23 01:18:58",
+"due_set_days": 28,
+"first_status": [
+"2025-05-23 01:21:40",
+"In Progress"
+],
+"res": "Fixed",
+"resolved": "2025-07-01T07:25:55.034+0000"
+},
+{
+"k": "CONFSERVER-99625",
+"created": "2025-04-24 10:30:55",
+"due_set": "2025-05-23 01:19:14",
+"due_set_days": 28,
+"first_status": [
+"2025-05-23 01:24:29",
+"Short Term Backlog"
+],
+"res": "Fixed",
+"resolved": "2025-07-01T07:25:57.433+0000"
+},
+{
+"k": "CONFSERVER-99627",
+"created": "2025-04-25 04:09:40",
+"due_set": "2025-05-23 01:19:42",
+"due_set_days": 27,
+"first_status": [
+"2025-05-23 01:21:49",
+"In Progress"
+],
+"res": "Fixed",
+"resolved": "2025-07-01T07:25:55.606+0000"
+},
+{
+"k": "CONFSERVER-99628",
+"created": "2025-04-25 05:35:42",
+"due_set": "2025-05-23 01:19:56",
+"due_set_days": 27,
+"first_status": [
+"2025-05-23 01:24:36",
+"Short Term Backlog"
+],
+"res": "Fixed",
+"resolved": "2025-07-01T07:25:54.787+0000"
+},
+{
+"k": "CONFSERVER-99637",
+"created": "2025-04-29 06:58:08",
+"due_set": "2025-05-23 01:20:12",
+"due_set_days": 23,
+"first_status": [
+"2025-05-23 01:22:05",
+"In Progress"
+],
+"res": "Fixed",
+"resolved": "2025-07-01T07:25:56.132+0000"
+},
+{
+"k": "CONFSERVER-99640",
+"created": "2025-04-30 06:16:00",
+"due_set": "2025-05-23 01:20:27",
+"due_set_days": 22,
+"first_status": [
+"2025-05-23 01:21:53",
+"In Progress"
+],
+"res": "Fixed",
+"resolved": "2025-07-01T07:25:55.327+0000"
+},
+{
+"k": "CONFSERVER-99642",
+"created": "2025-04-30 10:41:16",
+"due_set": "2025-05-23 01:20:40",
+"due_set_days": 22,
+"first_status": [
+"2025-05-23 01:22:12",
+"In Progress"
+],
+"res": "Fixed",
+"resolved": "2025-07-01T07:25:58.211+0000"
+},
+{
+"k": "CONFSERVER-99655",
+"created": "2025-05-06 04:45:34",
+"due_set": "2026-09-11 04:13:09",
+"due_set_days": 492,
+"first_status": [
+"2026-08-11 12:12:03",
+"Long Term Backlog"
+],
+"res": null,
+"resolved": null
+},
+{
+"k": "CONFSERVER-99745",
+"created": "2025-05-12 10:15:05",
+"due_set": "2025-05-23 01:20:59",
+"due_set_days": 10,
+"first_status": [
+"2025-05-23 01:24:46",
+"Short Term Backlog"
+],
+"res": "Fixed",
+"resolved": "2025-07-01T07:25:55.903+0000"
+},
+{
+"k": "CONFSERVER-104486",
+"created": "2026-09-30 07:20:34",
+"due_set": "2026-11-02 04:37:21",
+"due_set_days": 32,
+"first_status": [
+"2026-10-05 22:38:29",
+"Short Term Backlog"
+],
+"res": "Fixed",
+"resolved": "2026-12-01T12:31:45.589+0000"
+},
+{
+"k": "CONFSERVER-104487",
+"created": "2026-10-01 06:30:22",
+"due_set": "2026-11-02 04:37:07",
+"due_set_days": 31,
+"first_status": [
+"2026-10-05 22:38:12",
+"Short Term Backlog"
+],
+"res": "Fixed",
+"resolved": "2026-12-01T12:31:45.344+0000"
+},
+{
+"k": "ECO-654",
+"created": "2025-02-05 12:18:08",
+"due_set": "2025-02-06 04:44:24",
+"due_set_days": 0,
+"first_status": [
+"2025-02-11 16:37:03",
+"In Progress"
+],
+"res": "Fixed",
+"resolved": "2025-02-19T05:11:35.215+0000"
+},
+{
+"k": "JRACLOUD-85551",
+"created": "2024-12-09 07:29:35",
+"due_set": "2025-01-06 06:21:40",
+"due_set_days": 27,
+"first_status": [
+"2024-12-11 23:16:23",
+"Long Term Backlog"
+],
+"res": "Fixed",
+"resolved": "2025-02-11T23:11:00.767+0000"
+},
+{
+"k": "JRACLOUD-96071",
+"created": "2025-09-15 06:47:07",
+"due_set": "2025-10-11 17:13:00",
+"due_set_days": 26,
+"first_status": [
+"2025-10-09 07:17:02",
+"In Progress"
+],
+"res": "Fixed",
+"resolved": "2025-10-27T07:06:56.729+0000"
+},
+{
+"k": "JRACLOUD-97916",
+"created": "2026-03-25 06:49:48",
+"due_set": "2026-04-21 12:38:03",
+"due_set_days": 27,
+"first_status": [
+"2026-05-06 23:32:45",
+"Short Term Backlog"
+],
+"res": "Fixed",
+"resolved": "2026-06-30T06:22:57.943+0000"
+},
+{
+"k": "JRACLOUD-98329",
+"created": "2026-05-14 04:03:52",
+"due_set": "2026-06-02 07:48:32",
+"due_set_days": 19,
+"first_status": [
+"2026-05-15 06:14:52",
+"Short Term Backlog"
+],
+"res": "Fixed",
+"resolved": "2026-06-29T06:35:38.970+0000"
+},
+{
+"k": "JRACLOUD-98380",
+"created": "2026-05-21 09:25:11",
+"due_set": "2026-06-15 08:55:17",
+"due_set_days": 24,
+"first_status": [
+"2026-06-25 04:03:45",
+"In Progress"
+],
+"res": "Fixed",
+"resolved": "2026-06-29T05:37:49.611+0000"
+},
+{
+"k": "JRACLOUD-98384",
+"created": "2026-05-21 12:09:04",
+"due_set": "2026-06-02 07:47:41",
+"due_set_days": 11,
+"first_status": [
+"2026-05-25 05:26:01",
+"Short Term Backlog"
+],
+"res": "Fixed",
+"resolved": "2026-06-26T10:48:32.619+0000"
+},
+{
+"k": "JRACLOUD-98594",
+"created": "2026-06-15 12:25:04",
+"due_set": "2026-07-08 08:12:52",
+"due_set_days": 22,
+"first_status": [
+"2026-07-01 23:14:01",
+"In Progress"
+],
+"res": "Fixed",
+"resolved": "2026-07-27T23:11:58.022+0000"
+},
+{
+"k": "JRACLOUD-99653",
+"created": "2026-09-28 08:26:49",
+"due_set": "2026-10-08 01:15:14",
+"due_set_days": 9,
+"first_status": null,
+"res": null,
+"resolved": null
+},
+{
+"k": "ROVO-1261",
+"created": "2026-09-08 10:11:17",
+"due_set": "2026-09-08 10:59:52",
+"due_set_days": 0,
+"first_status": [
+"2026-10-01 18:07:21",
+"In Progress"
+],
+"res": "Fixed",
+"resolved": "2026-10-05T20:52:42.327+0000"
+}
+]

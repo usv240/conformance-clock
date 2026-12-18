@@ -1,0 +1,67 @@
+{
+ "microsoft/vscode": {
+  "a11y_bugs": 846,
+  "a11y_open_share": 0.089,
+  "other_bugs": 18847,
+  "other_open_share": 0.107,
+  "other_open_share_year_std": 0.128,
+  "a11y_median_days_to_close": 6,
+  "a11y_closed_n": 719,
+  "a11y_over_1y": 0.088,
+  "random_bug_median_days_to_close_year_std": 7,
+  "random_bug_closed_n": 628,
+  "random_over_1y": 0.07
+ },
+ "WordPress/gutenberg": {
+  "a11y_bugs": 578,
+  "a11y_open_share": 0.173,
+  "other_bugs": 6322,
+  "other_open_share": 0.071,
+  "other_open_share_year_std": 0.085,
+  "a11y_median_days_to_close": 40,
+  "a11y_closed_n": 461,
+  "a11y_over_1y": 0.273,
+  "random_bug_median_days_to_close_year_std": 25,
+  "random_bug_closed_n": 669,
+  "random_over_1y": 0.254
+ },
+ "grafana/grafana": {
+  "a11y_bugs": 0,
+  "a11y_open_share": null,
+  "other_bugs": 5125,
+  "other_open_share": 0.014,
+  "other_open_share_year_std": null,
+  "a11y_median_days_to_close": null,
+  "a11y_closed_n": 0,
+  "a11y_over_1y": 0.0,
+  "random_bug_median_days_to_close_year_std": null,
+  "random_bug_closed_n": 372,
+  "random_over_1y": 0.089
+ },
+ "home-assistant/frontend": {
+  "a11y_bugs": 34,
+  "a11y_open_share": 0.441,
+  "other_bugs": 2213,
+  "other_open_share": 0.005,
+  "other_open_share_year_std": 0.016,
+  "a11y_median_days_to_close": 361,
+  "a11y_closed_n": 17,
+  "a11y_over_1y": 0.471,
+  "random_bug_median_days_to_close_year_std": 36,
+  "random_bug_closed_n": 674,
+  "random_over_1y": 0.022
+ },
+ "mastodon/mastodon": {
+  "a11y_bugs": 4,
+  "a11y_open_share": 0.0,
+  "other_bugs": 1638,
+  "other_open_share": 0.0,
+  "other_open_share_year_std": 0.0,
+  "a11y_median_days_to_close": 64,
+  "a11y_closed_n": 3,
+  "a11y_over_1y": 0.0,
+  "random_bug_median_days_to_close_year_std": 2,
+  "random_bug_closed_n": 402,
+  "random_over_1y": 0.06
+ }
+}

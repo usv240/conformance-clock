@@ -1,0 +1,500 @@
+[
+ {
+  "id": 1,
+  "url": "https://github.com/topcoder-platform/community-app/issues/2743",
+  "truth": "1.4.3",
+  "truth_level": "AA"
+ },
+ {
+  "id": 2,
+  "url": "https://github.com/Esri/calcite-design-system/issues/5613",
+  "truth": "1.1.1",
+  "truth_level": "A"
+ },
+ {
+  "id": 3,
+  "url": "https://github.com/topcoder-platform/community-app/issues/2789",
+  "truth": "1.3.1",
+  "truth_level": "A"
+ },
+ {
+  "id": 4,
+  "url": "https://github.com/videojs/video.js/issues/7843",
+  "truth": "4.1.3",
+  "truth_level": "AA"
+ },
+ {
+  "id": 5,
+  "url": "https://github.com/eBay/mindpatterns/issues/19",
+  "truth": "1.4.1",
+  "truth_level": "A"
+ },
+ {
+  "id": 6,
+  "url": "https://github.com/vaadin/web-components/issues/88",
+  "truth": "1.1.1",
+  "truth_level": "A"
+ },
+ {
+  "id": 7,
+  "url": "https://github.com/devilry/devilry-django/issues/1205",
+  "truth": "2.4.4",
+  "truth_level": "A"
+ },
+ {
+  "id": 8,
+  "url": "https://github.com/vaadin/web-components/issues/137",
+  "truth": "2.4.3",
+  "truth_level": "A"
+ },
+ {
+  "id": 9,
+  "url": "https://github.com/wet-boew/wet-boew-styleguide/issues/403",
+  "truth": "1.1.1",
+  "truth_level": "A"
+ },
+ {
+  "id": 10,
+  "url": "https://github.com/thepassle/generic-components/issues/4",
+  "truth": "1.4.13",
+  "truth_level": "AA"
+ },
+ {
+  "id": 12,
+  "url": "https://github.com/elastic/eui/issues/5673",
+  "truth": "1.3.1",
+  "truth_level": "A"
+ },
+ {
+  "id": 13,
+  "url": "https://github.com/gcdevops/HRWhiteListing/issues/260",
+  "truth": "4.1.1",
+  "truth_level": "A"
+ },
+ {
+  "id": 14,
+  "url": "https://github.com/microsoft/fluentui/issues/16302",
+  "truth": "1.4.1",
+  "truth_level": "A"
+ },
+ {
+  "id": 15,
+  "url": "https://github.com/a11yproject/a11yproject.com/issues/1441",
+  "truth": "4.1.1",
+  "truth_level": "A"
+ },
+ {
+  "id": 16,
+  "url": "https://github.com/ParabolInc/parabol/issues/5260",
+  "truth": "4.1.2",
+  "truth_level": "A"
+ },
+ {
+  "id": 17,
+  "url": "https://github.com/bpetetot/conference-hall-beta/issues/858",
+  "truth": "1.1.1",
+  "truth_level": "A"
+ },
+ {
+  "id": 18,
+  "url": "https://github.com/Altinn/altinn-studio/issues/2079",
+  "truth": "1.4.1",
+  "truth_level": "A"
+ },
+ {
+  "id": 19,
+  "url": "https://github.com/carbon-design-system/carbon-components-angular/issues/2120",
+  "truth": "2.1.1",
+  "truth_level": "A"
+ },
+ {
+  "id": 20,
+  "url": "https://github.com/zetkin/call.zetk.in/issues/277",
+  "truth": "4.1.2",
+  "truth_level": "A"
+ },
+ {
+  "id": 21,
+  "url": "https://github.com/primefaces/primefaces/issues/7815",
+  "truth": "2.1.2",
+  "truth_level": "A"
+ },
+ {
+  "id": 23,
+  "url": "https://github.com/carbon-design-system/carbon/issues/9776",
+  "truth": "2.4.7",
+  "truth_level": "AA"
+ },
+ {
+  "id": 24,
+  "url": "https://github.com/cengage/react-magma/issues/427",
+  "truth": "1.3.1",
+  "truth_level": "A"
+ },
+ {
+  "id": 25,
+  "url": "https://github.com/microsoft/IIS.WebManager/issues/103",
+  "truth": "2.4.7",
+  "truth_level": "AA"
+ },
+ {
+  "id": 26,
+  "url": "https://github.com/ionic-team/ionic-framework/issues/18592",
+  "truth": "3.2.2",
+  "truth_level": "A"
+ },
+ {
+  "id": 28,
+  "url": "https://github.com/Esri/calcite-design-system/issues/5591",
+  "truth": "1.4.1",
+  "truth_level": "A"
+ },
+ {
+  "id": 29,
+  "url": "https://github.com/ampproject/amphtml/issues/32517",
+  "truth": "4.1.3",
+  "truth_level": "AA"
+ },
+ {
+  "id": 31,
+  "url": "https://github.com/a-ui/core_branding_scss/issues/162",
+  "truth": "1.1.1",
+  "truth_level": "A"
+ },
+ {
+  "id": 32,
+  "url": "https://github.com/navikt/aksel/issues/1358",
+  "truth": "2.4.3",
+  "truth_level": "A"
+ },
+ {
+  "id": 33,
+  "url": "https://github.com/elastic/kibana/issues/50992",
+  "truth": "4.1.1",
+  "truth_level": "A"
+ },
+ {
+  "id": 34,
+  "url": "https://github.com/ckeditor/ckeditor4/issues/3259",
+  "truth": "1.3.1",
+  "truth_level": "A"
+ },
+ {
+  "id": 35,
+  "url": "https://github.com/elastic/kibana/issues/114194",
+  "truth": "2.4.3",
+  "truth_level": "A"
+ },
+ {
+  "id": 36,
+  "url": "https://github.com/ampproject/amphtml/issues/31164",
+  "truth": "2.2.2",
+  "truth_level": "A"
+ },
+ {
+  "id": 37,
+  "url": "https://github.com/carbon-design-system/carbon/issues/8057",
+  "truth": "1.4.10",
+  "truth_level": "AA"
+ },
+ {
+  "id": 38,
+  "url": "https://github.com/dcatanzaro/cafecito/issues/32",
+  "truth": "1.4.3",
+  "truth_level": "AA"
+ },
+ {
+  "id": 39,
+  "url": "https://github.com/alphagov/govuk-design-system/issues/938",
+  "truth": "1.3.1",
+  "truth_level": "A"
+ },
+ {
+  "id": 40,
+  "url": "https://github.com/sparkdesignsystem/Backlog/issues/1370",
+  "truth": "1.4.10",
+  "truth_level": "AA"
+ },
+ {
+  "id": 41,
+  "url": "https://github.com/civiform/civiform/issues/3571",
+  "truth": "2.4.3",
+  "truth_level": "A"
+ },
+ {
+  "id": 42,
+  "url": "https://github.com/magda-io/magda/issues/1916",
+  "truth": "1.3.1",
+  "truth_level": "A"
+ },
+ {
+  "id": 43,
+  "url": "https://github.com/reach/reach-ui/issues/439",
+  "truth": "1.4.13",
+  "truth_level": "AA"
+ },
+ {
+  "id": 44,
+  "url": "https://github.com/FormidableLabs/nuka-carousel/issues/782",
+  "truth": "2.2.2",
+  "truth_level": "A"
+ },
+ {
+  "id": 45,
+  "url": "https://github.com/alphagov/accessible-autocomplete/issues/345",
+  "truth": "1.3.1",
+  "truth_level": "A"
+ },
+ {
+  "id": 46,
+  "url": "https://github.com/kausaltech/kausal-watch-ui/issues/24",
+  "truth": "4.1.2",
+  "truth_level": "A"
+ },
+ {
+  "id": 47,
+  "url": "https://github.com/civiform/civiform/issues/3555",
+  "truth": "1.3.1",
+  "truth_level": "A"
+ },
+ {
+  "id": 51,
+  "url": "https://github.com/necolas/normalize.css/issues/864",
+  "truth": "1.4.12",
+  "truth_level": "AA"
+ },
+ {
+  "id": 52,
+  "url": "https://github.com/vmware-archive/clarity/issues/4381",
+  "truth": "2.4.6",
+  "truth_level": "AA"
+ },
+ {
+  "id": 55,
+  "url": "https://github.com/WordPress/gutenberg/issues/15145",
+  "truth": "1.4.13",
+  "truth_level": "AA"
+ },
+ {
+  "id": 57,
+  "url": "https://github.com/gcdevops/HRWhiteListing/issues/253",
+  "truth": "4.1.2",
+  "truth_level": "A"
+ },
+ {
+  "id": 58,
+  "url": "https://github.com/a-ui/core_branding_scss/issues/148",
+  "truth": "1.1.1",
+  "truth_level": "A"
+ },
+ {
+  "id": 59,
+  "url": "https://github.com/microsoft/fluentui/issues/14987",
+  "truth": "1.4.13",
+  "truth_level": "AA"
+ },
+ {
+  "id": 61,
+  "url": "https://github.com/nationalarchives/ds-wagtail/issues/176",
+  "truth": "1.4.5",
+  "truth_level": "AA"
+ },
+ {
+  "id": 62,
+  "url": "https://github.com/elastic/eui/issues/5238",
+  "truth": "2.1.1",
+  "truth_level": "A"
+ },
+ {
+  "id": 64,
+  "url": "https://github.com/chakra-ui/chakra-ui/issues/6830",
+  "truth": "2.5.2",
+  "truth_level": "A"
+ },
+ {
+  "id": 65,
+  "url": "https://github.com/alphagov/govuk-frontend/issues/1399",
+  "truth": "4.1.1",
+  "truth_level": "A"
+ },
+ {
+  "id": 67,
+  "url": "https://github.com/joomla/joomla-cms/issues/30564",
+  "truth": "2.4.4",
+  "truth_level": "A"
+ },
+ {
+  "id": 68,
+  "url": "https://github.com/rubyforgood/voices-of-consent/issues/434",
+  "truth": "1.4.3",
+  "truth_level": "AA"
+ },
+ {
+  "id": 69,
+  "url": "https://github.com/ing-bank/lion/issues/368",
+  "truth": "1.4.13",
+  "truth_level": "AA"
+ },
+ {
+  "id": 72,
+  "url": "https://github.com/element-hq/element-web/issues/18442",
+  "truth": "2.2.2",
+  "truth_level": "A"
+ },
+ {
+  "id": 73,
+  "url": "https://github.com/avalonmediasystem/structured-metadata-editor-react/issues/68",
+  "truth": "1.2.2",
+  "truth_level": "A"
+ },
+ {
+  "id": 74,
+  "url": "https://github.com/cs-education/classTranscribe/issues/57",
+  "truth": "1.4.3",
+  "truth_level": "AA"
+ },
+ {
+  "id": 75,
+  "url": "https://github.com/microsoft/microsoft-ui-xaml/issues/2908",
+  "truth": "1.4.11",
+  "truth_level": "AA"
+ },
+ {
+  "id": 76,
+  "url": "https://github.com/isawnyu/isaw.web/issues/231",
+  "truth": "2.4.1",
+  "truth_level": "A"
+ },
+ {
+  "id": 77,
+  "url": "https://github.com/cds-snc/covid-alert-app/issues/390",
+  "truth": "1.4.3",
+  "truth_level": "AA"
+ },
+ {
+  "id": 78,
+  "url": "https://github.com/ampproject/amp.dev/issues/4506",
+  "truth": "1.4.3",
+  "truth_level": "AA"
+ },
+ {
+  "id": 79,
+  "url": "https://github.com/xaksis/vue-good-table/issues/888",
+  "truth": "1.4.1",
+  "truth_level": "A"
+ },
+ {
+  "id": 80,
+  "url": "https://github.com/twbs/bootstrap/issues/30727",
+  "truth": "1.3.1",
+  "truth_level": "A"
+ },
+ {
+  "id": 81,
+  "url": "https://github.com/cs-education/classTranscribe/issues/61",
+  "truth": "1.3.1",
+  "truth_level": "A"
+ },
+ {
+  "id": 82,
+  "url": "https://github.com/WordPress/gutenberg/issues/11044",
+  "truth": "2.5.3",
+  "truth_level": "A"
+ },
+ {
+  "id": 83,
+  "url": "https://github.com/instructure/tinymce-a11y-checker/issues/9",
+  "truth": "1.3.1",
+  "truth_level": "A"
+ },
+ {
+  "id": 84,
+  "url": "https://github.com/sparkdesignsystem/Backlog/issues/1369",
+  "truth": "3.2.3",
+  "truth_level": "AA"
+ },
+ {
+  "id": 85,
+  "url": "https://github.com/avalonmediasystem/structured-metadata-editor-react/issues/66",
+  "truth": "1.1.1",
+  "truth_level": "A"
+ },
+ {
+  "id": 86,
+  "url": "https://github.com/snapappointments/bootstrap-select/issues/2571",
+  "truth": "1.3.1",
+  "truth_level": "A"
+ },
+ {
+  "id": 88,
+  "url": "https://github.com/binick/binick.github.io/issues/29",
+  "truth": "1.3.1",
+  "truth_level": "A"
+ },
+ {
+  "id": 89,
+  "url": "https://github.com/microsoft/BotFramework-WebChat/issues/4393",
+  "truth": "1.3.1",
+  "truth_level": "A"
+ },
+ {
+  "id": 90,
+  "url": "https://github.com/US-EPA-CAMD/easey-ui/issues/2019",
+  "truth": "1.3.1",
+  "truth_level": "A"
+ },
+ {
+  "id": 91,
+  "url": "https://github.com/Leaflet/Leaflet/issues/6821",
+  "truth": "2.4.4",
+  "truth_level": "A"
+ },
+ {
+  "id": 92,
+  "url": "https://github.com/pkp/pkp-lib/issues/7851",
+  "truth": "1.4.1",
+  "truth_level": "A"
+ },
+ {
+  "id": 93,
+  "url": "https://github.com/cds-snc/covid-alert-app/issues/186",
+  "truth": "2.5.1",
+  "truth_level": "A"
+ },
+ {
+  "id": 94,
+  "url": "https://github.com/otavanopisto/pyramus/issues/1151",
+  "truth": "2.5.3",
+  "truth_level": "A"
+ },
+ {
+  "id": 96,
+  "url": "https://github.com/angular/components/issues/18730",
+  "truth": "1.4.11",
+  "truth_level": "AA"
+ },
+ {
+  "id": 97,
+  "url": "https://github.com/vmware-archive/clarity/issues/5461",
+  "truth": "4.1.2",
+  "truth_level": "A"
+ },
+ {
+  "id": 98,
+  "url": "https://github.com/GCTC-NTGC/gc-digital-talent/issues/5099",
+  "truth": "1.3.1",
+  "truth_level": "A"
+ },
+ {
+  "id": 99,
+  "url": "https://github.com/microsoft/BotFramework-WebChat/issues/4263",
+  "truth": "2.4.3",
+  "truth_level": "A"
+ },
+ {
+  "id": 100,
+  "url": "https://github.com/DFE-Digital/npd-find-and-explore/issues/597",
+  "truth": "4.1.1",
+  "truth_level": "A"
+ }
+]
