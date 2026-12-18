@@ -79,7 +79,9 @@ The same test is built into the app as one button (Health > Measure the suggesti
 - Another test fails the build on emoji, on em dashes, or on blaming words in customer copy.
 - The public statement page is checked by axe-core on every test run (no violations), and its text colours are measured against the 4.5:1 contrast rule in both the light and the dark scheme. That is an automated check, not a manual audit.
 - Anything a click can trigger that posts comments, spends the AI budget or changes a site-wide setting checks the person's permission first, and a test fails the build if that check is removed.
-- The spending meter counts every call. Our own rerun caught it counting 80 of 83 calls that finished together; the writes are now queued, and a test fails without the queue.
+- The spending meter counts every call. Our own rerun caught it counting 80 of 83 calls that finished together. Each AI call now writes its own usage record, so calls that finish together, in one run or in different ones, are all counted, and calls started together are checked against the $1.00 cap in turn. Tests cover both. One honest limit: calls running in separate functions at the same moment can each pass the cap by at most one call's cost.
+- The personal data report has a test that reads the app's own source and fails the build if an account ID is ever stored under a field the erasure does not know about.
+- 83 tests in all. A review of the newest code by a separate AI reviewer found nine defects; each was fixed with a test that fails without the fix.
 
 **Runs on Atlassian:** not eligible, by choice. The public statement page and the developer API are web triggers, and an accessibility statement is meant to be public. Dropping both would keep the badge, with the statement inside Jira plus Markdown export.
 

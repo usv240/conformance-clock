@@ -128,6 +128,6 @@ We tested the tools through Rovo chat. We have not tested them from an external 
 ```bash
 cd app
 npm install
-npm test        # 77 tests, including an axe-core check of the public statement page
+npm test        # 83 tests, including an axe-core check of the public statement page
 npx forge lint  # 0 errors, 1 expected warning (app.rovo needs a newer Forge CLI)
 ```

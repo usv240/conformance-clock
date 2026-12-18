@@ -41,7 +41,7 @@ Checklists on stories and workflow gates work before a failure exists, and repor
 ```bash
 cd app
 npm install
-npm test          # 77 tests: domain rules, the statement lock, safety guards, copy rules, accuracy scorer, public page accessibility, the spending meter, personal data
+npm test          # 83 tests: domain rules, the statement lock, safety guards, copy rules, accuracy scorer, public page accessibility, the spending meter, personal data
 npx forge lint    # 0 errors; 1 expected warning about app.rovo (needs a newer Forge CLI)
 ```
 
