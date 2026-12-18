@@ -124,14 +124,14 @@ Checklist and gate apps attach WCAG criteria to a story and hold a transition un
 
 From our development site and the constructed Larkspur Outfitters sample project. The public repository carries them in `evidence/screenshots-public/`, cropped to the app.
 
-1. `1-overview-finding.jpg`: the Overview leads with one finding: "Fully conformant is locked by 3 open confirmed failures and 11 bugs not assessed yet", the next fix-by date, and one click to the clock.
-2. `2-clock.jpg`: every in-scope bug by fix-by date, with level, journey and days left.
+1. `1-overview-finding.jpg`: the Overview leads with one finding: "Fully conformant is locked by 4 open confirmed failures and 15 bugs not assessed yet", the next fix-by date, and one click to the clock.
+2. `2-clock.jpg`: every in-scope bug by fix-by date, with level, journey and days left. The first one is 6 days overdue.
 3. `3-statement-lock.jpg`: "Fully conformant" is disabled for two reasons, each listed with links: three open failures with their criteria and dates, and the bugs nobody has assessed yet.
 4. `4-statement-rows-signed.jpg`: each statement row signed by a named person; publishing waits for every signature.
 5. `5-policy.jpg`: the policy table of days by level and journey, editable by a project admin.
 6. `6-import-preview.jpg`: the sample audit CSV previewed before anything is created.
 7. `7-developer-live-call.jpg`: the developer API's status check run live from inside Jira.
-8. `8-health-measured-run.jpg`: Health shows the daily check, the AI spend against the $1.00 cap, and the one-button accuracy rerun.
+8. `8-health-measured-run.jpg`: Health shows the AI spend against the $1.00 cap, the 18 Dec accuracy rerun (61 and 71 of 83, $0.1524) and the weekly personal data report.
 9. `9-rovo-agent.jpg`: the Conformance Clock Rovo agent answering "Can project CLOCK claim fully conformant, and is checkout clear to ship?".
 10. `10-issue-panel.jpg`: the issue panel on a confirmed checkout bug: criterion text, fix-by date, the policy reason, and the reminder comment from the daily check.
 11. `11-public-statement.jpg`: the published statement on its public page, with each known issue and its fix-by date.
