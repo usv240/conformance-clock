@@ -127,7 +127,7 @@ Checklist and gate apps attach WCAG criteria to a story and hold a transition un
 
 From our development site and the constructed Larkspur Outfitters sample project. The public repository carries them in `evidence/screenshots-public/`, cropped to the app.
 
-1. `1-overview-finding.jpg`: the Overview leads with one finding: "Fully conformant is locked by 4 open confirmed failures and 15 bugs not assessed yet", the next fix-by date, and one click to the clock.
+1. `1-overview-finding.jpg`: the Overview leads with one finding: "Fully conformant is locked by 4 open confirmed failures and 15 bugs not assessed yet", then four figures (overdue, due within 7 days, due later, not assessed yet), the most urgent bug and its fix-by date, and one click to the clock.
 2. `2-clock.jpg`: every in-scope bug by fix-by date, with level, journey and days left. The first one is 6 days overdue.
 3. `3-statement-lock.jpg`: "Fully conformant" is disabled for two reasons, each listed with links: three open failures with their criteria and dates, and the bugs nobody has assessed yet.
 4. `4-statement-rows-signed.jpg`: each statement row signed by a named person; publishing waits for every signature.
