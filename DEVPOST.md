@@ -96,10 +96,11 @@ The app is deployed to production for the judges' install link. **Live** on our 
 - the developer API (key checks and the in-app live call);
 - the CSV import (preview, then 5 bugs created with their audit dates) and the sample seeding;
 - the AI spending cap and its display;
-- the in-app accuracy rerun (run once, 83 Forge LLM calls).
+- the in-app accuracy rerun (run once, 83 Forge LLM calls);
+- the panel's "Suggest criteria" button (19 Dec, on a sample payment bug: 1.4.1 Use of Color, 3.3.1 Error Identification and 4.1.3 Status Messages, each with the sentence of the report behind it; $0.00135, 1.7 seconds).
 
 **Ready for the next step:**
-- The panel's "Suggest criteria" button and the second opinion run on the same prompt and the same Forge LLM path that answered 83 times in the 18 Dec rerun. AI starts switched off on every site, so a Jira admin turns it on first.
+- The second opinion runs on the same Forge LLM path as Suggest criteria. Its first live run on 19 Dec returned a full argument for 3.3.1, and we are giving each side a longer reply limit before the final build. AI starts switched off on every site, so a Jira admin turns it on first.
 - The MCP tools reach an external client once a site admin turns on external MCP access; in Rovo chat they answer today.
 
 ## Rivals
