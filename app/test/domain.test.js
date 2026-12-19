@@ -10,7 +10,7 @@ import {
 } from '../src/domain/statement.js';
 import { renderHtml, renderMarkdown, escapeHtml } from '../src/domain/statementHtml.js';
 import { parseSuggestions, SUGGESTABLE, buildMessages, responseText } from '../src/domain/suggest.js';
-import { parseArgument, parseSummary, pickContenders, isComplete } from '../src/domain/debate.js';
+import { parseArgument, parseSummary, pickContenders, isComplete, partialField } from '../src/domain/debate.js';
 import { parseCsv, readAudit } from '../src/domain/csv.js';
 import { pickBugType } from '../src/domain/issueType.js';
 import { conformanceStatus } from '../src/domain/status.js';
@@ -266,7 +266,20 @@ test('debate: a reply cut off at the token cap is marked missing, never "weak"',
   assert.equal(side.missing, true);
   assert.equal(side.strength, null);
   assert.equal(side.argument, '');
+  // A cut-off summary with no complete sentence yields nothing.
   assert.equal(parseSummary('{"summary":"Both sides agree the border is red but differ on'), '');
+  // A cut-off summary keeps its complete sentences only.
+  assert.equal(
+    parseSummary('{"summary":"Both sides agree the only cue is a red border. They differ on whether text is required, which the'),
+    'Both sides agree the only cue is a red border.',
+  );
+  // Prose before the JSON (the second live failure on 19 Dec) does not hide a whole reply.
+  assert.equal(
+    parseSummary('Let me compare the two arguments first.\n\n{"summary":"They differ on whether \\"announced\\" text is required."}'),
+    'They differ on whether "announced" text is required.',
+  );
+  // A field name inside prose with no opening quote after it is not mistaken for the field.
+  assert.equal(partialField('no json here', 'summary'), '');
   // Complete only when both sides and the summary came back; only then is it cached.
   const ok = parseArgument('{"argument":"x","strength":"moderate"}');
   assert.equal(isComplete(ok, ok, 'They differ.'), true);

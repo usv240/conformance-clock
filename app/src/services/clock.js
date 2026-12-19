@@ -229,7 +229,8 @@ export const secondOpinion = async (issueKey, accountId) => {
   const [a, b] = pair;
   // Output caps leave room for the JSON wrapper around a 60-word argument and a 2-sentence
   // summary. 300 and 200 were too tight: a live run on 19 Dec hit them exactly and the JSON
-  // was cut off. Both stay under the budget's per-call ceiling (maxTokensPerCall, 800).
+  // was cut off; a second run hit a 400 summary cap too, so the summary (the last call) gets
+  // the budget's full per-call ceiling (maxTokensPerCall, 800). The advocates came back in full at 600.
   const [ra, rb] = await Promise.all([
     budgetedChat({ purpose: 'debate-for', model: policy.model, messages: advocateMessages(a, b, issue.summary, issue.descriptionText), maxTokens: 600 }),
     budgetedChat({ purpose: 'debate-against', model: policy.model, messages: advocateMessages(b, a, issue.summary, issue.descriptionText), maxTokens: 600 }),
@@ -239,7 +240,7 @@ export const secondOpinion = async (issueKey, accountId) => {
   // With neither argument there is nothing to summarise, so that call is skipped (no cost).
   const rs = argA.missing && argB.missing
     ? { text: '', costUsd: 0 }
-    : await budgetedChat({ purpose: 'debate-summary', model: policy.model, messages: summaryMessages(a, b, argA, argB), maxTokens: 400 });
+    : await budgetedChat({ purpose: 'debate-summary', model: policy.model, messages: summaryMessages(a, b, argA, argB), maxTokens: 800 });
   const summary = parseSummary(rs.text);
   const complete = isComplete(argA, argB, summary);
   const out = { a: { sc: a, ...argA }, b: { sc: b, ...argB }, summary, complete, costUsd: ra.costUsd + rb.costUsd + rs.costUsd };

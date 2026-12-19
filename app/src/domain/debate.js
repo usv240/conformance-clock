@@ -24,7 +24,7 @@ export const advocateMessages = (sc, other, title, body) => [
         `Argue that it fails ${describe(sc)}`,
         `The other side argues for ${describe(other)}`,
         'Use only facts in the report. If your side is weak, say so.',
-        'Answer with JSON only: {"argument":"at most 60 words","strength":"strong|moderate|weak"}',
+        'Reply with exactly one JSON object and nothing before or after it: {"argument":"at most 60 words","strength":"strong|moderate|weak"}',
       ].join('\n'),
     }],
   },
@@ -39,8 +39,9 @@ export const summaryMessages = (a, b, argA, argB) => [
       type: 'text',
       text: [
         'Two arguments about which WCAG criterion a bug fails are below.',
-        'Summarise where they disagree and what fact in the report would settle it, in at most 2 sentences.',
-        'Do not pick for the reader. Answer with JSON only: {"summary":"..."}',
+        'Summarise where they disagree and what fact in the report would settle it, in at most 2 sentences and at most 45 words.',
+        'Do not pick for the reader. Do not explain your reasoning.',
+        'Reply with exactly one JSON object and nothing before or after it: {"summary":"..."}',
       ].join('\n'),
     }],
   },
@@ -65,7 +66,28 @@ export const parseArgument = (text) => {
   return { argument, strength: STRENGTHS.includes(p.strength) ? p.strength : null };
 };
 
-export const parseSummary = (text) => String((firstJson(text) || {}).summary || '').trim().slice(0, 600);
+/**
+ * The usable part of a JSON string field whose reply was cut off before the closing quote:
+ * the text after `"field":"` up to its last full stop, so only whole sentences are kept.
+ * Returns '' when there is no such field or no complete sentence in it.
+ */
+export const partialField = (text, field) => {
+  const m = String(text || '').match(new RegExp(`"${field}"\\s*:\\s*"((?:[^"\\\\]|\\\\.)*)`));
+  if (!m) return '';
+  const body = m[1].replace(/\\"/g, '"').replace(/\\n/g, ' ').replace(/\\\\/g, '\\');
+  const stop = body.lastIndexOf('.');
+  return stop > 0 ? body.slice(0, stop + 1).trim() : '';
+};
+
+/**
+ * The neutral summary. A whole JSON reply is used as is, even with prose before it. A reply
+ * cut off at the token cap keeps its complete sentences (see partialField), because a
+ * one-sentence summary is still useful and the person decides either way.
+ */
+export const parseSummary = (text) => {
+  const whole = String((firstJson(text) || {}).summary || '').trim();
+  return (whole || partialField(text, 'summary')).slice(0, 600);
+};
 
 /** True when every part of a second opinion came back, so it is worth keeping for the day. */
 export const isComplete = (argA, argB, summary) => !argA.missing && !argB.missing && Boolean(summary);

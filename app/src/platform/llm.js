@@ -120,10 +120,23 @@ const callAndRecord = async ({ purpose, useModel, cap, credits, messages }) => {
     logError('llm.meter.failed', err, { purpose });
   }
   const ms = Date.now() - started;
-  log('llm.call', { purpose, model: useModel, inputTokens: usage.input_tokens, outputTokens: usage.output_tokens, usd: Number(cost.toFixed(5)), ms });
-  const text = (response.choices?.[0]?.message?.content || [])
+  const content = response.choices?.[0]?.message?.content || [];
+  const text = content
     .filter((c) => c.type === 'text')
     .map((c) => c.text)
     .join('');
+  // For diagnosing replies cut off at the cap: the kinds of content blocks returned, the stop
+  // reason and the visible text length. Never the text itself, which can quote a bug report.
+  log('llm.call', {
+    purpose,
+    model: useModel,
+    inputTokens: usage.input_tokens,
+    outputTokens: usage.output_tokens,
+    usd: Number(cost.toFixed(5)),
+    ms,
+    blocks: content.map((c) => c.type),
+    stop: response.choices?.[0]?.finish_reason || response.choices?.[0]?.stop_reason || null,
+    textChars: text.length,
+  });
   return { text, usage, costUsd: cost, ms, model: useModel };
 };
