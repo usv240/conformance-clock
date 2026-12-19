@@ -55,7 +55,7 @@ Every figure below was computed by us from public trackers. The scripts and thei
 | Same test, Claude Sonnet 5.5 | First 75.9% (63 of 83); top three 83.1% (69 of 83); level 94.0% | Same set and scoring. Sonnet costs 4 times as much per token, so Haiku is the default. |
 | Date rule, end to end on a live site | 3 of 3 confirmed bugs got the expected date (22 Dec 2026, 22 Dec 2026, 6 Feb 2027) | Three sample bugs confirmed in the panel; dates read back from the field and found by JQL. |
 | Statement lock, live | "Fully conformant" refused with 3 open confirmed failures; publish refused until all 3 rows were signed | Checked in the UI. The lock is also enforced when saving and when publishing, and unit tests cover both. |
-| Rovo agent, live | Answered that CLOCK can't claim fully conformant (3 open confirmed failures, 11 not yet assessed) and that checkout is not clear to ship | Rovo chat on the demo site, using the app's Conformance status action, which reads Jira as the person asking. |
+| Rovo agent, live | Answered that CLOCK can't claim fully conformant (3 open confirmed failures, 11 not yet assessed) and that checkout is not clear to ship | Rovo chat on the demo site, using the app's Conformance status action, which searches and reads work items as the person asking. |
 
 The most common miss is 1.3.1 against 4.1.2, which human auditors also argue about. The date depends only on the level and the journey, and the level is right far more often than the exact criterion, so a near miss usually still gives the right date. A person confirms every criterion anyway.
 
@@ -75,13 +75,13 @@ The same test is built into the app as one button (Health > Measure the suggesti
 **Safety is tested, not promised:**
 
 - The guarded Jira client has exactly four write routes: the app's field, its issue property, comments, and creating an issue (for import and the sample).
-- A test fails the build if any other file calls Jira, if a read-only handler (Rovo, MCP, triggers, web) imports a statement-changing service, or if a resolver or action reads Jira as the app instead of as the person asking.
+- A test fails the build if any other file calls Jira, if a read-only handler (Rovo, MCP, triggers, web) imports a statement-changing service, or if a resolver or action searches or reads work items as the app instead of as the person asking. A few lookups that reveal no work item content (display names, the space's work types, the app's own field and property) are made as the app.
 - Another test fails the build on emoji, on em dashes, or on blaming words in customer copy.
 - The public statement page is checked by axe-core on every test run (no violations), and its text colours are measured against the 4.5:1 contrast rule in both the light and the dark scheme. That is an automated check, not a manual audit.
 - Anything a click can trigger that posts comments, spends the AI budget or changes a site-wide setting checks the person's permission first, and a test fails the build if that check is removed.
 - The spending meter counts every call. Our own rerun caught it counting 80 of 83 calls that finished together. Each AI call now writes its own usage record, so calls that finish together, in one run or in different ones, are all counted, and calls started together are checked against the $1.00 cap in turn. Tests cover both. One honest limit: calls running in separate functions at the same moment can each pass the cap by at most one call's cost.
 - The personal data report has a test that reads the app's own source and fails the build if an account ID is ever stored under a field the erasure does not know about.
-- 83 tests in all. A review of the newest code by a separate AI reviewer found nine defects; each was fixed with a test that fails without the fix.
+- 84 tests in all. A review of the newest code by a separate AI reviewer found nine defects; each was fixed with a test that fails without the fix.
 
 **Runs on Atlassian:** not eligible, by choice. The public statement page and the developer API are web triggers, and an accessibility statement is meant to be public. Dropping both would keep the badge, with the statement inside Jira plus Markdown export.
 
@@ -133,7 +133,7 @@ From our development site and the constructed Larkspur Outfitters sample project
 5. `5-policy.jpg`: the policy table of days by level and journey, editable by a project admin.
 6. `6-import-preview.jpg`: the sample audit CSV previewed before anything is created.
 7. `7-developer-live-call.jpg`: the developer API's status check run live from inside Jira.
-8. `8-health-measured-run.jpg`: Health shows the AI spend against the $1.00 cap, the 18 Dec accuracy rerun (61 and 71 of 83, $0.1524) and the weekly personal data report.
+8. `8-health-measured-run.jpg`: Health shows the AI spend against the $1.00 cap, the 18 Dec accuracy rerun (61 and 71 of 83, $0.1524) and the weekly personal data report. The meter in this shot reads $0.1471 for 80 calls: it was taken before the counting fix described above, and is the under-count that fix closes.
 9. `9-rovo-agent.jpg`: the Conformance Clock Rovo agent answering "Can project CLOCK claim fully conformant, and is checkout clear to ship?".
 10. `10-issue-panel.jpg`: the issue panel on a confirmed checkout bug: criterion text, fix-by date, the policy reason, and the reminder comment from the daily check.
 11. `11-public-statement.jpg`: the published statement on its public page, with each known issue and its fix-by date.

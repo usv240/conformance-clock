@@ -12,6 +12,7 @@ import { renderHtml, renderMarkdown, escapeHtml } from '../src/domain/statementH
 import { parseSuggestions, SUGGESTABLE, buildMessages, responseText } from '../src/domain/suggest.js';
 import { parseArgument, parseSummary, pickContenders } from '../src/domain/debate.js';
 import { parseCsv, readAudit } from '../src/domain/csv.js';
+import { pickBugType } from '../src/domain/issueType.js';
 import { conformanceStatus } from '../src/domain/status.js';
 import { thresholdFor, commentsToPost, MAX_COMMENTS_PER_RUN } from '../src/domain/sweep.js';
 import { sampleCsv } from '../src/seed/presets.js';
@@ -405,4 +406,17 @@ test('budget: dollar pricing, off by default, $1 daily cap enforced before the c
   const r = checkBudget({ budget: on, spentTodayUsd: 0.999, worstCaseUsd: w });
   assert.equal(r.code, 'BUDGET_REACHED');
   assert.match(r.message, /\$1\.00 of \$1\.00/);
+});
+
+test('sample bugs and imports use Bug, then Task, never an Epic or a sub-task', () => {
+  const epic = { id: '1', name: 'Epic', hierarchyLevel: 1, subtask: false };
+  const sub = { id: '2', name: 'Subtask', hierarchyLevel: -1, subtask: true };
+  const task = { id: '3', name: 'Task', hierarchyLevel: 0, subtask: false };
+  const bug = { id: '4', name: 'Bug', hierarchyLevel: 0, subtask: false };
+  const story = { id: '5', name: 'Story', hierarchyLevel: 0, subtask: false };
+  assert.equal(pickBugType([epic, sub, task, bug]).id, '4');
+  assert.equal(pickBugType([epic, sub, story, task]).id, '3');
+  assert.equal(pickBugType([epic, sub, story]).id, '5');
+  assert.equal(pickBugType([epic, sub]), null);
+  assert.equal(pickBugType([{ id: '6', name: 'Bug', subtask: false }]).id, '6');
 });

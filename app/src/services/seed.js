@@ -6,6 +6,7 @@ import { createIssue, getProject, searchIssues, canAdministerProject, writeClock
 import { audit, rememberProject } from '../platform/store.js';
 import { SAMPLE_BUGS } from '../seed/larkspur.js';
 import { addDays, formatDate } from '../domain/dates.js';
+import { pickBugType } from '../domain/issueType.js';
 
 export const seedSample = async (projectKey, accountId) => {
   if (!(await canAdministerProject(projectKey))) throw new Error('Only a project admin can load sample data.');
@@ -13,7 +14,8 @@ export const seedSample = async (projectKey, accountId) => {
   if (!/sample/i.test(project.name)) {
     throw new Error('Sample data loads only into a project whose name contains "sample", so a real backlog is never touched.');
   }
-  const bug = project.issueTypes.find((t) => t.name === 'Bug') || project.issueTypes.find((t) => !t.subtask);
+  const bug = pickBugType(project.issueTypes);
+  if (!bug) throw new Error('This space has no Bug, Task or other standard work type to create the bugs as. Add one in Space settings, Work types.');
   const existing = await searchIssues(`project = "${projectKey}" AND labels = "larkspur-sample"`, ['summary'], { max: 500 });
   const have = new Set(existing.map((i) => i.fields.summary));
   const created = [];

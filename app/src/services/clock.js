@@ -24,6 +24,7 @@ import { readAudit, MAX_ROWS as MAX_IMPORT } from '../domain/csv.js';
 import { conformanceStatus } from '../domain/status.js';
 import { commentsToPost, MAX_COMMENTS_PER_RUN } from '../domain/sweep.js';
 import { plain } from '../domain/adf.js';
+import { pickBugType } from '../domain/issueType.js';
 import { CLOSED_ACCOUNT, CLOSED_ACCOUNT_NAME } from '../domain/privacy.js';
 
 const FIELDS = ['summary', 'description', 'labels', 'components', 'resolution', 'created', 'status', 'issuetype', 'project'];
@@ -469,7 +470,8 @@ export const applyImport = async (projectKey, csvText, accountId) => {
   const { rows } = readAudit(csvText, policy.journeys.map((j) => j.key), todayUtc());
   if (rows.length > MAX_IMPORT) throw new Error(`An import can create at most ${MAX_IMPORT} issues at a time. Split the file and import it in parts.`);
   const project = await getProject(projectKey);
-  const bug = project.issueTypes.find((t) => t.name === 'Bug') || project.issueTypes.find((t) => !t.subtask);
+  const bug = pickBugType(project.issueTypes);
+  if (!bug) throw new Error('This space has no Bug, Task or other standard work type to create the bugs as. Add one in Space settings, Work types.');
   const created = [];
   for (const r of rows.filter((x) => x.summary && x.summary.length <= 250)) {
     const lines = [

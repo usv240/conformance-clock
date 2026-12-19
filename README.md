@@ -41,7 +41,7 @@ Checklists on stories and workflow gates work before a failure exists, and repor
 ```bash
 cd app
 npm install
-npm test          # 83 tests: domain rules, the statement lock, safety guards, copy rules, accuracy scorer, public page accessibility, the spending meter, personal data
+npm test          # 84 tests: domain rules, the statement lock, safety guards, copy rules, accuracy scorer, public page accessibility, the spending meter, personal data
 npx forge lint    # 0 errors; 1 expected warning about app.rovo (needs a newer Forge CLI)
 ```
 
@@ -64,7 +64,7 @@ The app needs five scopes, all explained in [TESTING.md](TESTING.md#why-each-sco
   - creating an issue, as the signed-in user, with only a summary, description, labels and issue type. This is used by the sample seed and the CSV import.
 
   A test fails the build if any file other than the client calls Jira, or if the client gains another write route.
-- UI resolvers, Rovo actions and MCP tools read Jira as the signed-in person, so Jira's own permissions decide what each person sees. Resolvers take the project from the Forge context, never from the request. A test fails the build otherwise.
+- UI resolvers, Rovo actions and MCP tools search and read work items as the signed-in person, so Jira's own permissions decide what each person sees. A few lookups that reveal no work item content (display names, the space's work types, the app's own field and property) are made as the app. Resolvers take the project from the Forge context, never from the request. A test fails the build otherwise.
 - "Fully conformant" is locked while a confirmed Level A or AA failure is open or a bug on the clock is unassessed. This is enforced when saving and when publishing, and `test/statement.test.js` runs both with Jira mocked.
 - Only the UI resolvers can change a statement. Rovo, MCP, triggers and web triggers are read-only, and a test checks the imports of each handler.
 - Every Forge LLM call goes through one function that checks the budget first: AI off by default, and at most $1.00 per site per UTC day.
