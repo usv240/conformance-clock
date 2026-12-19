@@ -35,6 +35,7 @@ Checklists on stories and workflow gates work before a failure exists, and repor
 | `data/`, `evidence/` | The scripts behind every figure in DEVPOST.md, and their result files |
 | `evidence/screenshots-public/` | The 12 screenshots, cropped to the app |
 | `scripts/` | The script that makes the public screenshot copies |
+| `skills/conformance-clock/SKILL.md` | An open-source skill file that teaches any MCP client (Claude, Cursor and others) to use the two Conformance Clock tools well |
 
 ## Run the checks
 
