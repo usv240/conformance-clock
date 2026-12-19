@@ -110,7 +110,7 @@ The agent reads only. It cannot confirm a bug, sign a row or publish.
 The same two actions are served as MCP tools through the app's `rovo:mcp` module, for coding agents to check before they ship a change.
 
 1. A site admin turns on external MCP access for the app in Atlassian Administration.
-2. Connect an MCP client to Atlassian's remote MCP server and sign in. The tools `conformance-status` and `explain-fix-by` appear.
+2. Add `https://mcp.atlassian.com/forge/862bc5fb-53f8-428d-9796-b31a5c0abf02` to any MCP client that takes a remote server, sign in when it asks, and choose your site. The tools `conformance-status` and `explain-fix-by` appear.
 
 We ran the tools through Rovo chat. An external MCP client reaches them once the admin setting above is on. The open skill file [skills/conformance-clock/SKILL.md](skills/conformance-clock/SKILL.md) teaches any MCP client how to use them.
 

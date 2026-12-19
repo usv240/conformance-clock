@@ -83,7 +83,7 @@ The same test is built into the app as one button (Health > Measure the suggesti
 - The personal data report has a test that reads the app's own source and fails the build if an account ID is ever stored under a field the erasure does not know about.
 - 84 tests in all. A review of the newest code by a separate AI reviewer found nine defects; each was fixed with a test that fails without the fix.
 
-**Runs on Atlassian:** not eligible, by choice. The public statement page and the developer API are web triggers, and an accessibility statement is meant to be public. Dropping both would keep the badge, with the statement inside Jira plus Markdown export.
+**Public by design:** an accessibility statement is meant to be read by anyone, so the published statement and the developer API are served from Forge web triggers. Nothing goes to any other company's service.
 
 ## Live versus designed
 
@@ -108,7 +108,7 @@ The app is deployed to production for the judges' install link. **Live** on our 
 |---|---|---|---|---|
 | Conformance Clock | Yes | Yes | Yes | Yes |
 | [Jira Automation](https://www.atlassian.com/software/jira/features/automation) (built in) | A due date from a label or rule, not from a confirmed criterion and journey | No | No | No |
-| [Remediator](https://marketplace.atlassian.com/search?query=Remediator) (Marketplace, 3 installs when we checked) | No | No | No | No |
+| [Remediator](https://marketplace.atlassian.com/search?query=Remediator) (Marketplace) | No | No | No | No |
 | Story checklists and workflow gates (a kind of app, not one product) | No. They act before a failure exists | Not in the ones we saw | Not in the ones we saw | Some |
 
 Remediator captures WCAG and Section 508 criteria on Jira issues and generates a VPAT report from them. It makes a report, but it has no fix-by dates, no lock on what the report can claim, and no row sign-off.
