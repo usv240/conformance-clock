@@ -4,7 +4,7 @@
  */
 import React, { useState } from 'react';
 import { Stack, Inline, Text, Heading, Link, List, ListItem, DynamicTable, SectionMessage, Button, Lozenge } from '@forge/react';
-import { Info, fmtDate } from '../shared.jsx';
+import { Info, fmtDate, daysFrom } from '../shared.jsx';
 import { INFO, MODULES } from '../copy.js';
 
 // Each row: where, what was counted, and how (with the limit). Scripts and data: conformance-clock/data and evidence.
@@ -39,6 +39,36 @@ const nextDue = (rows) =>
 
 const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
 
+/**
+ * One headline figure: a small grey label over a large number. These are type, not tiles:
+ * no box, no icon, so the four of them read as one line of facts about the clock.
+ */
+const Figure = ({ label, value, info }) => (
+  <Stack space="space.050">
+    <Inline space="space.050" alignBlock="center">
+      <Text size="small" color="color.text.subtle">{label}</Text>
+      {info}
+    </Inline>
+    <Heading size="large" as="h3">{String(value)}</Heading>
+  </Stack>
+);
+
+/**
+ * Where every open confirmed failure stands against its date, plus the bugs nobody has assessed.
+ * Overdue, due within 7 days and later add up to the open confirmed failures in the headline.
+ */
+const Figures = ({ c }) => {
+  const later = Math.max(0, c.open - c.overdue - c.due7);
+  return (
+    <Inline space="space.600" shouldWrap>
+      <Figure label="Overdue" value={c.overdue} info={<Info topic="overdue failures">{INFO.overdue}</Info>} />
+      <Figure label="Due within 7 days" value={c.due7} info={<Info topic="failures due within 7 days">{INFO.dueSoon}</Info>} />
+      <Figure label="Due later" value={later} info={<Info topic="failures due later">{INFO.dueLater}</Info>} />
+      <Figure label="Not assessed yet" value={c.notAssessed} info={<Info topic="bugs not assessed yet">{INFO.notAssessed}</Info>} />
+    </Inline>
+  );
+};
+
 /** The screen's one finding: can the statement say "fully conformant", and what is due next. */
 const Finding = ({ clock, goTo }) => {
   const next = nextDue(clock.rows);
@@ -50,10 +80,12 @@ const Finding = ({ clock, goTo }) => {
   const headline = clock.fullyPossible
     ? `No open confirmed failures and nothing left to assess at Level ${clock.target}: the statement can say fully conformant`
     : `Fully conformant is locked by ${lockedBy}`;
-  const detail = [
-    next ? `Next fix-by date ${fmtDate(next.fixBy)} (${next.key}, Level ${next.level}).` : null,
-    `${c.due7} due within 7 days, ${c.overdue} overdue, ${plural(c.notAssessed, 'bug', 'bugs')} not assessed yet, ${c.inScope} on the clock in all.`,
-  ].filter(Boolean).join(' ');
+  // The most urgent bug, named beside the action: the soonest fix-by date among open confirmed failures.
+  const left = next ? daysFrom(clock.today, next.fixBy) : null;
+  const when = left === null ? '' : left < 0 ? `overdue ${plural(-left, 'day', 'days')}` : left === 0 ? 'due today' : `due in ${plural(left, 'day', 'days')}`;
+  const urgent = next ? `WCAG ${next.criterion}, Level ${next.level}, fix by ${fmtDate(next.fixBy)}, ${when}.` : null;
+  const settled = Math.max(0, c.inScope - c.open - c.notAssessed);
+  const total = `${plural(c.inScope, 'bug', 'bugs')} on the clock in all${settled ? `, ${settled} of them fixed or not a WCAG failure` : ''}.`;
   return (
     <Stack space="space.150">
       <Inline space="space.100" alignBlock="center" shouldWrap>
@@ -66,7 +98,15 @@ const Finding = ({ clock, goTo }) => {
         <Text size="small" color="color.text.subtle">{`${fmtDate(clock.today)}, target WCAG 2.2 Level ${clock.target}`}</Text>
       </Inline>
       <Heading size="medium" as="h2">{headline}</Heading>
-      <Text>{detail}</Text>
+      {c.inScope ? <Figures c={c} /> : null}
+      {next ? (
+        <Inline space="space.100" alignBlock="baseline" shouldWrap>
+          <Text>Most urgent:</Text>
+          <Link href={`/browse/${next.key}`}>{next.key}</Link>
+          <Text>{urgent}</Text>
+        </Inline>
+      ) : null}
+      <Text size="small" color="color.text.subtle">{total}</Text>
       <Inline space="space.100">
         <Button appearance="primary" onClick={() => goTo('clock')}>Open the clock</Button>
         <Button onClick={() => goTo('statement')}>Open the statement</Button>

@@ -19,7 +19,7 @@ import {
 } from '../domain/statement.js';
 import { renderHtml, renderMarkdown } from '../domain/statementHtml.js';
 import { buildMessages, parseSuggestions } from '../domain/suggest.js';
-import { advocateMessages, summaryMessages, parseArgument, parseSummary, pickContenders } from '../domain/debate.js';
+import { advocateMessages, summaryMessages, parseArgument, parseSummary, pickContenders, isComplete } from '../domain/debate.js';
 import { readAudit, MAX_ROWS as MAX_IMPORT } from '../domain/csv.js';
 import { conformanceStatus } from '../domain/status.js';
 import { commentsToPost, MAX_COMMENTS_PER_RUN } from '../domain/sweep.js';
@@ -223,17 +223,29 @@ export const secondOpinion = async (issueKey, accountId) => {
   if (!pair) throw new Error('A second opinion needs at least two suggestions. Run Suggest first.');
   const cacheKey = keys.debate(issueKey, todayUtc());
   const cached = await get(cacheKey);
-  if (cached) return { ...cached, cached: true };
+  // Reuse only an opinion marked complete. Entries saved before the flag existed may hold a
+  // cut-off reply (19 Dec), so they are ignored and asked again.
+  if (cached?.complete) return { ...cached, cached: true };
   const [a, b] = pair;
+  // Output caps leave room for the JSON wrapper around a 60-word argument and a 2-sentence
+  // summary. 300 and 200 were too tight: a live run on 19 Dec hit them exactly and the JSON
+  // was cut off. Both stay under the budget's per-call ceiling (maxTokensPerCall, 800).
   const [ra, rb] = await Promise.all([
-    budgetedChat({ purpose: 'debate-for', model: policy.model, messages: advocateMessages(a, b, issue.summary, issue.descriptionText), maxTokens: 300 }),
-    budgetedChat({ purpose: 'debate-against', model: policy.model, messages: advocateMessages(b, a, issue.summary, issue.descriptionText), maxTokens: 300 }),
+    budgetedChat({ purpose: 'debate-for', model: policy.model, messages: advocateMessages(a, b, issue.summary, issue.descriptionText), maxTokens: 600 }),
+    budgetedChat({ purpose: 'debate-against', model: policy.model, messages: advocateMessages(b, a, issue.summary, issue.descriptionText), maxTokens: 600 }),
   ]);
   const argA = parseArgument(ra.text);
   const argB = parseArgument(rb.text);
-  const rs = await budgetedChat({ purpose: 'debate-summary', model: policy.model, messages: summaryMessages(a, b, argA, argB), maxTokens: 200 });
-  const out = { a: { sc: a, ...argA }, b: { sc: b, ...argB }, summary: parseSummary(rs.text), costUsd: ra.costUsd + rb.costUsd + rs.costUsd };
-  await set(cacheKey, out, 60 * 60 * 26);
+  // With neither argument there is nothing to summarise, so that call is skipped (no cost).
+  const rs = argA.missing && argB.missing
+    ? { text: '', costUsd: 0 }
+    : await budgetedChat({ purpose: 'debate-summary', model: policy.model, messages: summaryMessages(a, b, argA, argB), maxTokens: 400 });
+  const summary = parseSummary(rs.text);
+  const complete = isComplete(argA, argB, summary);
+  const out = { a: { sc: a, ...argA }, b: { sc: b, ...argB }, summary, complete, costUsd: ra.costUsd + rb.costUsd + rs.costUsd };
+  // Only a complete opinion is kept for the day. An incomplete one is not cached, so asking
+  // again makes a fresh attempt (still inside the daily AI budget) instead of replaying the gap.
+  if (complete) await set(cacheKey, out, 60 * 60 * 26);
   await audit(issue.projectKey, { who: accountId, what: 'second opinion', issueKey, pair });
   return out;
 };

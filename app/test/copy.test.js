@@ -10,7 +10,7 @@ import { INFO } from '../src/frontend/copy.js';
 const FRONTEND = fileURLToPath(new URL('../src/frontend/', import.meta.url));
 // Raise this when adding tips. A parse that finds fewer entries fails, so the check can
 // never pass silently on an empty or misread registry.
-const EXPECTED_MIN_ENTRIES = 27;
+const EXPECTED_MIN_ENTRIES = 31;
 
 const files = (dir) =>
   readdirSync(dir).flatMap((name) => {

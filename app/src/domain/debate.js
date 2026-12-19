@@ -52,15 +52,23 @@ export const summaryMessages = (a, b, argA, argB) => [
 
 const STRENGTHS = ['strong', 'moderate', 'weak'];
 
+/**
+ * One advocate's reply. When the reply is not usable JSON (for example the model ran out of
+ * tokens mid-sentence), the side is marked `missing` with no strength at all: the screen then
+ * shows a neutral line and no badge, because a strength the model never gave would read like
+ * a verdict. A strength outside the three allowed words is dropped the same way.
+ */
 export const parseArgument = (text) => {
   const p = firstJson(text) || {};
-  return {
-    argument: String(p.argument || '').slice(0, 600) || 'No argument returned.',
-    strength: STRENGTHS.includes(p.strength) ? p.strength : 'weak',
-  };
+  const argument = String(p.argument || '').trim().slice(0, 600);
+  if (!argument) return { argument: '', strength: null, missing: true };
+  return { argument, strength: STRENGTHS.includes(p.strength) ? p.strength : null };
 };
 
-export const parseSummary = (text) => String((firstJson(text) || {}).summary || '').slice(0, 600);
+export const parseSummary = (text) => String((firstJson(text) || {}).summary || '').trim().slice(0, 600);
+
+/** True when every part of a second opinion came back, so it is worth keeping for the day. */
+export const isComplete = (argA, argB, summary) => !argA.missing && !argB.missing && Boolean(summary);
 
 /** The two criteria to debate: the top suggestion and the strongest different one. */
 export const pickContenders = (suggestions) => {

@@ -20,7 +20,7 @@ export const INFO = {
   notFailure:
     'Use this when the issue is real but not a WCAG failure, for example a usability improvement. It leaves the clock and the statement.',
   secondOpinion:
-    'Two short AI arguments, one for each of the top two suggestions, then a neutral summary. It uses three small calls and is cached for the day.',
+    'Two short AI arguments, one for each of the top two suggestions, then a neutral summary, from three small calls. A complete opinion is kept for the day at no extra cost; if part of it did not come back, asking again makes a fresh attempt.',
   priority: 'Conformance Clock never changes priority, assignee, status or resolution. It sets one date and posts reminders.',
   statementRow:
     'Each open failure becomes one row in the accessibility statement. A project admin edits the wording and signs it; editing a signed row removes the signature.',
@@ -50,6 +50,10 @@ export const INFO = {
     'A project admin starts it; each report is one Forge LLM call through the same $1.00 daily cap, and the run stops if the cap is reached. The answer key is hashed, and the result is shown as measured, never rounded up.',
   evidence:
     'Each figure links to its public source and the script that counted it, in the evidence folder of the app repository. Associations, not proof that a date causes a fix.',
+  overdue: 'Open confirmed failures whose fix-by date has passed. The daily check posts one reminder comment on each.',
+  dueSoon: 'Open confirmed failures due in the next 7 days, counting today.',
+  dueLater: 'Open confirmed failures due more than 7 days from today. With the two figures before it, this adds up to the open confirmed failures above.',
+  notAssessed: 'Bugs on the clock that nobody has assessed yet. Each could be a failure, so they keep fully conformant locked until a person confirms a criterion or marks them not a WCAG failure.',
   audit: 'Every confirmation, extension, signature, publish and policy change, with who did it and when.',
   privacy:
     'The app keeps Atlassian account IDs, never names or emails, to record who signed, confirmed or changed something. Once a week it reports those IDs to Atlassian and replaces the ID of any closed account with a marker; a sign-off from that account stays valid.',

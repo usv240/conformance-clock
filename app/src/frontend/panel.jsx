@@ -69,9 +69,12 @@ const SecondOpinion = ({ result }) => (
         <Stack space="space.050">
           <Inline space="space.100" alignBlock="center">
             <Strong>{`For ${side.sc}`}</Strong>
-            <Lozenge appearance={side.strength === 'strong' ? 'success' : 'default'}>{`${side.strength} case`}</Lozenge>
+            {/* A badge only when the model named a strength; a missing side gets none. */}
+            {side.strength ? <Lozenge appearance={side.strength === 'strong' ? 'success' : 'default'}>{`${side.strength} case`}</Lozenge> : null}
           </Inline>
-          <Text>{side.argument}</Text>
+          {side.missing || !side.argument
+            ? <Text color="color.text.subtle">This side did not come back in full. Ask for the second opinion again to retry.</Text>
+            : <Text>{side.argument}</Text>}
         </Stack>
       </Box>
     ))}
@@ -79,6 +82,10 @@ const SecondOpinion = ({ result }) => (
       <SectionMessage appearance="discovery" title="Neutral summary">
         <Text>{result.summary}</Text>
       </SectionMessage>
+    ) : null}
+    {/* The server marks an opinion incomplete when a side or the summary did not come back. */}
+    {result.complete === false ? (
+      <Text size="small" color="color.text.subtle">Part of this opinion did not come back, so it was not kept. Asking again makes a fresh attempt within the daily AI budget.</Text>
     ) : null}
     <Text size="small" color="color.text.subtlest">
       {result.cached ? 'Shown from earlier today, no new cost.' : `AI cost for this opinion: $${(result.costUsd || 0).toFixed(4)}.`}

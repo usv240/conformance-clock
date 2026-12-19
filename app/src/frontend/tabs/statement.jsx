@@ -41,7 +41,10 @@ const FullyLock = ({ rows, pending, target }) => (
           <Text>
             {`Jira has ${rows.length} confirmed Level ${target === 'A' ? 'A' : `A or ${target}`} ${rows.length === 1 ? 'failure' : 'failures'} still open. The statement can claim full conformance once ${rows.length === 1 ? 'it is' : 'they are'} fixed:`}
           </Text>
-          {rows.map((r) => (
+          {/* Soonest fix-by date first, so an overdue failure leads the list. The dates are
+              ISO strings (YYYY-MM-DD), so a plain string compare sorts them; rows with no
+              date go last. A copy is sorted, so the draft rows below keep their own order. */}
+          {[...rows].sort((a, b) => (a.fixBy || '9999').localeCompare(b.fixBy || '9999')).map((r) => (
             <Inline key={r.issueKey} space="space.100" alignBlock="center" shouldWrap>
               <Link href={`/browse/${r.issueKey}`}>{r.issueKey}</Link>
               <Text>{`WCAG ${r.criterion}, Level ${r.level}, ${r.fixBy ? `fix by ${fmtDate(r.fixBy)}` : 'no fix-by date'}`}</Text>
@@ -54,13 +57,14 @@ const FullyLock = ({ rows, pending, target }) => (
           <Text>
             {`${pending.length} ${pending.length === 1 ? 'bug is' : 'bugs are'} on the clock but not assessed yet. Each one could be a failure, so confirm a criterion or mark it "not a WCAG failure":`}
           </Text>
-          {pending.slice(0, 20).map((p) => (
+          {/* The first five only, so the warning stays readable; the Clock tab lists them all. */}
+          {pending.slice(0, 5).map((p) => (
             <Inline key={p.key} space="space.100" alignBlock="center" shouldWrap>
               <Link href={`/browse/${p.key}`}>{p.key}</Link>
               <Text>{p.summary}</Text>
             </Inline>
           ))}
-          {pending.length > 20 ? <Text color="color.text.subtle">{`And ${pending.length - 20} more on the Clock tab.`}</Text> : null}
+          {pending.length > 5 ? <Text color="color.text.subtle">{`And ${pending.length - 5} more on the Clock tab (Show: Not assessed).`}</Text> : null}
         </Stack>
       ) : null}
     </Stack>

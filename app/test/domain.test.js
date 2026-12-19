@@ -10,7 +10,7 @@ import {
 } from '../src/domain/statement.js';
 import { renderHtml, renderMarkdown, escapeHtml } from '../src/domain/statementHtml.js';
 import { parseSuggestions, SUGGESTABLE, buildMessages, responseText } from '../src/domain/suggest.js';
-import { parseArgument, parseSummary, pickContenders } from '../src/domain/debate.js';
+import { parseArgument, parseSummary, pickContenders, isComplete } from '../src/domain/debate.js';
 import { parseCsv, readAudit } from '../src/domain/csv.js';
 import { pickBugType } from '../src/domain/issueType.js';
 import { conformanceStatus } from '../src/domain/status.js';
@@ -253,8 +253,25 @@ test('debate: contenders, argument and summary parsing', () => {
   assert.deepEqual(pickContenders([{ sc: '1.3.1' }, { sc: '4.1.2' }]), ['1.3.1', '4.1.2']);
   assert.equal(pickContenders([{ sc: '1.3.1' }]), null);
   assert.deepEqual(parseArgument('{"argument":"x","strength":"strong"}'), { argument: 'x', strength: 'strong' });
-  assert.equal(parseArgument('garbage').strength, 'weak');
+  assert.deepEqual(parseArgument('garbage'), { argument: '', strength: null, missing: true });
+  // An unknown strength word is dropped rather than turned into a verdict.
+  assert.deepEqual(parseArgument('{"argument":"x","strength":"certain"}'), { argument: 'x', strength: null });
   assert.equal(parseSummary('{"summary":"They differ on the role."}'), 'They differ on the role.');
+});
+
+test('debate: a reply cut off at the token cap is marked missing, never "weak"', () => {
+  // The shape of the live failure on 19 Dec: the model stopped mid-string at the output cap.
+  const cut = '{"argument":"The report says card errors are shown only as a red border, which relies on colour alone to convey';
+  const side = parseArgument(cut);
+  assert.equal(side.missing, true);
+  assert.equal(side.strength, null);
+  assert.equal(side.argument, '');
+  assert.equal(parseSummary('{"summary":"Both sides agree the border is red but differ on'), '');
+  // Complete only when both sides and the summary came back; only then is it cached.
+  const ok = parseArgument('{"argument":"x","strength":"moderate"}');
+  assert.equal(isComplete(ok, ok, 'They differ.'), true);
+  assert.equal(isComplete(ok, side, 'They differ.'), false);
+  assert.equal(isComplete(ok, ok, ''), false);
 });
 
 // ---------------------------------------------------------------- CSV import
