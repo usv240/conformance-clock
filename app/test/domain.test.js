@@ -8,7 +8,7 @@ import {
   isFixed, isOpenFailure, openFailures, conformanceOptions, syncRows, editRowText, signRow, isSigned,
   publishBlockers, publish, staleness, diffVersions,
 } from '../src/domain/statement.js';
-import { renderHtml, renderMarkdown, escapeHtml } from '../src/domain/statementHtml.js';
+import { renderHtml, renderMarkdown, escapeHtml, publicVersion } from '../src/domain/statementHtml.js';
 import { parseSuggestions, SUGGESTABLE, buildMessages, responseText } from '../src/domain/suggest.js';
 import { parseArgument, parseSummary, pickContenders, isComplete, partialField } from '../src/domain/debate.js';
 import { parseCsv, readAudit } from '../src/domain/csv.js';
@@ -199,7 +199,7 @@ test('render: HTML escapes user text, drops unsafe links, has lang and headings'
   assert.ok(!html.includes('javascript:'));
   assert.ok(html.includes('Expiry &quot;fields&quot; &amp; &lt;b&gt;'));
   assert.ok(html.includes('We plan to fix this by 22 Dec 2026'));
-  assert.ok(html.includes('Sam Rivera'));
+  assert.ok(!html.includes('Sam Rivera'), 'a public page never names the signer');
   assert.ok(html.includes('is partially conformant with'));
   const md = renderMarkdown(v, { 'acc-1': 'Sam Rivera' });
   assert.ok(md.startsWith('# Accessibility statement'));
@@ -225,8 +225,35 @@ test('render: a row names its criterion once, and the method sentence is closed'
     // A reworded row that does not name its criterion still gets it written out.
     assert.ok(out.includes('dismissed. WCAG 1.4.13 Content on Hover or Focus (Level AA).') || out.includes('dismissed.</p>'));
     assert.ok(out.includes('WCAG 1.4.13 Content on Hover or Focus (Level AA). We plan to fix this by 6 Feb 2027.'));
-    assert.ok(out.includes('Conformance Clock. Each listed issue was reviewed and signed off by Sam Rivera.'));
+    assert.ok(out.includes('Conformance Clock. Each listed issue was reviewed and signed off by a named member of the team'));
   }
+});
+
+// Found by an AI judge round on 19 Dec: the public page said "signed off by" and the signer's
+// real name. Public outputs (HTML, Markdown and the API's JSON) must hold no name or account ID.
+test('render: public HTML, Markdown and JSON name no person and carry no account ID', () => {
+  const v = {
+    n: 3, target: 'AA', status: 'partially', publishedAt: '2026-12-08T10:00:00Z', header,
+    publishedBy: 'acc-pub-9', sha256: 'abc',
+    rows: [
+      { issueKey: 'CLOCK-3', criterion: '1.3.1', level: 'A', fixBy: '2026-12-22', text: 't', signedBy: 'acc-1', signedAt: '2026-12-08T09:00:00Z' },
+      { issueKey: 'CLOCK-9', criterion: '1.4.13', level: 'AA', fixBy: null, text: 'u', signedBy: 'acc-2', signedAt: '2026-12-08T09:30:00Z' },
+    ],
+  };
+  // Names passed by an old caller are ignored, not printed.
+  for (const out of [renderHtml(v, { 'acc-1': 'Sam Rivera' }), renderMarkdown(v, { 'acc-1': 'Sam Rivera' })]) {
+    assert.ok(!out.includes('Sam Rivera'));
+    assert.ok(!out.includes('acc-1') && !out.includes('acc-2') && !out.includes('acc-pub-9'));
+    assert.ok(out.includes('signed off by a named member of the team'));
+  }
+  const json = JSON.stringify(publicVersion(v));
+  assert.ok(!json.includes('acc-1') && !json.includes('acc-2') && !json.includes('acc-pub-9'));
+  assert.ok(!/signedBy|publishedBy/.test(json));
+  assert.deepEqual(publicVersion(v).rows.map((r) => r.signedOff), [true, true]);
+  // The stored version is not changed by making a public copy.
+  assert.equal(v.rows[0].signedBy, 'acc-1');
+  // With no rows there is nothing signed, so no sign-off sentence.
+  assert.ok(!renderMarkdown({ ...v, rows: [] }).includes('signed off'));
 });
 
 test('render: no em dashes or emojis in rendered public text', () => {

@@ -17,7 +17,7 @@ import { journeyFor, fixBy, clockStartFor, validatePolicy, recomputePlan } from 
 import {
   isFixed, openFailures, unassessedIssues, conformanceOptions, statusRefusal, syncRows, editRowText, signRow, publishBlockers, publish, staleness, diffVersions, isSigned,
 } from '../domain/statement.js';
-import { renderHtml, renderMarkdown } from '../domain/statementHtml.js';
+import { renderHtml, renderMarkdown, publicVersion } from '../domain/statementHtml.js';
 import { buildMessages, parseSuggestions } from '../domain/suggest.js';
 import { advocateMessages, summaryMessages, parseArgument, parseSummary, pickContenders, isComplete } from '../domain/debate.js';
 import { readAudit, MAX_ROWS as MAX_IMPORT } from '../domain/csv.js';
@@ -385,16 +385,19 @@ export const publishStatement = async (projectKey, accountId) => {
   return { n, sha256: version.sha256 };
 };
 
-/** Rendered published version (or null). `format` is html, md or json. */
+/**
+ * Rendered published version (or null). `format` is html, md or json. Every format is
+ * meant to be shared outside Jira (the public page, the API, the admin's export), so none
+ * of them names a person.
+ */
 export const renderPublished = async (projectKey, format = 'html', n) => {
   const latest = await get(keys.latest(projectKey));
   const which = n || latest?.n;
   if (!which) return null;
   const v = await get(keys.version(projectKey, which));
   if (!v) return null;
-  const names = await signerNames(v.rows);
-  if (format === 'json') return { ...v, signers: [...new Set(v.rows.map((r) => names[r.signedBy]).filter(Boolean))] };
-  return format === 'md' ? renderMarkdown(v, names) : renderHtml(v, names);
+  if (format === 'json') return publicVersion(v);
+  return format === 'md' ? renderMarkdown(v) : renderHtml(v);
 };
 
 export const versionDiff = async (projectKey, n) => {

@@ -44,15 +44,19 @@ export const rowMeta = (r) => {
 };
 
 /**
- * names: { accountId: displayName } for signers (resolved by the caller).
+ * The public sign-off sentence. Public outputs never name a person: the statement says that
+ * a named team member signed each row, and who it was stays in Jira (the Statement tab and
+ * the audit log), where only people with access to the project can see it.
  */
-export const renderHtml = (v, names = {}) => {
+export const SIGN_OFF = 'Each listed issue was reviewed and signed off by a named member of the team; who signed each one is recorded in the team\'s issue tracker.';
+
+/** The statement as a public HTML page. It takes no names: see SIGN_OFF. */
+export const renderHtml = (v) => {
   const h = v.header || {};
   const scopeUrl = safeUrl(h.scopeUrl);
   const rows = v.rows
     .map((r) => `<li><p>${escapeHtml(endSentence(r.text))}</p>\n<p class="meta">${escapeHtml(rowMeta(r))}</p></li>`)
     .join('\n');
-  const signers = [...new Set(v.rows.map((r) => names[r.signedBy] || 'a named team member'))];
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -83,7 +87,7 @@ ${v.rows.length ? `<h2>Non-accessible content</h2>\n<ul>\n${rows}\n</ul>` : ''}
 <h2>Preparation of this accessibility statement</h2>
 <p>This statement was prepared on ${escapeHtml(formatDate(String(v.publishedAt).slice(0, 10)))} (version ${escapeHtml(v.n)}). ${
     h.method ? escapeHtml(endSentence(h.method)) : 'It is based on a self-assessment by the team.'
-  } Each listed issue was reviewed and signed off by ${escapeHtml(signers.join(', ') || 'the team')}.</p>
+  }${v.rows.length ? ` ${escapeHtml(SIGN_OFF)}` : ''}</p>
 <h2>Feedback and contact information</h2>
 <p>If you find a barrier not listed here, tell us: ${escapeHtml(h.contact)}.</p>
 ${h.enforcement ? `<h2>Enforcement procedure</h2>\n<p>${escapeHtml(h.enforcement)}</p>` : ''}
@@ -93,7 +97,8 @@ ${h.enforcement ? `<h2>Enforcement procedure</h2>\n<p>${escapeHtml(h.enforcement
 </html>`;
 };
 
-export const renderMarkdown = (v, names = {}) => {
+/** The statement as public Markdown. It takes no names: see SIGN_OFF. */
+export const renderMarkdown = (v) => {
   const h = v.header || {};
   const lines = [
     `# Accessibility statement for ${h.scope}`,
@@ -108,12 +113,11 @@ export const renderMarkdown = (v, names = {}) => {
     lines.push('', '## Non-accessible content', '');
     for (const r of v.rows) lines.push(`- ${endSentence(r.text)} ${rowMeta(r)}`);
   }
-  const signers = [...new Set(v.rows.map((r) => names[r.signedBy] || 'a named team member'))];
   lines.push(
     '',
     '## Preparation of this accessibility statement',
     '',
-    `Prepared on ${formatDate(String(v.publishedAt).slice(0, 10))} (version ${v.n}). ${h.method ? endSentence(h.method) : 'It is based on a self-assessment by the team.'} Each listed issue was reviewed and signed off by ${signers.join(', ') || 'the team'}.`,
+    `Prepared on ${formatDate(String(v.publishedAt).slice(0, 10))} (version ${v.n}). ${h.method ? endSentence(h.method) : 'It is based on a self-assessment by the team.'}${v.rows.length ? ` ${SIGN_OFF}` : ''}`,
     '',
     '## Feedback and contact information',
     '',
@@ -121,6 +125,20 @@ export const renderMarkdown = (v, names = {}) => {
   );
   if (h.enforcement) lines.push('', '## Enforcement procedure', '', h.enforcement);
   return `${lines.join('\n')}\n`;
+};
+
+/**
+ * A published version for use outside Jira, with no personal data in it: no display names
+ * and no account IDs. Each row says it was signed off; who signed stays in Jira.
+ * `sha256` is the hash taken at publication over the full record, so it cannot be recomputed
+ * from this copy; it identifies the version.
+ */
+export const publicVersion = (v) => {
+  const { publishedBy, rows, ...rest } = v; // eslint-disable-line no-unused-vars
+  return {
+    ...rest,
+    rows: (rows || []).map(({ signedBy, ...row }) => ({ ...row, signedOff: Boolean(signedBy) })),
+  };
 };
 
 export { STATUS_LABELS };
