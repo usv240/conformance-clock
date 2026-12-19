@@ -1,0 +1,49 @@
+"summary","description","journey"
+"[Sample] Checkout: card expiry month and year are announced as two unlabeled text boxes","On the payment step, a screen reader user hears ""edit text, edit text"" for the expiry fields. The visible ""Expiry"" label is a plain span, not tied to either input, and the two inputs have no group name.
+
+Steps: open checkout with NVDA, tab to the card details, listen to the expiry fields.
+
+Expected: ""Expiry month, edit text"" and ""Expiry year, edit text"" inside a group named ""Card expiry"".
+
+Sample issue for the Conformance Clock demo (constructed). Modelled on a real public report: https://github.com/topcoder-platform/community-app/issues/2789","checkout"
+"[Sample] Checkout: ""Place order"" button text fails contrast on the sale banner theme","With the holiday theme on, the Place order button shows white text (#FFFFFF) on light coral (#F08A7E). Measured contrast is 2.6:1. Customers with low vision report they cannot read the button.
+
+Expected: at least 4.5:1 for the button label.
+
+Sample issue for the Conformance Clock demo (constructed). Modelled on a real public report: https://github.com/topcoder-platform/community-app/issues/2743","checkout"
+"[Sample] Sign in: focus is not visible on the password field and the Show password toggle","Keyboard users tabbing through the sign-in form cannot see where focus is once it reaches the password field: the outline is removed by a CSS reset and no replacement style is set.
+
+Steps: open /signin, press Tab three times.
+
+Sample issue for the Conformance Clock demo (constructed). Modelled on a real public report: https://github.com/carbon-design-system/carbon/issues/9776","sign-in"
+"[Sample] Sign in: one-time code input traps the keyboard","In the six-box one-time code input, pressing Tab inside the last box moves focus back to the first box. Shift+Tab does the same. The only way out is the mouse.
+
+Expected: Tab leaves the code input and reaches ""Verify"".
+
+Sample issue for the Conformance Clock demo (constructed). Modelled on a real public report: https://github.com/primefaces/primefaces/issues/7815","sign-in"
+"[Sample] Payment: card errors are shown only as a red border","When a card number is invalid, the only signal is the input border turning red. There is no text and nothing is announced. Colour-blind customers and screen reader users do not know what went wrong.
+
+Sample issue for the Conformance Clock demo (constructed). Modelled on a real public report: https://github.com/eBay/mindpatterns/issues/19","payment"
+"[Sample] Product page: Add to wishlist heart icon button has no accessible name","The heart button next to the price is an icon-only button. VoiceOver announces ""button"" with no name.
+
+Expected: ""Add to wishlist"" (and ""Remove from wishlist"" when pressed).
+
+Sample issue for the Conformance Clock demo (constructed). Modelled on a real public report: https://github.com/ParabolInc/parabol/issues/5260","product-page"
+"[Sample] Product page: size guide tooltip appears only on mouse hover","The size guide opens as a tooltip when the mouse hovers over ""Size guide"". Keyboard focus on the link does not open it, and it cannot be dismissed without moving the pointer.
+
+Sample issue for the Conformance Clock demo (constructed). Modelled on a real public report: https://github.com/thepassle/generic-components/issues/4","product-page"
+"[Sample] Product page: product photos have no text alternative","Gallery images use the file name as their only alternative, so screen readers read ""IMG_4471 dot jpg"". Colour and pattern are shown only in the photos.
+
+Sample issue for the Conformance Clock demo (constructed). Modelled on a real public report: https://github.com/Esri/calcite-design-system/issues/5613","product-page"
+"[Sample] Search: filters panel cannot be opened with the keyboard","The ""Filters"" control on search results is a div with a click handler. It is not focusable and does not respond to Enter or Space.
+
+Sample issue for the Conformance Clock demo (constructed). Modelled on a real public report: https://github.com/carbon-design-system/carbon-components-angular/issues/2120","search"
+"[Sample] Cart: focus jumps to the top of the page after removing an item","After pressing ""Remove"" on a cart line, the page re-renders and focus goes back to the start of the page. Keyboard users have to tab through the header again to reach the cart.
+
+Sample issue for the Conformance Clock demo (constructed). Modelled on a real public report: https://github.com/vaadin/web-components/issues/137","cart"
+"[Sample] Order history: ""Details"" links all have the same text","Each order row ends with a link that just says ""Details"". In a screen reader links list there are 20 identical ""Details"" links with no way to tell them apart.
+
+Sample issue for the Conformance Clock demo (constructed). Modelled on a real public report: https://github.com/devilry/devilry-django/issues/1205","account"
+"[Sample] Store finder: ""Added to your list"" message is not announced","Saving a store shows a short ""Added to your list"" message near the button. It is not in a live region, so screen reader users get no confirmation.
+
+Sample issue for the Conformance Clock demo (constructed). Modelled on a real public report: https://github.com/videojs/video.js/issues/7843",""

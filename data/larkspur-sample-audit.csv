@@ -1,0 +1,6 @@
+"summary","description","criterion","page_or_component","journey","found_on"
+"[Sample audit] Delivery address form: Postcode field has no visible label","Placeholder text is the only label and disappears on typing.","3.3.2","Checkout, delivery step","checkout","2026-11-29"
+"[Sample audit] Promo code error is not linked to the field","Error text appears below the form, not associated with the input.","3.3.1","Cart","cart","2026-12-09"
+"[Sample audit] Main menu cannot be skipped","No skip link; keyboard users tab through 48 menu links on every page.","2.4.1","Global header","","2026-12-09"
+"[Sample audit] Account page content reflows badly at 400% zoom","Two-dimensional scrolling needed for order totals at 320 CSS pixels.","1.4.10","Account, orders","account","2026-12-16"
+"[Sample audit] Carousel autoplays with no pause control","Homepage hero rotates every 4 seconds; no pause, stop or hide.","2.2.2","Home page","",""

@@ -239,6 +239,138 @@ html.js .slot.open img { clip-path: inset(0 0 0 0); transform: scale(1); transit
 .foot a { text-underline-offset: 3px; }
 .foot a:hover { text-decoration-thickness: 2px; }
 
+/* Info control: one pattern for every "i" on the page. The popover is a single element placed by script. */
+.i {
+  position: relative; display: inline-grid; place-items: center; flex: none;
+  width: 24px; height: 24px; padding: 0; margin: 0 0 0 8px; vertical-align: middle;
+  border: 0; border-radius: 50%;
+  background: color-mix(in srgb, currentColor 14%, transparent); color: inherit;
+  font: 700 13px/1 'Archivo', system-ui, sans-serif; font-stretch: 100%; text-transform: none; letter-spacing: 0;
+  cursor: help; transition: background-color 160ms var(--ease), color 160ms var(--ease), transform 160ms var(--ease);
+}
+.i::before { content: ''; position: absolute; inset: -10px; }
+.i:active { transform: scale(0.92); }
+.i[aria-expanded="true"] { background: var(--accent); color: var(--accent-ink); }
+@media (hover: hover) and (pointer: fine) { .i:hover { background: var(--accent); color: var(--accent-ink); } }
+html:not(.js) .i { display: none; }
+.tip {
+  position: fixed; left: 0; top: 0; z-index: 60; width: max-content; max-width: min(330px, calc(100vw - 24px));
+  padding: 12px 14px; border-radius: 10px; background: var(--ink); color: var(--bg);
+  font-size: var(--step-small); line-height: 1.45; font-weight: 400; text-align: left;
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--bg) 22%, transparent), 0 12px 32px -10px rgba(0, 0, 0, 0.5);
+  opacity: 0; visibility: hidden; transform: scale(0.96); transform-origin: var(--origin, top left); pointer-events: none;
+  transition: opacity 140ms ease-out, transform 160ms var(--ease), visibility 0s linear 160ms;
+}
+.tip.on { opacity: 1; visibility: visible; transform: none; transition-delay: 0s; }
+.tip.instant { transition-duration: 0s; }
+.with-i { display: inline-flex; align-items: center; }
+.ttl { display: flex; align-items: center; gap: 0; margin: 0 0 14px; }
+.ttl h3, .ttl h2 { margin: 0; }
+
+/* In 30 seconds */
+.brief { padding: var(--section) var(--m) calc(var(--section) * 0.8); }
+.brief .head { grid-column: 1 / span 4; }
+.brief h2 { font-size: var(--step-lead); line-height: 1.15; font-weight: 600; margin: 0; }
+.brief .head p { margin-top: 14px; color: var(--muted); max-width: 26ch; }
+.brief dl { grid-column: 5 / span 8; margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--gap); row-gap: 48px; }
+.brief dt { font-weight: 700; margin-bottom: 8px; }
+.brief dd { margin: 0; max-width: 44ch; }
+.brief .steps { grid-column: 1 / -1; }
+.brief .steps dd { max-width: none; }
+.brief ol { list-style: none; margin: 8px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: var(--gap); row-gap: 28px; }
+.brief ol li { border-top: 8px solid var(--surface); padding-top: 16px; }
+.brief ol li:first-child { border-top-color: var(--accent); }
+.brief ol .word { display: flex; align-items: center; font-weight: 800; font-stretch: 62%; text-transform: uppercase; font-size: calc(var(--step-lead) * 1.35); line-height: 1; margin-bottom: 10px; }
+
+/* Use it as a service */
+.svc { padding: var(--section) var(--m); }
+.svc .opener { grid-column: 1 / span 9; }
+.svc .opener p, .data .opener p, .stack .opener p { margin-top: 32px; max-width: 44ch; font-size: var(--step-lead); line-height: 1.35; }
+.doors { grid-column: 1 / -1; list-style: none; margin: 96px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: var(--gap); row-gap: 48px; }
+.doors li { border-top: 8px solid var(--surface); padding-top: 18px; }
+.doors h3, .svc h3, .data h3 { font-size: var(--step-lead); line-height: 1.2; font-weight: 700; margin: 0; }
+.doors p { max-width: 40ch; }
+.doors p + p { margin-top: 12px; }
+.svc .live { grid-column: 1 / span 6; margin-top: 112px; }
+.svc .api { grid-column: 7 / span 6; margin-top: 112px; }
+.svc .live > p, .svc .api > p { max-width: 46ch; }
+.svc ol, .data ul.rules { margin: 16px 0 0; padding-left: 1.2em; display: grid; gap: 8px; max-width: 50ch; }
+.label { margin: 24px 0 8px; font-size: var(--step-small); color: var(--muted); }
+.code {
+  margin: 0; padding: 16px 18px; border-radius: 10px; background: var(--field-1); color: var(--field-1-ink);
+  font: 400 0.875rem/1.55 ui-monospace, 'Cascadia Mono', Consolas, 'SFMono-Regular', monospace;
+  white-space: pre; overflow: auto; max-width: 100%; tab-size: 2;
+}
+.code.wrap { white-space: pre-wrap; word-break: break-all; }
+.code.out { max-height: 420px; white-space: pre-wrap; word-break: break-word; }
+code { font-family: ui-monospace, 'Cascadia Mono', Consolas, monospace; font-size: 0.9em; }
+.run { margin-top: 20px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
+.btn[disabled], .btn[aria-disabled="true"] { opacity: 0.6; cursor: progress; }
+.btn.quiet { background: var(--surface); color: var(--ink); }
+.btn.quiet:hover { background: color-mix(in srgb, var(--surface) 70%, var(--ink) 12%); }
+.meta-line { margin-top: 14px; font-size: var(--step-small); color: var(--muted); min-height: 1.5em; }
+.meta-line strong { color: var(--ink); }
+.result { margin-top: 12px; }
+.result[hidden] { display: none; }
+
+/* Sample data and bring your own */
+.data { background: var(--surface); padding: var(--section) var(--m); --code-bg: var(--bg); }
+.data .opener { grid-column: 1 / span 9; }
+.preset { grid-column: span 6; margin-top: 96px; }
+.preset p { margin-top: 0; max-width: 46ch; }
+.preset .run a.text, .check .run button.text { color: inherit; text-decoration: underline; text-underline-offset: 4px; }
+.data .btn.quiet { background: var(--bg); }
+.viewer { grid-column: 1 / -1; margin-top: 40px; }
+.viewer[hidden] { display: none; }
+.viewer .meta-line { margin: 0 0 12px; }
+.viewer .tablewrap, .check .tablewrap { max-height: 540px; overflow: auto; }
+table.rows thead th { position: sticky; top: 0; z-index: 1; }
+.tablewrap { overflow-x: auto; border-radius: 10px; background: var(--bg); }
+table.rows { border-collapse: collapse; width: 100%; font-size: var(--step-small); }
+table.rows th, table.rows td { text-align: left; vertical-align: top; padding: 10px 14px; }
+table.rows th { font-weight: 700; background: color-mix(in srgb, var(--ink) 8%, var(--bg)); white-space: nowrap; }
+table.rows tr:nth-child(even) td { background: color-mix(in srgb, var(--ink) 4%, var(--bg)); }
+table.rows td.long { min-width: 22ch; max-width: 48ch; white-space: pre-line; }
+table.rows td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.byo { grid-column: 1 / span 5; margin-top: 112px; }
+.byo dl { margin: 20px 0 0; display: grid; gap: 16px; }
+.byo dt { font-weight: 700; }
+.byo dd { margin: 2px 0 0; max-width: 46ch; }
+.check { grid-column: 7 / span 6; margin-top: 112px; }
+.check label { display: block; margin: 16px 0 8px; color: var(--muted); font-size: var(--step-small); }
+.check textarea {
+  width: 100%; min-height: 180px; resize: vertical; padding: 14px 16px; border: 0; border-radius: 10px;
+  background: var(--bg); color: var(--ink); font: 400 0.875rem/1.5 ui-monospace, 'Cascadia Mono', Consolas, monospace;
+  box-shadow: inset 0 0 0 2px color-mix(in srgb, var(--ink) 14%, transparent);
+}
+.check textarea:focus-visible { outline: none; box-shadow: inset 0 0 0 3px var(--accent); }
+.check .run button.text { background: none; border: 0; padding: 0; font: inherit; cursor: pointer; }
+.check .note { margin-top: 12px; font-size: var(--step-small); color: var(--muted); }
+
+/* Built on Atlassian */
+.stack { background: var(--field-1); color: var(--field-1-ink); padding: var(--section) var(--m); }
+.stack .opener { grid-column: 1 / span 9; }
+.stack h3 { grid-column: 1 / -1; font-size: var(--step-lead); font-weight: 700; margin: 112px 0 0; display: flex; align-items: center; }
+.tools { grid-column: 1 / -1; margin: 40px 0 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: var(--gap); row-gap: 40px; }
+.tools div { border-top: 8px solid color-mix(in srgb, var(--field-1-ink) 16%, transparent); padding-top: 14px; }
+.tools dt { font-weight: 700; }
+.tools dt span { display: block; font-weight: 400; font-size: var(--step-small); color: var(--field-1-muted); margin-top: 2px; }
+.tools dd { margin: 8px 0 0; max-width: 40ch; }
+.stack a { text-underline-offset: 3px; }
+
+/* The second opinion, drawn as its layout */
+.debate { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; width: min(100%, 520px); }
+.debate div { background: color-mix(in srgb, var(--field-1-ink) 9%, transparent); border-radius: var(--radius); padding: 16px 18px; font-size: var(--step-small); }
+.debate div.sum { grid-column: 1 / -1; background: color-mix(in srgb, var(--accent) 22%, transparent); }
+.debate b { display: block; font-size: var(--step-body); margin-bottom: 6px; }
+.features .row ul.limits { margin: 16px 0 0; padding-left: 1.1em; max-width: 40ch; display: grid; gap: 6px; font-size: var(--step-small); color: var(--field-1-muted); }
+
+.how .clause .ttl { margin: 0; }
+.try .lab { margin-bottom: 8px; }
+.try .lab label { margin: 0; }
+/* Footer stack line */
+.foot .stackline { margin-top: 20px; font-size: var(--step-small); max-width: 110ch; }
+
 /* Entrances */
 html.js .rise { opacity: 0; transform: translateY(24px); }
 html.js .rise.in { opacity: 1; transform: none; transition: opacity 700ms var(--ease), transform 700ms var(--ease); transition-delay: var(--d, 0ms); }
@@ -261,10 +393,31 @@ html.js .rise.in { opacity: 1; transform: none; transition: opacity 700ms var(--
   .how .frag figcaption { display: none; }
   .track { position: static; background: var(--surface); padding: 20px var(--m) 0; }
   .how .clause { padding: 28px var(--m) 64px; }
+  .brief .head, .brief dl { grid-column: 1 / -1; }
+  .brief dl { margin-top: 48px; }
+  .svc .opener, .data .opener, .stack .opener { grid-column: 1 / -1; }
+  .doors { grid-template-columns: 1fr 1fr; }
+  .svc .live, .svc .api, .byo, .check { grid-column: 1 / -1; }
+  .svc .api, .check { margin-top: 72px; }
+  .tools { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 1100px) {
+  .nav ul li:nth-child(-n+2) { display: none; }
 }
 @media (max-width: 700px) {
+  .brief dl { grid-template-columns: 1fr; row-gap: 36px; }
+  .brief ol { grid-template-columns: 1fr; }
+  .doors { grid-template-columns: 1fr; margin-top: 64px; }
+  .svc .live { margin-top: 72px; }
+  .preset { grid-column: 1 / -1; margin-top: 64px; }
+  .preset + .preset { margin-top: 48px; }
+  .byo { margin-top: 72px; }
+  .tools { grid-template-columns: 1fr; row-gap: 28px; }
+  .stack h3 { margin-top: 72px; }
+  .debate { grid-template-columns: 1fr; }
+  .code { font-size: 0.8125rem; padding: 14px; }
   .nav ul { gap: 16px; }
-  .nav ul li:nth-child(-n+3) { display: none; }
+  .nav ul li:nth-child(-n+5) { display: none; }
   .hero { justify-content: center; padding-bottom: 48px; }
   .hero h1 { font-size: 17.5vw; }
   .hero h1 .line { display: block; }
@@ -301,6 +454,7 @@ html.js .rise.in { opacity: 1; transform: none; transition: opacity 700ms var(--
   html.js .slot img { clip-path: none; transform: none; }
   .drift img { animation: none; }
   .how .frag img { transition: none; }
+  .tip { transform: none; transition: opacity 120ms linear, visibility 0s linear 120ms; }
 }
 </style>
 </head>
@@ -312,9 +466,11 @@ html.js .rise.in { opacity: 1; transform: none; transition: opacity 700ms var(--
     <ul>
       <li><a href="#how">How it works</a></li>
       <li><a href="#try">Try the date rule</a></li>
-      <li><a href="#questions">Questions</a></li>
+      <li><a href="#service">Use it as a service</a></li>
+      <li><a href="#data">Sample data</a></li>
+      <li><a href="#stack">Built on</a></li>
       <li><a href="#install">Install</a></li>
-      <li><button type="button" class="theme" id="theme" aria-pressed="false">Dark mode</button></li>
+      <li class="with-i"><button type="button" class="theme" id="theme" aria-pressed="false">Dark mode</button><button type="button" class="i" aria-label="About light and dark mode" data-tip="Switches the page between light and dark. Light is the default, and your choice is kept in this browser only, so it stays when you come back.">i</button></li>
     </ul>
   </nav>
 </header>
@@ -327,8 +483,33 @@ html.js .rise.in { opacity: 1; transform: none; transition: opacity 700ms var(--
     </h1>
     <p class="support">Conformance Clock is a Jira app. Every accessibility bug gets a fix-by date, and your public statement can't claim more than Jira proves.</p>
     <div class="actions">
-      <a class="btn" href="#try">Try the date rule</a>
-      <a class="text" href="#install">How to install</a>
+      <span class="with-i"><a class="btn" href="#try">Try the date rule</a><button type="button" class="i" aria-label="About trying the date rule" data-tip="Type a WCAG criterion and a journey, and see the fix-by date the app's default policy would give it. It runs in your browser; nothing is sent anywhere.">i</button></span>
+      <span class="with-i"><a class="text" href="#install">How to install</a><button type="button" class="i" aria-label="About installing" data-tip="Conformance Clock installs into Jira Cloud from an install link. The testing guide walks through install, the 12 sample bugs and removal, step by step.">i</button></span>
+    </div>
+  </section>
+
+  <section class="brief" id="about" aria-labelledby="brief-title">
+    <div class="grid">
+      <div class="head">
+        <h2 id="brief-title">In 30 seconds</h2>
+        <p>What it is, who it is for, why it matters and how it works, with no background needed.</p>
+      </div>
+      <dl>
+        <div><dt>What it is</dt><dd>A Jira app. It gives every confirmed accessibility bug a fix-by date, and it keeps your public accessibility statement from claiming more than the open bugs allow.</dd></div>
+        <div><dt>Who it is for</dt><dd>Whoever signs the accessibility statement for an online shop, a bank or a public-sector site, and the development team that fixes the accessibility bugs behind it.</dd></div>
+        <div><dt>Why it matters</dt><dd>The European Accessibility Act has applied since 28 June 2025 to online shops, consumer banking, e-books, transport and communications services, and EU public bodies must already publish an accessibility statement and keep it up to date. Similar rules apply elsewhere, such as the ADA Title II rule in the United States. Statements are often written once, far from the backlog, so one can say "fully conformant" while a failing checkout bug sits open.</dd></div>
+        <div><dt>WCAG, in plain words</dt><dd>The Web Content Accessibility Guidelines: the W3C's numbered list of what makes a website usable by disabled people, such as 1.4.3 for text contrast. Each item has a level. A is the minimum, AA is what most laws ask for, and AAA is the highest.</dd></div>
+        <div class="steps">
+          <dt>How it works, in three steps</dt>
+          <dd>
+            <ol>
+              <li><span class="word">Confirm<button type="button" class="i" aria-label="About confirming the criterion" data-tip="The issue panel shows each WCAG criterion with its own W3C text and level. AI can suggest up to three, and it is off by default. A person always makes the choice.">i</button></span>A person confirms which WCAG criterion the bug fails.</li>
+              <li><span class="word">Date<button type="button" class="i" aria-label="About the fix-by date" data-tip="Code sets this date, never the model: the day the team first knew, plus the policy days for the level and journey. It goes into a read-only field, &quot;Clock: fix by&quot;, that JQL and boards can use.">i</button></span>Code dates it from your policy: 14 days for Level A on checkout or sign-in, by default.</li>
+              <li><span class="word">Sign<button type="button" class="i" aria-label="About signing the statement" data-tip="Each open failure becomes a statement row that a named person signs. Publishing freezes a numbered version, and a bug change marks it for review.">i</button></span>A named person signs the statement, which is locked to the open bugs: "fully conformant" stays unavailable while a confirmed Level A or AA failure is open.</li>
+            </ol>
+          </dd>
+        </div>
+      </dl>
     </div>
   </section>
 
@@ -336,7 +517,7 @@ html.js .rise.in { opacity: 1; transform: none; transition: opacity 700ms var(--
     <div class="grid">
       <div class="left">
         <h2 class="h-head rise" id="proof-title">A date gets the bug fixed</h2>
-        <p class="statement rise" style="--d: 90ms">On Atlassian's own public Jira, Confluence accessibility bugs with a due date are 6.8% still open. Without one, 67.9% are.</p>
+        <p class="statement rise" style="--d: 90ms">On Atlassian's own public Jira, Confluence accessibility bugs with a due date are 6.8% still open. Without one, 67.9% are.<button type="button" class="i" aria-label="About these figures" data-tip="Every figure was counted by us from public trackers, and the scripts and result files are in the public repository's data and evidence folders. They show an association, not proof that a date causes a fix; each finding lists its limits.">i</button></p>
       </div>
       <ul id="proof-list">
         <li class="lit rise"><span class="src">Atlassian's public Jira</span>Confluence accessibility bugs with a due date: 6.8% still open (5 of 73). Without one: 67.9% (38 of 56).<span class="limit">567 accessibility bugs raised from Dec 2023 to Dec 2026. 73 of the 84 dated bugs are in Confluence, so that comparison is the fair one; across all products it is 7.1% (6 of 84 dated bugs) against 38.2% (184 of 482 undated bugs raised from 2024). An association, not proof: 59 of the 84 were dated when raised.</span></li>
@@ -349,7 +530,7 @@ html.js .rise.in { opacity: 1; transform: none; transition: opacity 700ms var(--
 
   <section class="how" id="how" aria-labelledby="how-title">
     <div class="clause">
-      <h2 id="how-title">How it works</h2>
+      <div class="ttl"><h2 id="how-title">How it works</h2><button type="button" class="i" aria-label="About the stage slider" data-tip="Drag the slider, use the arrow keys, or pick a stage name to step through the four stages. Each picture is the app itself, on the made-up Larkspur Outfitters sample project.">i</button></div>
       <p class="h-head" id="stage-clause" aria-live="polite">A person confirms the criterion</p>
       <p class="say" id="stage-say">The issue panel shows the WCAG criterion with its own W3C text and level. AI can suggest three; a person decides.</p>
     </div>
@@ -376,7 +557,7 @@ html.js .rise.in { opacity: 1; transform: none; transition: opacity 700ms var(--
 
   <section class="try" id="try" aria-labelledby="try-title">
     <h2 id="try-title">Try the date rule</h2>
-    <label for="rule">Type a WCAG criterion and the journey it breaks</label>
+    <div class="with-i lab"><label for="rule">Type a WCAG criterion and the journey it breaks</label><button type="button" class="i" aria-label="About the date rule" data-tip="This is the app's default policy, run in your browser: Level A gets 14 days on a critical journey (sign-in, checkout, payment, account) and 30 elsewhere; Level AA gets 30 and 60; AAA gets no date. A team can change every number on the Policy tab.">i</button></div>
     <div class="field"><input type="text" id="rule" value="1.3.1 on checkout" autocomplete="off" spellcheck="false"></div>
     <div class="answer" aria-live="polite">
       <div><dl><dt>Criterion</dt><dd id="a-sc">1.3.1 Info and Relationships, Level A</dd></dl></div>
@@ -385,7 +566,7 @@ html.js .rise.in { opacity: 1; transform: none; transition: opacity 700ms var(--
       <div><dl><dt>Your statement</dt><dd id="a-lock">"Fully conformant" stays locked until it is fixed</dd></dl></div>
     </div>
     <div class="examples">
-      <span>Or try</span>
+      <span class="with-i">Or try<button type="button" class="i" aria-label="About the examples" data-tip="Each example fills the box above with a criterion and a journey: a critical journey, a core one, one outside the journey list, and a Level AAA criterion that gets no date.">i</button></span>
       <button type="button">2.1.2 on sign-in</button>
       <button type="button">1.4.3 on product page</button>
       <button type="button">2.4.1 on the footer</button>
@@ -400,7 +581,7 @@ html.js .rise.in { opacity: 1; transform: none; transition: opacity 700ms var(--
       <div class="row">
         <p class="side rise">Rovo agent and MCP</p>
         <div class="txt rise" style="--d: 70ms">
-          <h3>Agents can ask before they ship</h3>
+          <div class="ttl"><h3>Agents can ask before they ship</h3><button type="button" class="i" aria-label="About the Rovo agent and MCP tools" data-tip="A Rovo agent with two actions, Conformance status and Explain fix-by date. The same two actions are served as MCP tools by the Rovo MCP server. They search and read work items as the person asking, and they only report.">i</button></div>
           <p>A Rovo agent answers "is checkout clear to ship?" with issue keys, criteria and fix-by dates. The same two actions are MCP tools for coding agents. They report facts and never block a release.</p>
         </div>
         <figure class="rise" style="--d: 140ms"><img src="img/rovo.jpg" width="338" height="400" alt="The Conformance Clock agent in Rovo: checkout is not clear to ship, one open failure, CLOCK-3, WCAG 1.3.1, fix by 22 Dec 2026." loading="lazy" style="width: 300px"><figcaption>Asked in Rovo chat</figcaption></figure>
@@ -409,7 +590,7 @@ html.js .rise.in { opacity: 1; transform: none; transition: opacity 700ms var(--
       <div class="row">
         <p class="side rise">Developer API</p>
         <div class="txt rise" style="--d: 70ms">
-          <h3>Pipelines can ask too</h3>
+          <div class="ttl"><h3>Pipelines can ask too</h3><button type="button" class="i" aria-label="About the developer API" data-tip="A Forge web trigger that answers a key sent in the x-clock-key header. A project admin creates keys on the Developer API tab; each key covers one project, allows 60 calls a minute and is stored only as a SHA-256 hash.">i</button></div>
           <p>A release job calls the API with its key and gets the open confirmed failures, the overdue count and whether "fully conformant" is possible. Keys are stored only as hashes, with 60 calls a minute each.</p>
         </div>
         <figure class="rise" style="--d: 140ms"><img src="img/api.jpg" width="710" height="405" alt="The developer API's live status check: 3 open confirmed failures for all journeys, 0 overdue, with the JSON response." loading="lazy" style="width: 520px"><figcaption>The live status call</figcaption></figure>
@@ -418,7 +599,7 @@ html.js .rise.in { opacity: 1; transform: none; transition: opacity 700ms var(--
       <div class="row">
         <p class="side rise">CSV import</p>
         <div class="txt rise" style="--d: 70ms">
-          <h3>Bring the audit you already have</h3>
+          <div class="ttl"><h3>Bring the audit you already have</h3><button type="button" class="i" aria-label="About the CSV import" data-tip="Each valid row of an audit CSV becomes a Jira bug with the accessibility label. A found_on date starts the clock on the day the audit found the problem. The columns are explained further down this page.">i</button></div>
           <p>Paste an external audit as CSV, preview it, and create the bugs in one step. A named criterion lands in the description for a person to confirm.</p>
         </div>
         <figure class="rise" style="--d: 140ms"><img src="img/import.jpg" width="710" height="172" alt="Import preview: 5 rows read, 5 will be created, with each row's criterion and journey." loading="lazy" style="width: 600px"><figcaption>Previewing a 5-row sample audit</figcaption></figure>
@@ -427,11 +608,212 @@ html.js .rise.in { opacity: 1; transform: none; transition: opacity 700ms var(--
       <div class="row">
         <p class="side rise">Public statement</p>
         <div class="txt rise" style="--d: 70ms">
-          <h3>A public page with nothing unsigned</h3>
+          <div class="ttl"><h3>A public page with nothing unsigned</h3><button type="button" class="i" aria-label="About the public statement page" data-tip="A Forge web trigger serves the latest published version as HTML or Markdown, with no sign-in. Drafts are never served. You can call it live in the next section.">i</button></div>
           <p>The statement follows the EU model. Publishing freezes a numbered version, and the public page shows only that version, with each known issue and the date you plan to fix it.</p>
         </div>
         <figure class="rise" style="--d: 140ms"><div class="drift"><img src="img/public.jpg" width="596" height="510" alt="The published accessibility statement for the sample shop, served as a public page." loading="lazy" style="width: 360px"></div><figcaption>Version 1, published</figcaption></figure>
       </div>
+
+      <div class="row">
+        <p class="side rise">Forge LLM debate</p>
+        <div class="txt rise" style="--d: 70ms">
+          <div class="ttl"><h3>A second opinion, for and against</h3><button type="button" class="i" aria-label="About the second opinion" data-tip="Two short AI arguments, one for each of the top two suggested criteria, then a neutral summary. It uses three small Forge LLM calls, about $0.004 in all, inside the $1.00 daily cap, and it is kept for the day.">i</button></div>
+          <p>Neighbouring criteria such as 1.3.1 and 4.1.2 are where even human auditors disagree. When AI is on and the panel shows two or more suggestions, one call argues for the first criterion, one argues for the second, and a third says where they disagree and which fact in the report would settle it. A person still picks, and the date still comes from code.</p>
+          <ul class="limits">
+            <li>AI is off until a Jira admin turns it on for the site.</li>
+            <li>One second opinion per bug per day, for people who can edit the bug.</li>
+            <li>Each side has to say when its own case is weak, and the summary does not pick.</li>
+            <li>Built and unit tested. Its first live run on the final build comes when AI is switched on for our site.</li>
+          </ul>
+        </div>
+        <figure class="rise" style="--d: 140ms">
+          <div class="debate">
+            <div><b>For 1.3.1</b>Argues Info and Relationships from facts in the report, in at most 60 words, and rates its own case strong, moderate or weak.</div>
+            <div><b>For 4.1.2</b>Argues Name, Role, Value the same way, from the same report.</div>
+            <div class="sum"><b>Neutral summary</b>Two sentences at most on where the two disagree and which fact in the report would settle it. The panel also shows what the opinion cost.</div>
+          </div>
+          <figcaption>What each part holds, in the order the issue panel shows it. A diagram, not a recorded run.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="svc" id="service" aria-labelledby="svc-title">
+    <div class="grid">
+      <div class="opener">
+        <h2 class="h-head rise" id="svc-title">Use it as a service</h2>
+        <p class="rise" style="--d: 90ms">Three ways in from outside Jira. One is public by design, so you can run it from this page.</p>
+      </div>
+
+      <ul class="doors">
+        <li class="rise">
+          <div class="ttl"><h3>Public statement page</h3><button type="button" class="i" aria-label="About the public statement page" data-tip="A Forge web trigger. It serves only the latest version a project admin chose to publish, never a draft, so it needs no key.">i</button></div>
+          <p>No key needed. The latest published statement for a project, as HTML or as Markdown, from a Forge web trigger.</p>
+          <p class="small"><code>?p=CLOCK</code> for HTML, <code>&amp;format=md</code> for Markdown</p>
+        </li>
+        <li class="rise" style="--d: 70ms">
+          <div class="ttl"><h3>Developer API</h3><button type="button" class="i" aria-label="About the developer API keys" data-tip="Keys are made in Jira by a project admin, shown once, and stored only as SHA-256 hashes. Each key covers one project and allows 60 calls a minute.">i</button></div>
+          <p>A key per project, sent in the <code>x-clock-key</code> header. <code>path=status</code> returns the open confirmed failures, the overdue count and whether "fully conformant" is possible; <code>path=statement</code> returns the published statement as JSON.</p>
+        </li>
+        <li class="rise" style="--d: 140ms">
+          <div class="ttl"><h3>MCP tools</h3><button type="button" class="i" aria-label="About the MCP tools" data-tip="The app's rovo:mcp module serves its two Rovo actions through the Atlassian Rovo MCP server. A site admin turns on external MCP access, then any MCP client that signs in sees the tools.">i</button></div>
+          <p><code>conformance-status</code> and <code>explain-fix-by</code>, served by the Atlassian Rovo MCP server. They read work items as the person asking. The open <a href="https://github.com/usv240/conformance-clock/blob/main/skills/conformance-clock/SKILL.md">SKILL.md</a> teaches any MCP client to use them well.</p>
+        </li>
+      </ul>
+
+      <div class="live">
+        <div class="ttl"><h3>Run a live call</h3><button type="button" class="i" aria-label="About the live call" data-tip="Your browser asks the app's public web trigger for the published statement of our sample project, Larkspur Outfitters, on our development site. It runs only when you press the button. What you see is the real answer, as it arrives.">i</button></div>
+        <p>This asks the app for the published statement of our sample project, straight from your browser, with no key. It runs only when you press the button.</p>
+        <p class="label">The request</p>
+        <pre class="code wrap" id="live-req">GET https://862bc5fb-53f8-428d-9796-b31a5c0abf02.hello.atlassian-dev.net/x1/_7XAgjNy2mwCPXAw8wpHbP6q-S8?p=CLOCK&amp;format=md</pre>
+        <div class="run">
+          <button type="button" class="btn" id="live-run">Run the live call</button>
+        </div>
+        <p class="meta-line" id="live-meta" role="status"></p>
+        <div class="result" id="live-result" hidden>
+          <p class="label">The live answer</p>
+          <pre class="code out" id="live-out" tabindex="0" role="region" aria-label="The live answer"></pre>
+        </div>
+      </div>
+
+      <div class="api">
+        <div class="ttl"><h3>Get a key and call the API</h3><button type="button" class="i" aria-label="About getting a key" data-tip="Only a project admin can create or revoke a key. The Developer API tab also has a Run the status check button that makes the same call from inside Jira.">i</button></div>
+        <ol>
+          <li>In Jira, open the space's Conformance Clock page and its Developer API tab.</li>
+          <li>A project admin types a key name, such as "CI release check", and chooses Create key.</li>
+          <li>Copy the key straight away. It starts with <code>cc_</code> and is shown once, because only its SHA-256 hash is stored.</li>
+          <li>Call the API address shown on that tab. A missing or revoked key gets 401, more than 60 calls a minute gets 429, and Revoke stops a key at once.</li>
+        </ol>
+        <p class="label">The request, from a terminal or a CI job</p>
+        <pre class="code" tabindex="0" role="region" aria-label="Example request">curl -s "&lt;API address&gt;?path=status&amp;journey=checkout" \
+  -H "x-clock-key: cc_your_key"</pre>
+        <p class="label">Example response, not live and trimmed. The fields are the ones the app's code returns; the values are our sample project for all journeys on 18 Dec 2026.</p>
+        <pre class="code out" tabindex="0" role="region" aria-label="Example response">{
+  "project": "CLOCK",
+  "journey": "all",
+  "asOf": "2026-12-18",
+  "target": "AA",
+  "openConfirmedFailures": 3,
+  "overdue": 0,
+  "dueWithin7Days": 2,
+  "notAssessed": 11,
+  "fullyConformantPossible": false,
+  "failures": [
+    {
+      "key": "CLOCK-3",
+      "summary": "[Sample] Checkout: card expiry month and year are announced as two unlabeled text boxes",
+      "criterion": "1.3.1",
+      "criterionName": "Info and Relationships",
+      "level": "A",
+      "journey": "checkout",
+      "fixBy": "2026-12-22",
+      "daysLeft": 4
+    },
+    ... CLOCK-6 (2.1.2, sign-in) and CLOCK-9 (1.4.13, product page)
+  ],
+  "statement": { "version": 1, "status": "partially", ... },
+  "note": "Only person-confirmed failures are counted. ..."
+}</pre>
+        <p class="label">Without a key, the real answer is</p>
+        <pre class="code wrap">401  { "error": "Send your key in the x-clock-key header." }</pre>
+      </div>
+    </div>
+  </section>
+
+  <section class="data" id="data" aria-labelledby="data-title">
+    <div class="grid">
+      <div class="opener">
+        <h2 class="h-head rise" id="data-title">Sample data, or your own</h2>
+        <p class="rise" style="--d: 90ms">The same presets the app ships, to read here or download. Then check your own audit file in this page before you import it.</p>
+      </div>
+
+      <div class="preset rise">
+        <div class="ttl"><h3>Sample audit, 5 rows</h3><button type="button" class="i" aria-label="About the sample audit" data-tip="A made-up external audit of the Larkspur Outfitters shop, the same file as Import, Use the sample audit. Its found_on dates are counted back from today, so the clock is already running when you try it. View asks the app's web trigger; the saved copy is a fallback.">i</button></div>
+        <p>A made-up audit of the Larkspur Outfitters shop. Four rows carry the day the audit found the problem, so their clocks start in the past.</p>
+        <div class="run">
+          <button type="button" class="btn quiet" data-view="audit">View it here</button>
+          <a class="text" id="audit-dl" href="https://862bc5fb-53f8-428d-9796-b31a5c0abf02.hello.atlassian-dev.net/x1/_7XAgjNy2mwCPXAw8wpHbP6q-S8?preset=larkspur">Download CSV</a>
+          <a class="text small" href="data/larkspur-sample-audit.csv" download>Saved copy, 19 Dec 2026</a>
+        </div>
+      </div>
+
+      <div class="preset rise" style="--d: 70ms">
+        <div class="ttl"><h3>The 12 sample bugs</h3><button type="button" class="i" aria-label="About the 12 sample bugs" data-tip="The constructed backlog that Import, Load 12 sample bugs creates in a space whose name contains &quot;sample&quot;. Each is modelled on a real public bug report, linked in its description. None names its criterion, because a person confirms that.">i</button></div>
+        <p>The constructed backlog the app loads into a sample space, each bug modelled on a real public bug report. As a CSV to read, or to import into a space of your own.</p>
+        <div class="run">
+          <button type="button" class="btn quiet" data-view="bugs">View it here</button>
+          <a class="text" href="data/larkspur-sample-bugs.csv" download>Download CSV</a>
+        </div>
+      </div>
+
+      <div class="viewer" id="viewer" hidden>
+        <p class="meta-line" id="viewer-meta" role="status"></p>
+        <div class="tablewrap" tabindex="0" role="region" aria-labelledby="viewer-meta"><table class="rows" id="viewer-table"></table></div>
+      </div>
+
+      <div class="byo rise">
+        <div class="ttl"><h3>Bring your own audit</h3><button type="button" class="i" aria-label="About bringing your own audit" data-tip="In Jira, open Import, paste the CSV and choose Preview. Nothing is created until you choose Create. Only a space admin can import, and one import takes at most 100 rows.">i</button></div>
+        <p>Paste your audit as CSV on the app's Import tab. It needs a header row; columns can be in any order, in any case.</p>
+        <dl>
+          <div><dt><code>summary</code>, required</dt><dd>The bug's title, up to 250 characters.</dd></div>
+          <div><dt><code>description</code></dt><dd>What happens, the steps, and what you expected.</dd></div>
+          <div><dt><code>criterion</code></dt><dd>The WCAG number the auditor named, such as 1.4.3. It goes into the description for a person to confirm; it does not set a date on its own.</dd></div>
+          <div><dt><code>page_or_component</code></dt><dd>Where the problem is, such as "Checkout, delivery step".</dd></div>
+          <div><dt><code>journey</code></dt><dd>A journey from your policy: sign-in, checkout, payment, account, search, product-page or cart by default. Anything else counts as other.</dd></div>
+          <div><dt><code>found_on</code></dt><dd>The day the audit found the problem, written like 2026-11-28. The clock starts there, because that is when the team first knew.</dd></div>
+        </dl>
+      </div>
+
+      <div class="check rise" style="--d: 70ms">
+        <div class="ttl"><h3>Check a file here</h3><button type="button" class="i" aria-label="About checking a file" data-tip="Runs the same column rules as the app's import preview, plus the default policy, in your browser. Nothing is uploaded. Fix-by dates assume a person confirms the named criterion today.">i</button></div>
+        <label for="byo-text">Paste CSV text, or start from the sample</label>
+        <textarea id="byo-text" spellcheck="false" placeholder="summary,criterion,journey,found_on&#10;Search button has no name,4.1.2,search,2026-12-01"></textarea>
+        <div class="run">
+          <button type="button" class="btn" id="byo-run">Preview</button>
+          <button type="button" class="text" id="byo-sample">Use the sample audit</button>
+        </div>
+        <p class="meta-line" id="byo-meta" role="status"></p>
+        <div class="tablewrap result" id="byo-result" hidden tabindex="0" role="region" aria-labelledby="byo-meta"><table class="rows" id="byo-table"></table></div>
+        <p class="note">Nothing leaves your browser. The default policy is used here; your team's own days apply in Jira.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="stack" id="stack" aria-labelledby="stack-title">
+    <div class="grid">
+      <div class="opener">
+        <h2 class="h-head rise" id="stack-title">Built on Atlassian</h2>
+        <p class="rise" style="--d: 90ms">Every part below is in the app's manifest or its code, with one line on the job it does here.</p>
+      </div>
+      <h3>Forge, Jira and Rovo<button type="button" class="i" aria-label="About the Atlassian stack" data-tip="Each entry names the Forge module or package that does the job, so you can find it in the public manifest.yml. The app runs on Forge's Node.js 24 runtime on Arm.">i</button></h3>
+      <dl class="tools">
+        <div><dt>Forge UI Kit issue panel<span>jira:issuePanel</span></dt><dd>Assess one bug: confirm the criterion, pick the journey, see the fix-by date.</dd></div>
+        <div><dt>Forge UI Kit project page<span>jira:projectPage</span></dt><dd>Seven tabs: overview, clock, statement, policy, import, developer API and health.</dd></div>
+        <div><dt>Forge custom field<span>jira:customField</span></dt><dd>The read-only "Clock: fix by" date, for JQL, boards and filters.</dd></div>
+        <div><dt>Issue entity property<span>jira:entityProperty</span></dt><dd>Criterion, level, journey, state and date on each bug, searchable in JQL.</dd></div>
+        <div><dt>Triggers<span>trigger</span></dt><dd>Optional suggestions when a bug is created, and a re-check of the published statement when a bug changes.</dd></div>
+        <div><dt>Scheduled triggers<span>scheduledTrigger</span></dt><dd>The daily check that posts reminders, and the weekly personal data report.</dd></div>
+        <div><dt>Queue<span>@forge/events and a consumer</span></dt><dd>Background work: date recompute for large backlogs and the measured accuracy run.</dd></div>
+        <div><dt>Forge storage<span>@forge/kvs</span></dt><dd>Policy, statement versions, sign-offs, hashed API keys and the audit log.</dd></div>
+        <div><dt>Web triggers<span>webtrigger</span></dt><dd>The public statement page, the sample audit download and the developer API.</dd></div>
+        <div><dt>Forge LLM<span>llm, Claude Haiku 5.5</span></dt><dd>Criterion suggestions and the second opinion. Off by default, and capped at $1.00 per site per day, in code.</dd></div>
+        <div><dt>Rovo agent<span>rovo:agent</span></dt><dd>Answers "is checkout clear to ship?" in Rovo chat, with issue keys and dates.</dd></div>
+        <div><dt>Rovo actions<span>action</span></dt><dd>Conformance status and Explain fix-by date, the two facts agents ask for.</dd></div>
+        <div><dt>Rovo MCP server<span>rovo:mcp</span></dt><dd>The same two actions as MCP tools, with an open <a href="https://github.com/usv240/conformance-clock/blob/main/skills/conformance-clock/SKILL.md">SKILL.md</a> for any MCP client.</dd></div>
+        <div><dt>Personal data reporting<span>report:personal-data</span></dt><dd>Tells Atlassian each week which account IDs the app keeps, so a closed account's ID is replaced with a marker.</dd></div>
+        <div><dt>Jira Cloud and JQL<span>Jira REST API, as the person asking</span></dt><dd>The bugs themselves. The app writes only its own field, its own property, comments, and bugs a person imports.</dd></div>
+        <div><dt>Atlassian Marketplace<span>Listing copy</span></dt><dd>Listing copy is ready for a Marketplace copy of the same code, entered for Best Marketplace published app.</dd></div>
+      </dl>
+      <h3>The rest of the stack</h3>
+      <dl class="tools">
+        <div><dt>Node.js 24 on Arm<span>Forge runtime, 256 MB</span></dt><dd>Every function, from the resolvers to the web triggers.</dd></div>
+        <div><dt>React through @forge/react<span>UI Kit components</span></dt><dd>The panel and the project page, built only from Atlassian's own components.</dd></div>
+        <div><dt>node:test<span>84 tests</span></dt><dd>Domain rules, the statement lock, safety guards, copy rules, the accuracy scorer, the spending meter and personal data.</dd></div>
+        <div><dt>axe-core and jsdom<span>Accessibility check</span></dt><dd>The public statement page is checked on every test run, with contrast measured in light and dark.</dd></div>
+        <div><dt>Claude Haiku 5.5<span>Through Forge LLM</span></dt><dd>The shipped model for suggestions. Claude Sonnet 5.5 was measured too, at 4 times the cost per token.</dd></div>
+        <div><dt>Python<span>data and evidence folders</span></dt><dd>The scripts that count the evidence figures from public trackers.</dd></div>
+        <div><dt>GitHub Pages<span>This site</span></dt><dd>Plain HTML, CSS and JavaScript, with the Archivo typeface.</dd></div>
+      </dl>
     </div>
   </section>
 
@@ -487,10 +869,11 @@ html.js .rise.in { opacity: 1; transform: none; transition: opacity 700ms var(--
   <div>
     <a class="name display" href="#top">Conformance Clock</a>
     <div class="meta">
-      <ul><li><a href="#how">How it works</a></li><li><a href="#try">Try the date rule</a></li><li><a href="#questions">Questions</a></li><li><a href="#privacy">Privacy</a></li><li><a href="https://github.com/usv240/conformance-clock">Source</a></li></ul>
+      <ul><li><a href="#how">How it works</a></li><li><a href="#try">Try the date rule</a></li><li><a href="#service">Use it as a service</a></li><li><a href="#data">Sample data</a></li><li><a href="#stack">Built on</a></li><li><a href="#questions">Questions</a></li><li><a href="#privacy">Privacy</a></li><li><a href="https://github.com/usv240/conformance-clock">Source</a></li></ul>
       <p>Sample data: Larkspur Outfitters is a made-up shop.</p>
       <p>2026</p>
     </div>
+    <p class="stackline">Built with Forge for Jira Cloud: a UI Kit issue panel and project page, a custom field, an issue entity property, triggers, scheduled triggers, a queue, Forge storage, web triggers, Forge LLM with a $1.00 daily cap, a Rovo agent and actions, and the Rovo MCP server with an open <a href="https://github.com/usv240/conformance-clock/blob/main/skills/conformance-clock/SKILL.md">SKILL.md</a>. Node.js 24, React through @forge/react, node:test and axe-core.</p>
   </div>
 </footer>
 
@@ -584,10 +967,207 @@ html.js .rise.in { opacity: 1; transform: none; transition: opacity 700ms var(--
     set('a-lock', '"Fully conformant" stays locked until it is fixed');
   }
   input.addEventListener('input', answer);
-  document.querySelectorAll('.try .examples button').forEach(function (b) {
+  document.querySelectorAll('.try .examples > button').forEach(function (b) {
     b.addEventListener('click', function () { input.value = b.textContent; answer(); input.focus(); });
   });
   answer();
+
+  // Info controls: one popover, opened by hover, keyboard focus or tap; closed by Escape, blur or a tap elsewhere.
+  var tip = document.createElement('div'), said = document.createElement('div');
+  tip.className = 'tip'; tip.id = 'tip'; said.className = 'sr-only'; said.setAttribute('role', 'status');
+  document.body.appendChild(tip); document.body.appendChild(said);
+  var cur = null, pinned = false, hoverTimer = 0, lastClose = 0;
+  document.querySelectorAll('.i').forEach(function (b) { b.setAttribute('aria-expanded', 'false'); b.setAttribute('aria-controls', 'tip'); });
+  function place(b) {
+    var r = b.getBoundingClientRect(), vw = document.documentElement.clientWidth, vh = window.innerHeight;
+    var w = tip.offsetWidth, h = tip.offsetHeight;
+    var x = Math.min(Math.max(12, r.left + r.width / 2 - 22), vw - w - 12);
+    var below = r.bottom + 10 + h <= vh - 8 || r.top - 10 - h < 8;
+    var y = below ? r.bottom + 10 : r.top - 10 - h;
+    tip.style.left = Math.round(x) + 'px'; tip.style.top = Math.round(y) + 'px';
+    tip.style.setProperty('--origin', Math.round(r.left + r.width / 2 - x) + 'px ' + (below ? '0' : '100%'));
+  }
+  function openTip(b, announce) {
+    if (cur && cur !== b) closeTip();
+    tip.classList.toggle('instant', Date.now() - lastClose < 400);
+    tip.textContent = b.dataset.tip;
+    place(b);
+    tip.classList.add('on'); b.setAttribute('aria-expanded', 'true'); cur = b;
+    if (announce) { said.textContent = ''; setTimeout(function () { if (cur === b) said.textContent = b.dataset.tip; }, 80); }
+  }
+  function closeTip() {
+    if (!cur) return;
+    tip.classList.remove('on'); cur.setAttribute('aria-expanded', 'false');
+    cur = null; pinned = false; lastClose = Date.now(); said.textContent = '';
+  }
+  function infoOf(t) { return t && t.closest ? t.closest('.i') : null; }
+  document.addEventListener('pointerover', function (e) {
+    var b = infoOf(e.target); if (!b || e.pointerType !== 'mouse') return;
+    clearTimeout(hoverTimer);
+    hoverTimer = setTimeout(function () { openTip(b, false); }, cur || Date.now() - lastClose < 400 ? 0 : 120);
+  });
+  document.addEventListener('pointerout', function (e) {
+    var b = infoOf(e.target); if (!b || e.pointerType !== 'mouse' || b.contains(e.relatedTarget)) return;
+    clearTimeout(hoverTimer);
+    if (cur === b && !pinned && document.activeElement !== b) closeTip();
+  });
+  document.addEventListener('focusin', function (e) { var b = infoOf(e.target); if (b && cur !== b) openTip(b, true); });
+  document.addEventListener('focusout', function (e) { var b = infoOf(e.target); if (b && cur === b) closeTip(); });
+  document.addEventListener('click', function (e) {
+    var b = infoOf(e.target); if (!b) return;
+    e.preventDefault();
+    if (cur === b && pinned) { closeTip(); return; }
+    if (cur !== b) openTip(b, true);
+    pinned = true;
+  });
+  document.addEventListener('pointerdown', function (e) { if (cur && !infoOf(e.target)) closeTip(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && cur) { closeTip(); } });
+  var queued = false;
+  function follow() { if (!cur || queued) return; queued = true; requestAnimationFrame(function () { queued = false; if (cur) place(cur); }); }
+  window.addEventListener('scroll', follow, { passive: true });
+  window.addEventListener('resize', follow);
+
+  // Shared helpers for the service and data sections. Text is always set with textContent.
+  var BASE = 'https://862bc5fb-53f8-428d-9796-b31a5c0abf02.hello.atlassian-dev.net/x1/_7XAgjNy2mwCPXAw8wpHbP6q-S8';
+  function getText(url, ms) {
+    var ctrl = window.AbortController ? new AbortController() : null;
+    var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, ms || 20000) : 0;
+    return fetch(url, ctrl ? { signal: ctrl.signal } : {}).then(function (r) {
+      return r.text().then(function (t) { clearTimeout(timer); return { status: r.status, ok: r.ok, type: r.headers.get('content-type') || '', text: t }; });
+    }, function (err) { clearTimeout(timer); throw err; });
+  }
+  function why(err) { return err && err.name === 'AbortError' ? 'no answer within 20 seconds' : 'the network request did not finish'; }
+  function parseCsv(text) {
+    var rows = [], row = [], field = '', quoted = false, s = String(text || '').replace(/^\uFEFF/, '');
+    for (var i = 0; i < s.length; i += 1) {
+      var ch = s[i];
+      if (quoted) {
+        if (ch === '"' && s[i + 1] === '"') { field += '"'; i += 1; }
+        else if (ch === '"') quoted = false;
+        else field += ch;
+      } else if (ch === '"') quoted = true;
+      else if (ch === ',') { row.push(field); field = ''; }
+      else if (ch === '\n' || ch === '\r') {
+        if (ch === '\r' && s[i + 1] === '\n') i += 1;
+        row.push(field); rows.push(row); row = []; field = '';
+      } else field += ch;
+    }
+    if (field !== '' || row.length) { row.push(field); rows.push(row); }
+    return rows.filter(function (r) { return r.some(function (c) { return c.trim() !== ''; }); });
+  }
+  function fillTable(table, head, body, longCols) {
+    table.textContent = '';
+    var thead = table.createTHead(), tr = thead.insertRow();
+    head.forEach(function (h) { var th = document.createElement('th'); th.scope = 'col'; th.textContent = h; tr.appendChild(th); });
+    var tb = table.createTBody();
+    body.forEach(function (r) {
+      var row = tb.insertRow();
+      r.forEach(function (c, j) { var td = row.insertCell(); td.textContent = c; if (longCols && longCols.indexOf(j) >= 0) td.className = 'long'; });
+    });
+  }
+
+  // Live call: the public statement page of our sample project, fetched for real.
+  var runBtn = document.getElementById('live-run'), liveMeta = document.getElementById('live-meta'),
+      liveOut = document.getElementById('live-out'), liveBox = document.getElementById('live-result');
+  runBtn.addEventListener('click', function () {
+    if (runBtn.disabled) return;
+    runBtn.disabled = true; runBtn.textContent = 'Calling the app'; liveMeta.textContent = 'Waiting for the answer, usually a few seconds.';
+    var t0 = performance.now();
+    getText(BASE + '?p=CLOCK&format=md').then(function (r) {
+      var ms = Math.round(performance.now() - t0);
+      liveOut.textContent = r.text; liveBox.hidden = false;
+      liveMeta.textContent = '';
+      var strong = document.createElement('strong'); strong.textContent = 'Live answer: ' + r.status + (r.ok ? ' OK' : '');
+      liveMeta.appendChild(strong);
+      liveMeta.appendChild(document.createTextNode(', ' + (r.type.split(';')[0] || 'no type') + ', ' + ms + ' ms, at ' + new Date().toLocaleTimeString() + '.'));
+    }, function (err) {
+      liveMeta.textContent = 'The call did not complete (' + why(err) + '). The request above works from a terminal too: curl "' + BASE + '?p=CLOCK&format=md"';
+    }).then(function () { runBtn.disabled = false; runBtn.textContent = 'Run the live call again'; });
+  });
+
+  // Presets: view in a table, live from the app where it serves them, with a saved copy to fall back on.
+  var viewer = document.getElementById('viewer'), vMeta = document.getElementById('viewer-meta'), vTable = document.getElementById('viewer-table');
+  function showPreset(text, label) {
+    var t = parseCsv(text);
+    var head = t[0] || [], longCols = [];
+    head.forEach(function (h, j) { if (h === 'description' || h === 'summary') longCols.push(j); });
+    fillTable(vTable, head, t.slice(1), longCols);
+    vMeta.textContent = label + ' ' + (t.length - 1) + ' rows.';
+    viewer.hidden = false;
+  }
+  document.querySelectorAll('[data-view]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      viewer.hidden = false; vTable.textContent = '';
+      if (b.dataset.view === 'audit') {
+        vMeta.textContent = 'Asking the app for the sample audit.';
+        getText(BASE + '?preset=larkspur').then(function (r) {
+          if (!r.ok) throw new Error('status');
+          showPreset(r.text, 'Sample audit, live from the app\'s web trigger, with found_on dates counted back from today:');
+        }).catch(function () {
+          return getText('data/larkspur-sample-audit.csv').then(function (r) { showPreset(r.text, 'Sample audit, saved copy from 19 Dec 2026 (the app was not reachable just now):'); });
+        }).catch(function () { vMeta.textContent = 'The sample could not be loaded here. The Download CSV link above has the same file.'; });
+      } else {
+        vMeta.textContent = 'Loading the 12 sample bugs.';
+        getText('data/larkspur-sample-bugs.csv').then(function (r) { showPreset(r.text, 'The 12 sample bugs, from the app\'s seed data:'); })
+          .catch(function () { vMeta.textContent = 'The file could not be loaded here. The Download CSV link above has it.'; });
+      }
+    });
+  });
+
+  // Bring your own data: the app's import column rules and default policy, in the browser.
+  var byoText = document.getElementById('byo-text'), byoMeta = document.getElementById('byo-meta'),
+      byoBox = document.getElementById('byo-result'), byoTable = document.getElementById('byo-table');
+  var COLS = ['summary', 'description', 'criterion', 'page_or_component', 'journey', 'found_on'];
+  function isoToday() { return new Date().toISOString().slice(0, 10); }
+  function isDate(s) { return /^\d{4}-\d{2}-\d{2}$/.test(s) && !isNaN(Date.parse(s + 'T00:00:00Z')); }
+  function addDays(iso, n) { var d = new Date(iso + 'T00:00:00Z'); d.setUTCDate(d.getUTCDate() + n); return d; }
+  function fmt(d) { return d.getUTCDate() + ' ' + MONTHS[d.getUTCMonth()] + ' ' + d.getUTCFullYear(); }
+  function preview() {
+    var today = isoToday(), table = parseCsv(byoText.value);
+    byoBox.hidden = true;
+    if (!table.length) { byoMeta.textContent = 'Paste some CSV first, or choose Use the sample audit.'; return; }
+    var header = table[0].map(function (h) { return h.trim().toLowerCase(); });
+    if (header.indexOf('summary') < 0) { byoMeta.textContent = 'The first row needs to be a header with a "summary" column.'; return; }
+    var unknown = header.filter(function (h) { return h && COLS.indexOf(h) < 0; });
+    var body = table.slice(1, 101), keys = JOURNEYS.map(function (j) { return j[0]; });
+    function col(r, name) { var k = header.indexOf(name); return k < 0 ? '' : String(r[k] == null ? '' : r[k]).trim(); }
+    var out = body.map(function (r, idx) {
+      var notes = [], summary = col(r, 'summary'), sc = col(r, 'criterion').replace(/^(sc|wcag)\s*/i, ''), jk = col(r, 'journey').toLowerCase(), found = col(r, 'found_on');
+      if (!summary) notes.push('Summary is empty.');
+      if (summary.length > 250) notes.push('Summary is longer than 250 characters.');
+      var info = sc && window.WCAG[sc];
+      if (sc && !info) notes.push('"' + sc + '" is not a WCAG 2.2 criterion number.');
+      if (jk && keys.indexOf(jk) < 0) notes.push('Journey "' + jk + '" is not in the default policy, so it counts as other.');
+      var foundOk = isDate(found) && found <= today;
+      if (found && !isDate(found)) notes.push('"' + found + '" is not a date like 2026-11-28; the clock starts on the day of import.');
+      else if (found && !foundOk) notes.push('Found-on date ' + found + ' is in the future; the clock starts on the day of import.');
+      var j = JOURNEYS.filter(function (x) { return x[0] === jk; })[0], tier = j ? j[2] : 'other';
+      var start = foundOk ? found : today, fix = 'When a person confirms a criterion';
+      if (info) {
+        var d = info[2] ? null : (DAYS[tier] || {})[info[1]];
+        if (info[2]) fix = 'No date: obsolete in WCAG 2.2';
+        else if (!d) fix = 'No date for Level ' + info[1];
+        else {
+          var due = addDays(start, d), left = Math.round((due - new Date(today + 'T00:00:00Z')) / 864e5);
+          fix = fmt(due) + (left < 0 ? ', overdue ' + (-left) + ' days' : left === 0 ? ', due today' : ', ' + left + ' days left');
+        }
+      }
+      return [String(idx + 2), summary || '(empty)', info ? sc + ' ' + info[0] + ', ' + info[1] : (sc || 'None named'), j ? j[1] : 'Other', fmt(new Date(start + 'T00:00:00Z')), fix, notes.join(' ') || 'Ready'];
+    });
+    fillTable(byoTable, ['Line', 'Summary', 'Criterion named', 'Journey', 'Clock starts', 'Fix by, once confirmed today', 'Notes'], out, [1, 6]);
+    byoBox.hidden = false;
+    var extra = (table.length - 1 > 100 ? ' Only the first 100 rows are imported.' : '') + (unknown.length ? ' Ignored columns: ' + unknown.join(', ') + '.' : '');
+    byoMeta.textContent = out.length + (out.length === 1 ? ' row read.' : ' rows read.') + extra;
+  }
+  document.getElementById('byo-run').addEventListener('click', preview);
+  document.getElementById('byo-sample').addEventListener('click', function () {
+    var btn = this; btn.disabled = true;
+    getText(BASE + '?preset=larkspur').then(function (r) { if (!r.ok) throw new Error('status'); return r; })
+      .catch(function () { return getText('data/larkspur-sample-audit.csv'); })
+      .then(function (r) { byoText.value = r.text.trim(); preview(); })
+      .catch(function () { byoMeta.textContent = 'The sample could not be loaded here; paste your own CSV instead.'; })
+      .then(function () { btn.disabled = false; });
+  });
 })();
 </script>
 </body>
