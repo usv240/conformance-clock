@@ -97,10 +97,10 @@ The app is deployed to production for the judges' install link. **Live** on our 
 - the CSV import (preview, then 5 bugs created with their audit dates) and the sample seeding;
 - the AI spending cap and its display;
 - the in-app accuracy rerun (run once, 83 Forge LLM calls);
-- the panel's "Suggest criteria" button (19 Dec, on a sample payment bug: 1.4.1 Use of Color, 3.3.1 Error Identification and 4.1.3 Status Messages, each with the sentence of the report behind it; $0.00135, 1.7 seconds).
+- the panel's "Suggest criteria" button (19 Dec, on a sample payment bug: 1.4.1 Use of Color, 3.3.1 Error Identification and 4.1.3 Status Messages, each with the sentence of the report behind it; $0.00135, 1.7 seconds);
+- the second opinion on the same bug (19 Dec): a case for 1.4.1, a case for 3.3.1, and a neutral summary naming the fact in the report that would settle it; three calls, $0.0019.
 
 **Ready for the next step:**
-- The second opinion runs on the same Forge LLM path as Suggest criteria. On 19 Dec both sides argued in full on a sample payment bug (1.4.1 a moderate case, 3.3.1 a strong one, $0.003), and the summary line is being tuned so the opinion is kept for the day. AI starts switched off on every site, so a Jira admin turns it on first.
 - The MCP tools reach an external client once a site admin turns on external MCP access; in Rovo chat they answer today.
 
 ## Rivals
