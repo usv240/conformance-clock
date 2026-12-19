@@ -119,7 +119,7 @@ We ran the tools through Rovo chat. An external MCP client reaches them once the
 - AI suggestions are **off by default**. The switch and its daily limit cover the whole site, so a Jira admin turns them on in **Health > AI suggestions and spending**. Asking for a suggestion needs permission to edit the issue.
 - They use Forge LLM (Claude Haiku 5.5). Forge bills that use to the app's developer, not to your site.
 - Spending is **capped at $1.00 per site per UTC day**, in code. Before every call, the app checks that the call's worst case fits under the cap, and refuses it if not. Each call is limited to 800 output tokens. **Health** shows the spend so far today.
-- One suggestion costs about $0.002 (at most about $0.003 with the full 800 output tokens). The optional **Second opinion** (two short arguments for the top two criteria, then a summary) makes three short calls, about $0.004 in all.
+- One suggestion costs about $0.002 (at most about $0.003 with the full 800 output tokens). The optional **Second opinion** (two short arguments for the top two criteria, then a summary) makes three short calls: measured at $0.0019 on 19 Dec 2026, and at most about $0.004.
 - AI never sets a date, a level or a statement row. It suggests up to three criteria with a short quote from the report, and a person decides.
 - **Measure the suggestions again** on the Health tab reruns the 83-report accuracy test (about $0.15; our 18 Dec run cost $0.1524). It is disabled while AI is off.
 
@@ -128,6 +128,6 @@ We ran the tools through Rovo chat. An external MCP client reaches them once the
 ```bash
 cd app
 npm install
-npm test        # 84 tests, including an axe-core check of the public statement page
+npm test        # 86 tests, including an axe-core check of the public statement page
 npx forge lint  # 0 errors, 1 expected warning (app.rovo needs a newer Forge CLI)
 ```

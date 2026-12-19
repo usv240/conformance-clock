@@ -3,7 +3,7 @@
 **Every accessibility bug gets a fix-by date, and your public statement can't claim more than Jira proves.**
 
 - **Who it's for:** the accessibility lead or product owner who signs the accessibility statement for an online shop, a bank or a public-sector site, and the Jira team that fixes the bugs behind it.
-- **Category:** Apps for Software Teams. **Bonus prize:** Best Marketplace published app. The Marketplace listing is a second registered copy of this app (app id ending d176d, production 2.2.0) running the same code as the app judges install (app id ending abf02, production 3.4.0); the listing link is added here once Atlassian accepts it.
+- **Category:** Apps for Software Teams. **Bonus prize:** Best Marketplace published app. The Marketplace listing is a second registered copy of this app (app id ending d176d, production 2.2.0) running the same code as the app judges install (app id ending abf02, production 3.4.0): both were built from commit 3f7f714 of the public repository, and only the app id in the manifest differs. The listing link is added here once Atlassian accepts it.
 - **Built with:** Atlassian Forge for Jira Cloud (UI Kit, Forge storage, Forge LLM), with a Rovo agent and MCP tools.
 
 ## The problem
@@ -16,7 +16,7 @@ Checklists on stories and workflow gates work before a failure exists. Report bu
 
 ## Try this
 
-1. Install the app, then in a Jira space with "sample" in its name open **Conformance Clock > Import > Load 12 sample bugs**.
+1. Install the app and create a Scrum space with "sample" in its name (Conformance Clock only loads sample data into such a space). In it, open **Conformance Clock > Import > Load 12 sample bugs**.
 2. Open **Statement** and try **Fully conformant**. It is disabled, and the lock lists the 12 bugs nobody has assessed yet.
 3. Open the first checkout bug, open the **Conformance Clock** panel, pick **1.3.1** and **Checkout**, and confirm. The fix-by date appears: 14 days from the day the sample audit found it, which was 20 days ago, so it is already overdue.
 4. Back on **Statement**, that bug is now a row that needs a named person's sign-off before anything can be published.
@@ -81,7 +81,7 @@ The same test is built into the app as one button (Health > Measure the suggesti
 - Anything a click can trigger that posts comments, spends the AI budget or changes a site-wide setting checks the person's permission first, and a test fails the build if that check is removed.
 - The spending meter counts every call. Our own rerun caught it counting 80 of 83 calls that finished together. Each AI call now writes its own usage record, so calls that finish together, in one run or in different ones, are all counted, and calls started together are checked against the $1.00 cap in turn. Tests cover both. One honest limit: calls running in separate functions at the same moment can each pass the cap by at most one call's cost.
 - The personal data report has a test that reads the app's own source and fails the build if an account ID is ever stored under a field the erasure does not know about.
-- 84 tests in all. A review of the newest code by a separate AI reviewer found nine defects; each was fixed with a test that fails without the fix.
+- 86 tests in all. A review of the newest code by a separate AI reviewer found nine defects; each was fixed with a test that fails without the fix.
 
 **Public by design:** an accessibility statement is meant to be read by anyone, so the published statement and the developer API are served from Forge web triggers. Nothing goes to any other company's service.
 
@@ -103,16 +103,16 @@ The app is deployed to production for the judges' install link. **Live** on our 
 **Ready for the next step:**
 - The MCP tools reach an external client once a site admin turns on external MCP access; in Rovo chat they answer today.
 
-## Rivals
+## Alternatives
 
 | | Fix-by date from WCAG level and journey | Statement locked to open bugs | Row sign-off and versions | Agent or MCP answer |
 |---|---|---|---|---|
 | Conformance Clock | Yes | Yes | Yes | Yes |
 | [Jira Automation](https://www.atlassian.com/software/jira/features/automation) (built in) | A due date from a label or rule, not from a confirmed criterion and journey | No | No | No |
-| [Remediator](https://marketplace.atlassian.com/search?query=Remediator) (Marketplace) | No | No | No | No |
+| [Remediator](https://marketplace.atlassian.com/search?query=Remediator) (Marketplace) | Not in its listing | Not in its listing | Not in its listing | Not in its listing |
 | Story checklists and workflow gates (a kind of app, not one product) | No. They act before a failure exists | Not in the ones we saw | Not in the ones we saw | Some |
 
-Remediator captures WCAG and Section 508 criteria on Jira issues and generates a VPAT report from them. It makes a report, but it has no fix-by dates, no lock on what the report can claim, and no row sign-off.
+Remediator captures WCAG and Section 508 criteria on Jira issues and generates a VPAT report from them. Its Marketplace listing, read on 19 Dec 2026, describes the report; it does not mention fix-by dates, a lock on what the report can claim, or row sign-off. The two fit together: one records the criteria, the other puts a date and a public promise on each failure.
 
 Checklist and gate apps attach WCAG criteria to a story and hold a transition until the checks are ticked. That is prevention, and it pairs well with this app. It does not cover the bug that ships anyway: once a failure is confirmed, somebody still has to own a date, and the public statement still has to match the backlog. That stretch is what Conformance Clock is for.
 
