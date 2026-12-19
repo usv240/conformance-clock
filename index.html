@@ -456,9 +456,12 @@ html.js .rise.in { opacity: 1; transform: none; transition: opacity 700ms var(--
   .how .frag img { transition: none; }
   .tip { transform: none; transition: opacity 120ms linear, visibility 0s linear 120ms; }
 }
+.skip { position: absolute; left: 16px; top: 8px; background: var(--ink); color: var(--bg); padding: 8px 12px; z-index: 50; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; white-space: nowrap; }
+.skip:focus { clip-path: none; width: auto; height: auto; }
 </style>
 </head>
 <body>
+<a class="skip" href="#top">Skip to the content</a>
 
 <header class="top">
   <nav class="nav" aria-label="Main">
@@ -657,7 +660,7 @@ html.js .rise.in { opacity: 1; transform: none; transition: opacity 700ms var(--
         </li>
         <li class="rise" style="--d: 140ms">
           <div class="ttl"><h3>MCP tools</h3><button type="button" class="i" aria-label="About the MCP tools" data-tip="The app's rovo:mcp module serves its two Rovo actions through the Atlassian Rovo MCP server. A site admin turns on external MCP access, then any MCP client that signs in sees the tools.">i</button></div>
-          <p><code>conformance-status</code> and <code>explain-fix-by</code>, served by the Atlassian Rovo MCP server. They read work items as the person asking. The open <a href="https://github.com/usv240/conformance-clock/blob/main/skills/conformance-clock/SKILL.md">SKILL.md</a> teaches any MCP client to use them well.</p>
+          <p><code>conformance-status</code> and <code>explain-fix-by</code>, served by the Atlassian Rovo MCP server. They read work items as the person asking. The open <a href="https://github.com/usv240/conformance-clock/blob/main/skills/conformance-clock/SKILL.md">SKILL.md</a> teaches any MCP client to use them well. Server address: <code style="overflow-wrap:anywhere">https://mcp.atlassian.com/forge/862bc5fb-53f8-428d-9796-b31a5c0abf02</code>.</p>
         </li>
       </ul>
 
@@ -820,13 +823,13 @@ html.js .rise.in { opacity: 1; transform: none; transition: opacity 700ms var(--
   <section class="faq" id="questions" aria-labelledby="faq-title">
     <div class="grid">
       <div class="pair"><h2 id="faq-title">Questions</h2></div>
-      <div class="pair rise"><h3>Does AI set the fix-by date?</h3><p>No. AI only suggests up to three criteria, and it is off until a project admin turns it on. A person confirms the criterion, and code sets the date from your policy.</p></div>
+      <div class="pair rise"><h3>Does AI set the fix-by date?</h3><p>No. AI only suggests up to three criteria, and it is off until a Jira admin turns it on for the site. A person confirms the criterion, and code sets the date from your policy.</p></div>
       <div class="pair rise"><h3>Will it change our priorities?</h3><p>No. It never changes priority, assignee, status or resolution. It writes only its own date field, its own issue property and reminder comments, and a test fails the build if that changes.</p></div>
       <div class="pair rise"><h3>How good are the suggestions?</h3><p>On 83 real public bug reports with the criterion names removed, the right one was in the top three 81.9% of the time on Claude Haiku 5.5, and the level was right first 92.8% of the time.</p></div>
       <div class="pair rise"><h3>What does AI cost?</h3><p>Suggestions run on Forge LLM, capped in code at $1.00 per site per day. One suggestion costs about $0.002. With AI off, nothing is spent.</p></div>
       <div class="pair rise"><h3>What happens when a bug is fixed?</h3><p>The published statement is marked for review straight away. Publish a new version, with each row signed, and the public page catches up.</p></div>
       <div class="pair rise"><h3>Can we set our own days?</h3><p>Yes. A project admin sets the days for each level and journey, and which journeys are critical. Saving the policy recomputes every date.</p></div>
-      <div class="pair rise"><h3>Does it qualify for Runs on Atlassian?</h3><p>No. The public statement page and the developer API are web triggers, which serve data outside Atlassian. An accessibility statement is meant to be public, so we kept them.</p></div>
+      <div class="pair rise"><h3>Why are the statement page and the API public?</h3><p>An accessibility statement is meant to be read by anyone, so the published statement and the developer API are served from Forge web triggers. Nothing goes to any other company's service.</p></div>
     </div>
   </section>
 
