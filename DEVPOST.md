@@ -3,7 +3,7 @@
 **Every accessibility bug gets a fix-by date, and your public statement can't claim more than Jira proves.**
 
 - **Who it's for:** the accessibility lead or product owner who signs the accessibility statement for an online shop, a bank or a public-sector site, and the Jira team that fixes the bugs behind it.
-- **Category:** Apps for Software Teams. **Bonus prize:** Best Marketplace published app.
+- **Category:** Apps for Software Teams. **Bonus prize:** Best Marketplace published app. The Marketplace listing is a second registered copy of this app (app id ending d176d, production 2.1.0) running the same code as the app judges install (app id ending abf02, production 3.3.0); the listing link is added here once Atlassian accepts it.
 - **Built with:** Atlassian Forge for Jira Cloud (UI Kit, Forge storage, Forge LLM), with a Rovo agent and MCP tools.
 
 ## The problem
@@ -139,3 +139,14 @@ From our development site and the constructed Larkspur Outfitters sample project
 10. `10-issue-panel.jpg`: the issue panel on a confirmed checkout bug: criterion text, fix-by date, the policy reason, and the reminder comment from the daily check.
 11. `11-public-statement.jpg`: the published statement on its public page, with each known issue and its fix-by date.
 12. `12-statement-versions.jpg`: published versions and the public link.
+13. `13-second-opinion-live.png`: the live second opinion on a sample payment bug (19 Dec): a case for 1.4.1, a case for 3.3.1 and a neutral summary, $0.0019.
+
+The public sample statement (version 1) was frozen on 8 Dec with the fix-by dates planned then. During judging some of those dates are past, and the app shows those bugs as overdue: the gap between a published promise and Jira is what Conformance Clock exists to show.
+
+## Links
+
+- Install (production 3.3.0): added from the developer console before submission
+- Testing guide: https://github.com/usv240/conformance-clock/blob/main/TESTING.md
+- Source and the open SKILL.md: https://github.com/usv240/conformance-clock
+- Site: https://usv240.github.io/conformance-clock/
+- Video: (to come)
