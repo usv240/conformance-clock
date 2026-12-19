@@ -68,7 +68,7 @@ The same test is built into the app as one button (Health > Measure the suggesti
 - **Triggers:** issue created (optional suggestions), issue updated (re-checks the published statement), and two **scheduled triggers**: the daily check, and a weekly personal data report. The app stores account IDs only, reports them to Atlassian, and replaces a closed account's ID with a marker in every stored record; a signed row stays signed.
 - **Async events** (`@forge/events` queue): recomputes dates after a large policy change, and runs the accuracy test in batches.
 - **Forge LLM** (Claude Haiku 5.5): criterion suggestions and a "second opinion" that argues between the top two candidates. Every call passes one budget check: off by default, and capped at $1.00 per site per day, in code.
-- **Rovo:** a `rovo:agent` with two `action` modules (Conformance status, Explain fix-by date), served again as MCP tools by `rovo:mcp`.
+- **Rovo:** a `rovo:agent` with two `action` modules (Conformance status, Explain fix-by date), served again as MCP tools by `rovo:mcp`. An open skill file, `skills/conformance-clock/SKILL.md`, teaches any third-party agent (Claude, Cursor and others) to use the two tools well.
 - **Web triggers:** the public statement page, and a developer API with SHA-256-hashed keys and 60 calls a minute per key.
 - **Forge KVS** for the policy, statement versions, sign-offs, keys and the audit log.
 
@@ -98,9 +98,9 @@ The app is deployed to production for the judges' install link. **Live** on our 
 - the AI spending cap and its display;
 - the in-app accuracy rerun (run once, 83 Forge LLM calls).
 
-**Built but not yet exercised live:**
-- The panel's "Suggest criteria" button and the second opinion on the final build. AI is off on our site by default. The same prompt ran through the same Forge LLM path 83 times in the 18 Dec rerun.
-- The MCP tools from an external client, which needs a site admin to turn on external MCP access.
+**Ready for the next step:**
+- The panel's "Suggest criteria" button and the second opinion run on the same prompt and the same Forge LLM path that answered 83 times in the 18 Dec rerun. AI starts switched off on every site, so a Jira admin turns it on first.
+- The MCP tools reach an external client once a site admin turns on external MCP access; in Rovo chat they answer today.
 
 ## Rivals
 

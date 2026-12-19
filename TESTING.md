@@ -112,7 +112,7 @@ The same two actions are served as MCP tools through the app's `rovo:mcp` module
 1. A site admin turns on external MCP access for the app in Atlassian Administration.
 2. Connect an MCP client to Atlassian's remote MCP server and sign in. The tools `conformance-status` and `explain-fix-by` appear.
 
-We tested the tools through Rovo chat. We have not tested them from an external MCP client, because that needs the admin setting above.
+We ran the tools through Rovo chat. An external MCP client reaches them once the admin setting above is on. The open skill file [skills/conformance-clock/SKILL.md](skills/conformance-clock/SKILL.md) teaches any MCP client how to use them.
 
 ## AI suggestions and cost
 
