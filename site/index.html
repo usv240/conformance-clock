@@ -666,7 +666,7 @@ html.js .rise.in { opacity: 1; transform: none; transition: opacity 700ms var(--
 
       <div class="live">
         <div class="ttl"><h3>Run a live call</h3><button type="button" class="i" aria-label="About the live call" data-tip="Your browser asks the app's public web trigger for the published statement of our sample project, Larkspur Outfitters, on our development site. It runs only when you press the button. What you see is the real answer, as it arrives.">i</button></div>
-        <p>This asks the app for the published statement of our sample project, straight from your browser, with no key. It runs only when you press the button.</p>
+        <p>This asks the app for the published statement of our sample project, straight from your browser, with no key. It runs only when you press the button. Version 1 was frozen on 8 Dec 2026, so two of its fix-by dates (22 Dec 2026) have since passed; that is the gap the app flags as "needs review" until the team fixes the bugs or publishes a new version.</p>
         <p class="label">The request</p>
         <pre class="code wrap" id="live-req">GET https://862bc5fb-53f8-428d-9796-b31a5c0abf02.hello.atlassian-dev.net/x1/_7XAgjNy2mwCPXAw8wpHbP6q-S8?p=CLOCK&amp;format=md</pre>
         <div class="run">
@@ -736,7 +736,7 @@ html.js .rise.in { opacity: 1; transform: none; transition: opacity 700ms var(--
         <div class="run">
           <button type="button" class="btn quiet" data-view="audit">View it here</button>
           <a class="text" id="audit-dl" href="https://862bc5fb-53f8-428d-9796-b31a5c0abf02.hello.atlassian-dev.net/x1/_7XAgjNy2mwCPXAw8wpHbP6q-S8?preset=larkspur">Download CSV</a>
-          <a class="text small" href="data/larkspur-sample-audit.csv" download>Saved copy, 19 Dec 2026</a>
+          <a class="text small" href="data/larkspur-sample-audit.csv" download>Saved copy, 19 Dec 2026 (fixed dates)</a>
         </div>
       </div>
 
@@ -1098,6 +1098,14 @@ html.js .rise.in { opacity: 1; transform: none; transition: opacity 700ms var(--
     vMeta.textContent = label + ' ' + (t.length - 1) + ' rows.';
     viewer.hidden = false;
   }
+  // The saved copy was written on 19 Dec 2026. Move its found_on dates forward by the days since, so its clocks read as the live preset's do.
+  function freshSaved(text) {
+    var shift = Math.floor((Date.now() - Date.UTC(2026, 11, 19)) / 86400000);
+    if (shift <= 0) return text;
+    return text.replace(/"(\d{4})-(\d{2})-(\d{2})"/g, function (m, y, mo, d) {
+      return '"' + new Date(Date.UTC(+y, +mo - 1, +d + shift)).toISOString().slice(0, 10) + '"';
+    });
+  }
   document.querySelectorAll('[data-view]').forEach(function (b) {
     b.addEventListener('click', function () {
       viewer.hidden = false; vTable.textContent = '';
@@ -1107,7 +1115,7 @@ html.js .rise.in { opacity: 1; transform: none; transition: opacity 700ms var(--
           if (!r.ok) throw new Error('status');
           showPreset(r.text, 'Sample audit, live from the app\'s web trigger, with found_on dates counted back from today:');
         }).catch(function () {
-          return getText('data/larkspur-sample-audit.csv').then(function (r) { showPreset(r.text, 'Sample audit, saved copy from 19 Dec 2026 (the app was not reachable just now):'); });
+          return getText('data/larkspur-sample-audit.csv').then(function (r) { showPreset(freshSaved(r.text), 'Sample audit, saved copy with its found_on dates moved to today (the app was not reachable just now):'); });
         }).catch(function () { vMeta.textContent = 'The sample could not be loaded here. The Download CSV link above has the same file.'; });
       } else {
         vMeta.textContent = 'Loading the 12 sample bugs.';
@@ -1166,7 +1174,7 @@ html.js .rise.in { opacity: 1; transform: none; transition: opacity 700ms var(--
   document.getElementById('byo-sample').addEventListener('click', function () {
     var btn = this; btn.disabled = true;
     getText(BASE + '?preset=larkspur').then(function (r) { if (!r.ok) throw new Error('status'); return r; })
-      .catch(function () { return getText('data/larkspur-sample-audit.csv'); })
+      .catch(function () { return getText('data/larkspur-sample-audit.csv').then(function (r) { return { ok: r.ok, text: freshSaved(r.text) }; }); })
       .then(function (r) { byoText.value = r.text.trim(); preview(); })
       .catch(function () { byoMeta.textContent = 'The sample could not be loaded here; paste your own CSV instead.'; })
       .then(function () { btn.disabled = false; });
