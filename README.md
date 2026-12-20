@@ -43,7 +43,7 @@ Checklists on stories and workflow gates work before a failure exists, and repor
 cd app
 npm install
 npm test          # 88 tests: domain rules, the statement lock, safety guards, copy rules, accuracy scorer, public page accessibility, the spending meter, personal data
-npx forge lint    # 0 errors; 1 notice: Atlassian will require an app.rovo field for rovo:mcp apps from 5 Jan 2027. It does not affect installing or using the app.
+npx forge lint    # no issues found (Forge CLI 16.2.0; the manifest includes the app.rovo field Atlassian requires from 5 Jan 2027)
 ```
 
 ## Deploy
