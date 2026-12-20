@@ -494,3 +494,16 @@ test('render: a fix-by date that has passed since publishing reads as passed, no
   assert.ok(renderHtml(v, null, { today: '2026-12-22' }).includes('We plan to fix this by 22 Dec 2026.'));
   assert.ok(renderMarkdown(v).includes('We plan to fix this by 22 Dec 2026.'));
 });
+
+test('AI availability: the Marketplace copy reads AI as off whatever the stored switch says', async () => {
+  const { aiAvailable } = await import('../src/platform/store.js');
+  const before = process.env.CLOCK_AI_AVAILABLE;
+  try {
+    delete process.env.CLOCK_AI_AVAILABLE;
+    assert.equal(aiAvailable(), true);
+    process.env.CLOCK_AI_AVAILABLE = 'false';
+    assert.equal(aiAvailable(), false);
+  } finally {
+    if (before === undefined) delete process.env.CLOCK_AI_AVAILABLE; else process.env.CLOCK_AI_AVAILABLE = before;
+  }
+});

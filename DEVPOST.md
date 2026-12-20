@@ -3,7 +3,7 @@
 **Every accessibility bug gets a fix-by date, and your public statement can't claim more than Jira proves.**
 
 - **Who it's for:** the accessibility lead or product owner who signs the accessibility statement for an online shop, a bank or a public-sector site, and the Jira team that fixes the bugs behind it.
-- **Category:** Apps for Software Teams. **Bonus prize:** Best Marketplace published app. The Marketplace listing is a second registered copy of this app (app id ending d176d, production 2.3.0) running the same code as the app judges install (app id ending abf02, production 3.5.0): both were built from commit e86c5d2 of the public repository, and only the app id in the manifest differs. Its link (the review ticket while Atlassian reviews it, then the listing) goes in the bonus field and under Links below.
+- **Category:** Apps for Software Teams. **Bonus prize:** Best Marketplace published app. The Marketplace listing is a second registered copy of this app (app id ending d176d, production 2.4.0) built from the same source as the app judges install (app id ending abf02). The one difference is AI: the listed copy leaves out the Forge LLM module and sets `CLOCK_AI_AVAILABLE=false`, so a public listing never spends on AI, while the judges' app keeps AI suggestions and the second opinion (off until a Jira admin turns them on). Its link (the review ticket while Atlassian reviews it, then the listing) goes in the bonus field and under Links below.
 - **Built with:** Atlassian Forge for Jira Cloud (UI Kit, Forge storage, Forge LLM), with a Rovo agent and MCP tools.
 
 ## The problem
@@ -83,7 +83,7 @@ The same test is built into the app as one button (Health > Measure the suggesti
 - Anything a click can trigger that posts comments, spends the AI budget or changes a site-wide setting checks the person's permission first, and a test fails the build if that check is removed.
 - The spending meter counts every call. Our own rerun caught it counting 80 of 83 calls that finished together. Each AI call now writes its own usage record, so calls that finish together, in one run or in different ones, are all counted, and calls started together are checked against the $1.00 cap in turn. Tests cover both. One honest limit: calls running in separate functions at the same moment can each pass the cap by at most one call's cost.
 - The personal data report has a test that reads the app's own source and fails the build if an account ID is ever stored under a field the erasure does not know about.
-- 87 tests in all. A review of the newest code by a separate AI reviewer found nine defects; each was fixed with a test that fails without the fix.
+- 88 tests in all. A review of the newest code by a separate AI reviewer found nine defects; each was fixed with a test that fails without the fix.
 
 **Public by design:** an accessibility statement is meant to be read by anyone, so the published statement and the developer API are served from Forge web triggers. Nothing goes to any other company's service.
 

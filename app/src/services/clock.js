@@ -7,7 +7,7 @@ import {
   searchIssues, getIssue, writeFixBy, writeClockProperty, readClockProperty, addComment,
   canEditIssue, canAdministerProject, canAdministerJira, getUsers, createIssue, getProject,
 } from '../platform/jira.js';
-import { keys, get, set, list, getPolicy, rememberProject, audit, getBudget } from '../platform/store.js';
+import { keys, get, set, list, getPolicy, rememberProject, audit, getBudget, aiAvailable } from '../platform/store.js';
 import { budgetedChat, spentToday } from '../platform/llm.js';
 import { Queue } from '@forge/events';
 import { log } from '../platform/log.js';
@@ -613,7 +613,7 @@ export const healthView = async (projectKey) => {
   ]);
   return {
     health: health || null,
-    ai: { enabled: budget.enabled, capUsd: budget.dailyCapUsd, spentTodayUsd: spent.usd, callsToday: spent.calls, canSwitch: jiraAdmin },
+    ai: { enabled: budget.enabled, capUsd: budget.dailyCapUsd, spentTodayUsd: spent.usd, callsToday: spent.calls, canSwitch: jiraAdmin && aiAvailable(), available: aiAvailable() },
     // The last personal data report: counts only, never an account ID.
     privacy: { last: privacyLast || null, canRun: jiraAdmin },
     canRunCheck: await canAdministerProject(projectKey),
@@ -624,6 +624,7 @@ export const healthView = async (projectKey) => {
 /** The AI switch and its budget cover the whole site, so only a Jira admin may change it. */
 export const setAiEnabled = async (projectKey, enabled, accountId) => {
   if (!(await canAdministerJira())) throw new Error('AI suggestions are switched on or off for the whole site, so only a Jira admin can do this.');
+  if (!aiAvailable()) throw new Error('This copy of Conformance Clock does not include AI suggestions.');
   const budget = await getBudget();
   await set(keys.budget(), { ...budget, enabled: Boolean(enabled) });
   await audit(projectKey, { who: accountId, what: `AI suggestions ${enabled ? 'on' : 'off'}` });

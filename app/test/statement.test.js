@@ -99,6 +99,7 @@ mock.module(here('../src/platform/store.js'), {
     get: async (k) => store.get(k), set: async (k, v) => { store.set(k, v); }, list: async () => [],
     getPolicy: async () => structuredClone(DEFAULT_POLICY), rememberProject: async () => {}, audit: async () => {},
     getBudget: async () => ({ enabled: false }),
+    aiAvailable: () => true,
   },
 });
 mock.module(here('../src/platform/llm.js'), { namedExports: { budgetedChat: async () => { throw new Error('no AI in tests'); }, spentToday: async () => ({ usd: 0 }) } });

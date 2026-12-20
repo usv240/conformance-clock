@@ -128,6 +128,6 @@ We ran the tools through Rovo chat. An external MCP client reaches them once the
 ```bash
 cd app
 npm install
-npm test        # 87 tests, including an axe-core check of the public statement page
+npm test        # 88 tests, including an axe-core check of the public statement page
 npx forge lint  # 0 errors, 1 expected warning (app.rovo needs a newer Forge CLI)
 ```

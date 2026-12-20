@@ -76,7 +76,18 @@ export const rememberProject = async (projectKey) => {
   if (!all.includes(projectKey)) await set(keys.projects(), [...all, projectKey]);
 };
 
-export const getBudget = async () => ({ ...DEFAULT_BUDGET, ...((await get(keys.budget())) || {}) });
+/**
+ * Whether this install of the app may use AI at all. The Marketplace copy is deployed with
+ * the environment variable CLOCK_AI_AVAILABLE=false and without the llm module, so it can
+ * never spend on Forge LLM; the judges' copy leaves the variable unset.
+ */
+export const aiAvailable = () => process.env.CLOCK_AI_AVAILABLE !== 'false';
+
+/** The site's AI budget. Where AI is not available it always reads as switched off. */
+export const getBudget = async () => {
+  const budget = { ...DEFAULT_BUDGET, ...((await get(keys.budget())) || {}) };
+  return aiAvailable() ? budget : { ...budget, enabled: false };
+};
 
 /** Append-only audit entry. */
 export const audit = (projectKey, entry) => {

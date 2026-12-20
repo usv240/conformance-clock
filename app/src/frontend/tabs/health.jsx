@@ -100,7 +100,9 @@ export const HealthTab = ({ onChanged }) => {
           <Toggle id="ai-on" isChecked={view.ai.enabled} isDisabled={busy === 'ai' || !view.ai.canSwitch} onChange={() => act('ai', () => call('setAi', { enabled: !view.ai.enabled }))} />
           <Label labelFor="ai-on">{view.ai.enabled ? 'AI suggestions are on for this site' : 'AI suggestions are off for this site'}</Label>
         </Inline>
-        {!view.ai.canSwitch ? <Text size="small" color="color.text.subtle">This switch and its daily limit cover the whole site, so only a Jira admin can change it.</Text> : null}
+        {view.ai.available === false
+          ? <Text size="small" color="color.text.subtle">This copy of Conformance Clock does not include AI suggestions. A person picks every criterion, as with AI off.</Text>
+          : !view.ai.canSwitch ? <Text size="small" color="color.text.subtle">This switch and its daily limit cover the whole site, so only a Jira admin can change it.</Text> : null}
         <ProgressBar value={share} ariaLabel="AI spend today against the daily cap" />
         <Text size="small" color="color.text.subtle">
           {`Today (UTC): $${view.ai.spentTodayUsd.toFixed(4)} of $${view.ai.capUsd.toFixed(2)}, ${view.ai.callsToday || 0} calls. Billed through Forge LLM; no prompt or report text is logged.`}
