@@ -129,5 +129,5 @@ We ran the tools through Rovo chat. An external MCP client reaches them once the
 cd app
 npm install
 npm test        # 88 tests, including an axe-core check of the public statement page
-npx forge lint  # 0 errors, 1 expected warning (app.rovo needs a newer Forge CLI)
+npx forge lint  # 0 errors; 1 notice: Atlassian will require an app.rovo field for rovo:mcp apps from 5 Jan 2027. It does not affect installing or using the app.
 ```

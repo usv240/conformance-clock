@@ -3,7 +3,11 @@
 **Every accessibility bug gets a fix-by date, and your public statement can't claim more than Jira proves.**
 
 - **Who it's for:** the accessibility lead or product owner who signs the accessibility statement for an online shop, a bank or a public-sector site, and the Jira team that fixes the bugs behind it.
-- **Category:** Apps for Software Teams. **Bonus prize:** Best Marketplace published app. The Marketplace listing is a second registered copy of this app (app id ending d176d, production 2.6.0) built from the same source as the app judges install (app id ending abf02). The one difference is AI: the listed copy leaves out the Forge LLM module and sets `CLOCK_AI_AVAILABLE=false`, so a public listing never spends on AI, while the judges' app keeps AI suggestions and the second opinion (off until a Jira admin turns them on). Submitted for Marketplace review on 20 Dec 2026 as Marketplace app 1533864456, version 2.5.0, free: review ticket https://ecosystem.atlassian.net/browse/ECOHELP-200541. The listing link replaces it once Atlassian approves.
+- **Category:** Apps for Software Teams.
+- **Bonus prizes:** Best Marketplace published app (main), Best app with Atlassian MCP, and Best Agents - Rovo/Assignable agents.
+  - **Best Marketplace published app:** the listed copy (app id ending d176d) has the same source and tests as the judges' app (ending abf02), with AI switched off so a public listing never spends on AI. Submitted on 20 Dec 2026, review ticket https://ecosystem.atlassian.net/browse/ECOHELP-200541; version 2.5.0 is under review and production 2.6.0 is deployed.
+  - **Best app with Atlassian MCP:** a `rovo:mcp` module in `app/manifest.yml` serves both actions as MCP tools, with an open skill file at `skills/conformance-clock/SKILL.md`.
+  - **Best Agents:** a `rovo:agent` and two reusable `action` modules (Conformance status, Explain fix-by date) in `app/manifest.yml`.
 - **Built with:** Atlassian Forge for Jira Cloud (UI Kit, Forge storage, Forge LLM), with a Rovo agent and MCP tools.
 
 ## The problem
@@ -81,7 +85,7 @@ The same test is built into the app as one button (Health > Measure the suggesti
 - Another test fails the build on emoji, on em dashes, or on blaming words in customer copy.
 - The public statement page is checked by axe-core on every test run (no violations), and its text colours are measured against the 4.5:1 contrast rule in both the light and the dark scheme. That is an automated check, not a manual audit.
 - Anything a click can trigger that posts comments, spends the AI budget or changes a site-wide setting checks the person's permission first, and a test fails the build if that check is removed.
-- The spending meter counts every call. Our own rerun caught it counting 80 of 83 calls that finished together. Each AI call now writes its own usage record, so calls that finish together, in one run or in different ones, are all counted, and calls started together are checked against the $1.00 cap in turn. Tests cover both. One honest limit: calls running in separate functions at the same moment can each pass the cap by at most one call's cost.
+- The spending meter counts every call. Since our 18 Dec rerun, where it metered 80 of 83 calls that finished together, each AI call writes its own usage record, so calls that finish together, in one run or in different ones, are all counted, and calls started together are checked against the $1.00 cap in turn. Tests cover both. Known limit: calls running in separate functions at the same moment can each pass the cap by at most one call's cost.
 - The personal data report has a test that reads the app's own source and fails the build if an account ID is ever stored under a field the erasure does not know about.
 - 88 tests in all. A review of the newest code by a separate AI reviewer found nine defects; each was fixed with a test that fails without the fix.
 
@@ -121,7 +125,7 @@ Checklist and gate apps attach WCAG criteria to a story and hold a transition un
 
 - **AI output that finishes.** Our first run cut answers off mid-JSON; short quotes and an 800-token cap fixed it.
 - **Long backlogs.** A policy change can move hundreds of dates, so changes above 25 issues go to a Forge queue.
-- **Our own headline number had a confound.** Most dated bugs sat in one product, so we now lead with the comparison inside that product.
+- **A like-for-like headline.** Most dated bugs sit in one product, Confluence, so we lead with the comparison inside that product.
 - **Workflows without resolutions.** Some Jira workflows reach Done and never set a resolution. A fixed bug then looked open forever, so a Done status now counts when no resolution is set, and Won't Fix still does not.
 
 ## Screenshots
@@ -135,7 +139,7 @@ From our development site and the constructed Larkspur Outfitters sample project
 5. `5-policy.jpg`: the policy table of days by level and journey, editable by a project admin.
 6. `6-import-preview.jpg`: the sample audit CSV previewed before anything is created.
 7. `7-developer-live-call.jpg`: the developer API's status check run live from inside Jira.
-8. `8-health-measured-run.jpg`: Health shows the AI spend against the $1.00 cap, the 18 Dec accuracy rerun (61 and 71 of 83, $0.1524) and the weekly personal data report. The meter in this shot reads $0.1471 for 80 calls: it was taken before the counting fix described above, and is the under-count that fix closes.
+8. `8-health-measured-run.jpg`: Health shows the AI spend against the $1.00 cap, the 18 Dec accuracy rerun (61 and 71 of 83, $0.1524) and the weekly personal data report. The meter in this 18 Dec shot reads $0.1471 for 80 calls; the current version writes one usage record per call, so every call is counted.
 9. `9-rovo-agent.jpg`: the Conformance Clock Rovo agent answering "Can project CLOCK claim fully conformant, and is checkout clear to ship?".
 10. `10-issue-panel.jpg`: the issue panel on a confirmed checkout bug: criterion text, fix-by date, the policy reason, and the reminder comment from the daily check.
 11. `11-public-statement.jpg`: the published statement on its public page, with each known issue and its fix-by date.
