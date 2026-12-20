@@ -397,7 +397,7 @@ export const renderPublished = async (projectKey, format = 'html', n) => {
   const v = await get(keys.version(projectKey, which));
   if (!v) return null;
   if (format === 'json') return publicVersion(v);
-  // Served today: a fix-by date that has passed since publishing is shown as passed.
+  // Served today: a fix-by date before today is shown as passed.
   const opts = { today: todayUtc() };
   return format === 'md' ? renderMarkdown(v, null, opts) : renderHtml(v, null, opts);
 };

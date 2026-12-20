@@ -478,7 +478,7 @@ test('sample bugs and imports use Bug, then Task, never an Epic or a sub-task', 
   assert.equal(pickBugType([{ id: '6', name: 'Bug', subtask: false }]).id, '6');
 });
 
-test('render: a fix-by date that has passed since publishing reads as passed, not as a plan', () => {
+test('render: a fix-by date before today reads as passed, not as a plan', () => {
   const v = {
     n: 1, target: 'AA', status: 'partially', publishedAt: '2026-12-08T10:00:00Z', header,
     rows: [
@@ -487,7 +487,9 @@ test('render: a fix-by date that has passed since publishing reads as passed, no
     ],
   };
   for (const out of [renderHtml(v, null, { today: '2027-01-10' }), renderMarkdown(v, null, { today: '2027-01-10' })]) {
-    assert.ok(out.includes('We planned to fix this by 22 Dec 2026; that date has passed since this statement was published.'));
+    assert.ok(out.includes('We planned to fix this by 22 Dec 2026; that date has passed.'));
+    // No claim about when it passed: a row can already be overdue on the day it is published.
+    assert.ok(!out.includes('since this statement was published'));
     assert.ok(out.includes('We plan to fix this by 10 Feb 2027.'));
   }
   // On the day itself the date has not passed yet, and with no day given nothing changes.

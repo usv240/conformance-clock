@@ -45,7 +45,8 @@ export const rowMeta = (r, today) => {
   const named = String(r.text || '').includes(`WCAG ${r.criterion}`);
   const what = named ? `Level ${r.level}.` : `WCAG ${r.criterion}${sc ? ` ${sc.name}` : ''} (Level ${r.level}).`;
   if (!r.fixBy) return what;
-  if (today && r.fixBy < today) return `${what} We planned to fix this by ${formatDate(r.fixBy)}; that date has passed since this statement was published.`;
+  // "has passed", not "has passed since publishing": a row can already be overdue on the day it is published.
+  if (today && r.fixBy < today) return `${what} We planned to fix this by ${formatDate(r.fixBy)}; that date has passed.`;
   return `${what} We plan to fix this by ${formatDate(r.fixBy)}.`;
 };
 
