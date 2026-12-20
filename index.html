@@ -586,7 +586,7 @@ html.js .rise.in { opacity: 1; transform: none; transition: opacity 700ms var(--
             <ol>
               <li><span class="word">Confirm<button type="button" class="i" aria-label="About confirming the criterion" data-tip="The issue panel shows each WCAG criterion with its own W3C text and level. AI can suggest up to three once an admin turns it on. A person always makes the choice.">i</button></span>A person confirms which WCAG criterion the bug fails.</li>
               <li><span class="word">Date<button type="button" class="i" aria-label="About the fix-by date" data-tip="Code sets this date from your policy, every time: the day the team first knew, plus the policy days for the level and journey. It goes into a read-only field, &quot;Clock: fix by&quot;, that JQL and boards can use.">i</button></span>Code dates it from your policy: 14 days for Level A on checkout or sign-in, by default.</li>
-              <li><span class="word">Sign<button type="button" class="i" aria-label="About signing the statement" data-tip="Each open failure becomes a statement row that a named person signs. Publishing freezes a numbered version, and a bug change marks it for review.">i</button></span>A named person signs the statement, which is locked to the open bugs: "fully conformant" unlocks once every confirmed Level A and AA failure is fixed.</li>
+              <li><span class="word">Sign<button type="button" class="i" aria-label="About signing the statement" data-tip="Each open failure becomes a statement row that a named person signs. Publishing freezes a numbered version, and a bug change marks it for review.">i</button></span>A named person signs the statement, which is locked to the open bugs: "fully conformant" unlocks once every confirmed Level A and AA failure is fixed and every bug is assessed.</li>
             </ol>
           </dd>
         </div>
@@ -615,7 +615,7 @@ html.js .rise.in { opacity: 1; transform: none; transition: opacity 700ms var(--
     <div class="grid">
       <div class="sim-head">
         <h2 class="h-head rise" id="sim-title">Fix the bugs, watch the statement change</h2>
-        <p class="rise" style="--d: 90ms">A simulation of the app's rule on the sample project. Mark each confirmed failure fixed, and the statement moves with it.<button type="button" class="i" aria-label="About this simulation" data-tip="It runs the app's statement rule in your browser on the three confirmed failures of the Larkspur Outfitters sample project. The fix-by dates are the ones published in version 1 of its statement on 8 Dec 2026, and days left count from today. In the app, every accessibility bug on the clock also needs an assessment first; this simulation starts with those done.">i</button></p>
+        <p class="rise" style="--d: 90ms">A simulation of the app's rule on the sample project. Mark each confirmed failure fixed, and the statement moves with it. Here every other bug is already assessed.<button type="button" class="i" aria-label="About this simulation" data-tip="It runs the app's statement rule in your browser on the three confirmed failures of the Larkspur Outfitters sample project. The fix-by dates are the ones published in version 1 of its statement on 8 Dec 2026, and days left count from today. In the app, every accessibility bug on the clock also needs an assessment first; this simulation starts with those done.">i</button></p>
       </div>
       <p class="sim-line" id="sim-line">This site is <span class="sim-word" id="sim-word">partially</span> conformant</p>
       <p class="sim-count" id="sim-count" role="status" aria-live="polite">3 confirmed failures open, so the statement reads partially conformant.</p>
@@ -1072,7 +1072,7 @@ html.js .rise.in { opacity: 1; transform: none; transition: opacity 700ms var(--
     ['Confirm', 'A person confirms the criterion', 'The issue panel shows the WCAG criterion with its own W3C text and level. AI can suggest three; a person decides.', 'The issue panel on a sample checkout bug.'],
     ['Date', 'Code sets the fix-by date', 'Your policy turns the level and the journey into days. The date goes in a read-only field that JQL, boards and filters can use.', 'Every bug on the clock, by fix-by date.'],
     ['Sign', 'Each row gets signed', 'Each open failure becomes a statement row. A named person signs each one, and editing a row clears its signature.', 'Three rows, each signed.'],
-    ['Publish', 'Signed rows go public', 'Publishing freezes a numbered version. "Fully conformant" unlocks once every Level A and AA failure is fixed.', 'The public statement page.']
+    ['Publish', 'Signed rows go public', 'Publishing freezes a numbered version. "Fully conformant" unlocks once every Level A and AA failure is fixed and every bug is assessed.', 'The public statement page.']
   ];
   var range = document.getElementById('stage'), imgs = document.querySelectorAll('.how .frag img'),
       names = document.querySelectorAll('.track ol li');
@@ -1147,7 +1147,7 @@ html.js .rise.in { opacity: 1; transform: none; transition: opacity 700ms var(--
     simLine.classList.toggle('done', !open);
     simCount.textContent = open
       ? open + ' confirmed ' + (open === 1 ? 'failure' : 'failures') + ' open, so the statement reads partially conformant.'
-      : 'Every confirmed failure is fixed, so "fully conformant" unlocks.';
+      : 'Every confirmed failure is fixed and every bug is assessed, so "fully conformant" unlocks.';
     if (word === simShown) return;
     simShown = word;
     if (reduce) { simWord.textContent = word; return; }
