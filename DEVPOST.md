@@ -3,7 +3,7 @@
 **Every accessibility bug gets a fix-by date, and your public statement can't claim more than Jira proves.**
 
 - **Who it's for:** the accessibility lead or product owner who signs the accessibility statement for an online shop, a bank or a public-sector site, and the Jira team that fixes the bugs behind it.
-- **Category:** Apps for Software Teams. **Bonus prize:** Best Marketplace published app. The Marketplace listing is a second registered copy of this app (app id ending d176d, production 2.2.0) running the same code as the app judges install (app id ending abf02, production 3.4.0): both were built from commit 3f7f714 of the public repository, and only the app id in the manifest differs. Its link (the review ticket while Atlassian reviews it, then the listing) goes in the bonus field and under Links below.
+- **Category:** Apps for Software Teams. **Bonus prize:** Best Marketplace published app. The Marketplace listing is a second registered copy of this app (app id ending d176d, production 2.3.0) running the same code as the app judges install (app id ending abf02, production 3.5.0): both were built from commit e86c5d2 of the public repository, and only the app id in the manifest differs. Its link (the review ticket while Atlassian reviews it, then the listing) goes in the bonus field and under Links below.
 - **Built with:** Atlassian Forge for Jira Cloud (UI Kit, Forge storage, Forge LLM), with a Rovo agent and MCP tools.
 
 ## The problem
@@ -146,7 +146,7 @@ The public sample statement (version 1) was frozen on 8 Dec with the fix-by date
 
 ## Links
 
-- Install (production 3.4.0): added from the developer console before submission
+- Install (production 3.5.0): added from the developer console before submission
 - Marketplace (review ticket, then listing): added before submission
 - Testing guide: https://github.com/usv240/conformance-clock/blob/main/TESTING.md
 - Source and the open SKILL.md: https://github.com/usv240/conformance-clock

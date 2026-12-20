@@ -1,6 +1,6 @@
 # Testing Conformance Clock
 
-Install link (production 3.4.0): added from the developer console before submission
+Install link (production 3.5.0): added from the developer console before submission
 
 The app runs in Jira Cloud only. You need a site where you are a Jira admin. Nothing here costs money unless you turn AI suggestions on, and even then spending is capped at $1.00 per site per day (see [AI suggestions and cost](#ai-suggestions-and-cost)).
 
