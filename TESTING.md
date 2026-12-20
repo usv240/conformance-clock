@@ -112,7 +112,7 @@ The same two actions are served as MCP tools through the app's `rovo:mcp` module
 1. A site admin turns on external MCP access for the app in Atlassian Administration.
 2. Add `https://mcp.atlassian.com/forge/862bc5fb-53f8-428d-9796-b31a5c0abf02` to any MCP client that takes a remote server, sign in when it asks, and choose your site. The tools `conformance-status` and `explain-fix-by` appear.
 
-We ran the tools through Rovo chat. An external MCP client reaches them once the admin setting above is on. The open skill file [skills/conformance-clock/SKILL.md](skills/conformance-clock/SKILL.md) teaches any MCP client how to use them.
+We ran the tools from Rovo chat and, on 20 Dec 2026, from a plain terminal outside Atlassian against the clean test site: `conformance-status` gave the same open failure and fix-by date as the app. The script is `scripts/mcp-client.mjs` (official MCP TypeScript SDK; run `node scripts/mcp-client.mjs clock 862bc5fb-53f8-428d-9796-b31a5c0abf02 conformance-status '{"project":"KEY","journey":"checkout"}'`), and the transcript is `evidence/screenshots-public/14-mcp-client.txt`. The open skill file [skills/conformance-clock/SKILL.md](skills/conformance-clock/SKILL.md) teaches any MCP client how to use them.
 
 ## AI suggestions and cost
 
@@ -129,5 +129,5 @@ We ran the tools through Rovo chat. An external MCP client reaches them once the
 cd app
 npm install
 npm test        # 88 tests, including an axe-core check of the public statement page
-npx forge lint  # 0 errors, 1 warning (Forge CLI 16.2.0: app.rovo, needed only for new deploys from 5 Jan 2027; deployed versions keep running)
+npx forge lint  # no issues found (Forge CLI 16.2.0; the manifest includes the app.rovo field Atlassian requires from 5 Jan 2027)
 ```

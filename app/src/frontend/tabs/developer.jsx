@@ -101,7 +101,7 @@ export const DeveloperTab = ({ urls, journeys }) => {
             <Text>
               {live.openConfirmedFailures === 0
                 ? `No open confirmed failures for ${live.journey === 'all' ? 'any journey' : live.journey}.`
-                : `${live.openConfirmedFailures} open confirmed failures for ${live.journey === 'all' ? 'all journeys' : live.journey}, ${live.overdue} overdue.`}
+                : `${live.openConfirmedFailures} open confirmed ${live.openConfirmedFailures === 1 ? 'failure' : 'failures'} for ${live.journey === 'all' ? 'all journeys' : live.journey}, ${live.overdue} overdue.`}
             </Text>
             <CodeBlock language="json" text={JSON.stringify(live, null, 2)} />
           </Stack>

@@ -151,6 +151,30 @@ const Research = () => {
   );
 };
 
+/** How the app is built, folded like the research so the product leads the tab. */
+const BuiltOn = () => {
+  const [open, setOpen] = useState(false);
+  return (
+    <Stack space="space.100">
+      <Inline space="space.100" alignBlock="center">
+        <Button appearance="subtle" onClick={() => setOpen(!open)}>{open ? 'Hide how it is built' : 'How it is built on Atlassian Forge'}</Button>
+      </Inline>
+      {open ? (
+        <Stack space="space.100">
+          <DynamicTable
+            head={{ cells: [{ key: 'w', content: 'Part' }, { key: 'm', content: 'Forge module' }, { key: 'd', content: 'What it does here' }] }}
+            rows={MODULES.map(([w, m, d]) => ({ key: m, cells: [{ key: 'w', content: w }, { key: 'm', content: m }, { key: 'd', content: d }] }))}
+          />
+          <Text size="small" color="color.text.subtle">
+            Sources: jira.atlassian.com public issues, Mozilla Bugzilla, the VS Code GitHub tracker, and the W3C WCAG 2.2 quick reference for the criterion text.{' '}
+            <Link href="https://www.w3.org/WAI/standards-guidelines/wcag/" openNewTab>WCAG overview (W3C)</Link>
+          </Text>
+        </Stack>
+      ) : null}
+    </Stack>
+  );
+};
+
 export const Overview = ({ clock, goTo }) => (
   <Stack space="space.400">
     {clock ? <Finding clock={clock} goTo={goTo} /> : null}
@@ -178,16 +202,6 @@ export const Overview = ({ clock, goTo }) => (
 
     <Research />
 
-    <Stack space="space.100">
-      <Heading size="small" as="h3">Built on Atlassian Forge</Heading>
-      <DynamicTable
-        head={{ cells: [{ key: 'w', content: 'Part' }, { key: 'm', content: 'Forge module' }, { key: 'd', content: 'What it does here' }] }}
-        rows={MODULES.map(([w, m, d]) => ({ key: m, cells: [{ key: 'w', content: w }, { key: 'm', content: m }, { key: 'd', content: d }] }))}
-      />
-      <Text size="small" color="color.text.subtle">
-        Sources: jira.atlassian.com public issues, Mozilla Bugzilla, the VS Code GitHub tracker, and the W3C WCAG 2.2 quick reference for the criterion text.{' '}
-        <Link href="https://www.w3.org/WAI/standards-guidelines/wcag/" openNewTab>WCAG overview (W3C)</Link>
-      </Text>
-    </Stack>
+    <BuiltOn />
   </Stack>
 );
