@@ -1,6 +1,6 @@
 # Conformance Clock
 
-**Every accessibility bug gets a fix-by date, and your public statement can't claim more than Jira proves.**
+**Every accessibility bug gets a fix-by date, and your public statement always matches what Jira proves.**
 
 - **Who it's for:** the accessibility lead or product owner who signs the accessibility statement for an online shop, a bank or a public-sector site, and the Jira team that fixes the bugs behind it.
 - **Category:** Apps for Software Teams.
@@ -12,8 +12,8 @@
 
 ## The problem
 
-Since 28 June 2025 the European Accessibility Act has covered online shops, consumer banking, transport and e-books sold in the EU, and EU public bodies must publish an accessibility statement and keep it up to date. Those statements are written once, far from the backlog, so nothing stops one claiming "fully conformant" while a checkout bug that fails WCAG (the international accessibility standard) at Level A, its most basic level, sits open in Jira.
-Accessibility bugs already get high priority; what they lack is a date someone owns. On Atlassian's own public Jira, Confluence accessibility bugs with a due date are 6.8% still open, against 67.9% without one.
+Since 28 June 2025 the European Accessibility Act has covered online shops, consumer banking, transport and e-books sold in the EU, and EU public bodies must publish an accessibility statement and keep it up to date. Those statements are written once, far from the backlog, so one can say "fully conformant" while a checkout bug that fails WCAG (the international accessibility standard) at Level A, its most basic level, sits open in Jira.
+About half of accessibility bugs already get high priority; what they lack is a date someone owns. On Atlassian's own public Jira, Confluence accessibility bugs with a due date are 6.8% still open, against 67.9% without one.
 Conformance Clock gives every accessibility bug a fix-by date and locks the public statement to what Jira shows.
 
 What is new: the public statement is checked against the live backlog in server code. We found no Jira app that refuses a "fully conformant" claim while a confirmed failure or an unassessed bug is open, or that ties each statement row to a named signature that clears when the wording changes.
@@ -34,9 +34,9 @@ The full path, with install and removal steps, is in TESTING.md.
 
 1. **A person confirms the WCAG criterion** in the issue panel, which shows each criterion's W3C text and level. Optional AI suggestions (off by default) offer up to three.
 2. **Code sets the date** from a policy of days by level and journey (14 days for Level A on checkout or sign-in by default), counted from the day the team first knew: the day an audit found the problem, or the day the bug was raised. It writes the date to a read-only field, "Clock: fix by", that JQL and boards can use. The app uses its own field and leaves Jira's Due date alone, because teams already use Due date for sprint and release planning, and a date nobody can quietly edit is the point. The model never sets a date.
-3. **A daily check watches the clock.** It comments at 7 days left, on the day it is due and when the date passes, and never touches priority, assignee, status or resolution.
-4. **The statement is locked to the backlog.** "Fully conformant" can't be chosen while a confirmed Level A or AA failure is open or a bug on the clock is unassessed. With no bugs at all, it can't be published until the statement says who assessed the site, how and when. The lock is in server code, when saving and when publishing. Every row needs a named sign-off, publishing freezes a version, and a bug change marks the published version "needs review".
-5. **Agents and pipelines can ask.** A Rovo agent, the same actions as MCP tools, and a developer API with hashed keys answer "is checkout clear to ship?" with facts. Nothing blocks a release.
+3. **A daily check watches the clock.** It comments at 7 days left, on the day it is due and when the date passes. Priority, assignee, status and resolution stay with the team.
+4. **The statement is locked to the backlog.** "Fully conformant" unlocks once every confirmed Level A and AA failure is fixed and every bug on the clock is assessed. With no bugs at all, it publishes once the statement says who assessed the site, how and when. The lock is in server code, when saving and when publishing. Every row needs a named sign-off, publishing freezes a version, and a bug change marks the published version "needs review".
+5. **Agents and pipelines can ask.** A Rovo agent, the same actions as MCP tools, and a developer API with hashed keys answer "is checkout clear to ship?" with facts. They inform a release, and the team decides.
 6. **Bring your own data** by pasting an audit as CSV. A `found_on` column starts each clock on the day the audit found the problem, not the day of import. A team taking on an old backlog can start clocks at confirmation instead, and the daily check posts at most 20 reminders per run.
 
 **On your own site.** Press **Show as Markdown** on Statement and paste the published text into your accessibility page, or link to the public page, which always shows the latest published version with each known issue and its fix-by date.
@@ -63,8 +63,8 @@ Every figure below was computed by us from public trackers. The scripts and thei
 | Same test, Claude Sonnet 5.5 | First 75.9% (63 of 83); top three 83.1% (69 of 83); level 94.0% | Same set and scoring. Sonnet costs 4 times as much per token, so Haiku is the default. |
 | Date rule, end to end on a live site | 3 of 3 confirmed bugs got the expected date (22 Dec 2026, 22 Dec 2026, 6 Feb 2027) | Three sample bugs confirmed in the panel; dates read back from the field and found by JQL. |
 | Statement lock, live | "Fully conformant" refused with 3 open confirmed failures; publish refused until all 3 rows were signed | Checked in the UI. The lock is also enforced when saving and when publishing, and unit tests cover both. |
-| MCP tools, from an outside client | `conformance-status` answered from a terminal outside Atlassian with the same open failure and date the app shows | 20 Dec 2026, clean test site, production 3.9.0; transcript in `evidence/screenshots-public/14-mcp-client.txt` |
-| Rovo agent, live | Answered that CLOCK can't claim fully conformant (3 open confirmed failures, 11 not yet assessed) and that checkout is not clear to ship | Rovo chat on the demo site, using the app's Conformance status action, which searches and reads work items as the person asking. |
+| MCP tools, from an outside client | `conformance-status` answered from a terminal outside Atlassian with the same open failure and date the app shows | 20 Dec 2026, clean test site, production 3.10.0, `scripts/mcp-client.mjs` (official MCP TypeScript SDK); the printed output is in `evidence/screenshots-public/14-mcp-client.txt` and the full answer in `14-mcp-client-full.json` |
+| Rovo agent, live | Answered that CLOCK stays partially conformant for now (3 open confirmed failures, 11 not yet assessed) and that checkout has an open failure to fix before it ships | Rovo chat on the demo site, using the app's Conformance status action, which searches and reads work items as the person asking. |
 
 The most common miss is 1.3.1 against 4.1.2, which human auditors also argue about. The date depends only on the level and the journey, and the level is right far more often than the exact criterion, so a near miss usually still gives the right date. A person confirms every criterion anyway.
 
@@ -92,7 +92,7 @@ The same test is built into the app as one button (Health > Measure the suggesti
 - The personal data report has a test that reads the app's own source and fails the build if an account ID is ever stored under a field the erasure does not know about.
 - 88 tests in all. A review of the newest code by a separate AI reviewer found nine defects; each was fixed with a test that fails without the fix.
 
-**Public by design:** an accessibility statement is meant to be read by anyone, so the published statement and the developer API are served from Forge web triggers. Nothing goes to any other company's service.
+**Public by design:** an accessibility statement is meant to be read by anyone, so the published statement and the developer API are served from Forge web triggers. Everything stays on Atlassian's platform.
 
 ## Live versus designed
 
@@ -102,7 +102,7 @@ The app is deployed to production for the judges' install link. **Live** on our 
 - the statement lock, sign-off, versions and public page;
 - the daily check (on 18 Dec a run by hand checked 19 bugs and posted one overdue reminder, on a bug the sample audit found 20 days earlier; a second run posted nothing new);
 - the Rovo agent;
-- the MCP tools from an outside client (20 Dec, clean test site, production 3.9.0): with the tools switched on in Atlassian Administration, a terminal script using the official MCP TypeScript SDK (`scripts/mcp-client.mjs`) signed in through Atlassian's consent screen, listed `conformance-status` and `explain-fix-by`, and answered checkout in project LWSS: 1 open confirmed failure (LWSS-1, 1.3.1, fix by 14 Dec 2026, 6 days overdue), 11 not assessed, fully conformant not possible;
+- the MCP tools from an outside client (20 Dec, clean test site, production 3.10.0): with the tools switched on in Atlassian Administration, a terminal script using the official MCP TypeScript SDK (`scripts/mcp-client.mjs`) signed in through Atlassian's consent screen, listed `conformance-status` and `explain-fix-by`, and answered checkout in project LWSS: 1 open confirmed failure (LWSS-1, 1.3.1, fix by 14 Dec 2026, 6 days overdue), 11 not assessed, fully conformant not possible;
 - the developer API (key checks and the in-app live call);
 - the CSV import (preview, then 5 bugs created with their audit dates) and the sample seeding;
 - the AI spending cap and its display;
@@ -146,7 +146,7 @@ From our development site and the constructed Larkspur Outfitters sample project
 11. `11-public-statement.jpg`: the published statement on its public page, with each known issue and its fix-by date.
 12. `12-statement-versions.jpg`: published versions and the public link.
 13. `13-second-opinion-live.png`: the live second opinion on a sample payment bug (19 Dec): a case for 1.4.1, a case for 3.3.1 and a neutral summary, $0.0019.
-14. `14-mcp-client.png`: an outside MCP client calling `conformance-status` on the clean test site (20 Dec), rendered from the saved terminal output in `14-mcp-client.txt`.
+14. `14-mcp-client.png`: an outside MCP client calling `conformance-status` on production 3.10.0 on the clean test site (20 Dec), rendered from the terminal output saved in `14-mcp-client.txt`; the full answer is in `14-mcp-client-full.json`.
 
 The public sample statement (version 1) was frozen on 8 Dec with the fix-by dates planned then. During judging some of those dates are past, and the app shows those bugs as overdue: the gap between a published promise and Jira is what Conformance Clock exists to show.
 
@@ -157,4 +157,4 @@ The public sample statement (version 1) was frozen on 8 Dec with the fix-by date
 - Testing guide: https://github.com/usv240/conformance-clock/blob/main/TESTING.md
 - Source and the open SKILL.md: https://github.com/usv240/conformance-clock
 - Site: https://usv240.github.io/conformance-clock/
-- Video: (to come)
+- Video: added here once uploaded

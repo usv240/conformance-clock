@@ -1,6 +1,6 @@
 # Conformance Clock
 
-Every accessibility bug gets a fix-by date, and your public accessibility statement can't claim more than Jira proves.
+Every accessibility bug gets a fix-by date, and your public accessibility statement always matches what Jira proves.
 
 Conformance Clock is a Forge app for Jira Cloud, built for Codegeist 2026 (Apps for Software Teams).
 
@@ -14,9 +14,11 @@ Conformance Clock is a Forge app for Jira Cloud, built for Codegeist 2026 (Apps 
 
 1. **A person confirms the WCAG criterion.** The issue panel shows up to three AI suggestions (optional, off by default). Each one comes with the criterion's own W3C text and level. A person confirms one, picks another, or marks the bug **Not a WCAG failure**.
 2. **Code sets the fix-by date.** A policy table maps the level and the user journey to a number of days. The default is 14 days for Level A on a critical journey, 30 for A elsewhere and for AA on a critical journey, and 60 for AA elsewhere. The app writes the date to its own read-only field, "Clock: fix by", so JQL, boards and filters can use it.
-3. **A daily check watches the clock.** It posts one comment when a bug is 7 days from its date, one on the day it is due, and one when it is overdue. It never changes priority, assignee, status or resolution.
+3. **A daily check watches the clock.** It posts one comment when a bug is 7 days from its date, one on the day it is due, and one when it is overdue. Priority, assignee, status and resolution stay with your team.
 4. **The statement is locked to the open bugs.** The app drafts an accessibility statement in the structure of the EU model statement. "Fully conformant" cannot be chosen while any confirmed Level A or AA failure is open, or while any accessibility bug on the clock has not been assessed yet. Every row needs a named person's sign-off before publishing. When a bug changes, the published version is marked for review.
-5. **Agents can ask.** A Rovo agent, two Rovo actions (also served as MCP tools) and a developer API answer "is checkout clear to ship?" with facts. They never block anything.
+5. **Agents can ask.** A Rovo agent, two Rovo actions (also served as MCP tools) and a developer API answer "is checkout clear to ship?" with facts. They report, and the release decision stays with the team.
+
+   On 20 Dec 2026 an outside MCP client (`scripts/mcp-client.mjs`, official MCP TypeScript SDK) called `conformance-status` on production 3.10.0 and got the same failure and date as the app: LWSS-1, WCAG 1.3.1, fix by 14 Dec 2026. The transcript is `evidence/screenshots-public/14-mcp-client.txt`.
 
 Checklists on stories and workflow gates work before a failure exists, and report builders work after an audit is written up. Conformance Clock covers the stretch in between: from the day a person confirms a failure to the day it is fixed.
 
@@ -33,8 +35,8 @@ Checklists on stories and workflow gates work before a failure exists, and repor
 | `app/test/` | `node:test` suites in 8 files: domain, statement lock, safety, copy, accuracy, public page accessibility, the spending meter, personal data |
 | `site/` | The public page, served by GitHub Pages |
 | `data/`, `evidence/` | The scripts behind every figure in DEVPOST.md, and their result files |
-| `evidence/screenshots-public/` | The 13 screenshots, cropped to the app |
-| `scripts/` | The script that makes the public screenshot copies |
+| `evidence/screenshots-public/` | The 14 screenshots, cropped to the space and the app, and the MCP client transcript |
+| `scripts/` | The script that makes the public screenshot copies, and `mcp-client.mjs`, the plain MCP client used for the outside call |
 | `skills/conformance-clock/SKILL.md` | An open-source skill file that teaches any MCP client (Claude, Cursor and others) to use the two Conformance Clock tools well |
 
 ## Run the checks
@@ -85,7 +87,7 @@ The evidence figures come from public trackers: Atlassian's public Jira, Mozilla
 
 ## Screenshots
 
-`evidence/screenshots-public/` holds the 13 screenshots listed in DEVPOST.md. They are cropped to the app, without Jira's own navigation, and the display name of the person who signed or reported is covered with a plain bar. Nothing else in them is changed. `scripts/public_screenshots.py` makes them from the originals.
+`evidence/screenshots-public/` holds the 14 screenshots listed in DEVPOST.md. They are cropped to the space and the app, and the display name of the person who signed or reported is covered with a plain bar. Nothing else in them is changed. `scripts/public_screenshots.py` makes them from the originals.
 
 ## License
 

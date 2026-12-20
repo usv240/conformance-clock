@@ -1,0 +1,28 @@
+{
+  "project": "LWSS",
+  "journey": "checkout",
+  "asOf": "2026-12-20",
+  "target": "AA",
+  "openConfirmedFailures": 1,
+  "overdue": 1,
+  "dueWithin7Days": 0,
+  "notAssessed": 11,
+  "fullyConformantPossible": false,
+  "failures": [
+    {
+      "key": "LWSS-1",
+      "summary": "[Sample] Checkout: card expiry month and year are announced as two unlabeled text boxes",
+      "criterion": "1.3.1",
+      "criterionName": "Info and Relationships",
+      "level": "A",
+      "journey": "checkout",
+      "fixBy": "2026-12-14",
+      "daysLeft": -6
+    }
+  ],
+  "statement": {
+    "needsReview": false,
+    "reasons": []
+  },
+  "note": "Only person-confirmed failures are counted. Bugs not assessed yet also keep \"fully conformant\" locked. Fix-by dates come from the team policy, not from AI."
+}

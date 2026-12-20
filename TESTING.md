@@ -19,7 +19,7 @@ The app runs in Jira Cloud only. You need a site where you are a Jira admin. Not
 6. **See the lock again.** Back on the **Statement** tab, "Fully conformant" is still disabled, now for two reasons: the bug you confirmed is an open failure, and 11 bugs are still not assessed. The new statement row says "Needs sign-off", and **Publish** stays disabled until you sign it.
 7. **Watch the clock tick.** Open **Health** and choose **Run the check now** (the same check runs by itself once a day). Reopen the bug: Conformance Clock has commented that it passed its fix-by date. Priority, assignee and status are unchanged. On the **Clock** tab the bug is at the top, marked overdue.
 
-That is the core of the app: a person confirms the criterion, code sets the date, and the statement can't claim more than Jira proves.
+That is the core of the app: a person confirms the criterion, code sets the date, and the statement always matches what Jira proves.
 
 ## Install
 
@@ -103,16 +103,22 @@ Rovo must be turned on for your site (an org admin does this in Atlassian Admini
 2. Ask "Is checkout clear to ship in project CLOCK?" (use your space key). The agent calls the **Conformance status** action and answers with issue keys, WCAG criteria, fix-by dates and the overdue count.
 3. Ask "Why is CLOCK-3 due on that date?" to use the **Explain fix-by date** action.
 
-The agent reads only. It cannot confirm a bug, sign a row or publish.
+The agent is read-only. Confirming a bug, signing a row and publishing stay with a person in Jira.
 
 ### MCP
 
 The same two actions are served as MCP tools through the app's `rovo:mcp` module, for coding agents to check before they ship a change.
 
-1. A site admin turns on external MCP access for the app in Atlassian Administration.
+1. A site admin turns on external MCP access for the app: in Atlassian Administration open **Apps**, **Sites**, your site, **Connected apps**, **Conformance Clock**, **View app details**. On the **Details** tab, under **Tools**, press **Enable tools** and confirm.
 2. Add `https://mcp.atlassian.com/forge/862bc5fb-53f8-428d-9796-b31a5c0abf02` to any MCP client that takes a remote server, sign in when it asks, and choose your site. The tools `conformance-status` and `explain-fix-by` appear.
 
-We ran the tools from Rovo chat and, on 20 Dec 2026, from a plain terminal outside Atlassian against the clean test site: `conformance-status` gave the same open failure and fix-by date as the app. The script is `scripts/mcp-client.mjs` (official MCP TypeScript SDK; run `node scripts/mcp-client.mjs clock 862bc5fb-53f8-428d-9796-b31a5c0abf02 conformance-status '{"project":"KEY","journey":"checkout"}'`), and the transcript is `evidence/screenshots-public/14-mcp-client.txt`. The open skill file [skills/conformance-clock/SKILL.md](skills/conformance-clock/SKILL.md) teaches any MCP client how to use them.
+To try it from a terminal with our plain client:
+
+1. In a new folder run `npm i @modelcontextprotocol/sdk` and copy `scripts/mcp-client.mjs` into it. It keeps its sign-in state beside itself.
+2. From bash (Git Bash on Windows; in Windows PowerShell 5.1 the JSON argument loses its quotes), run `node mcp-client.mjs clock 862bc5fb-53f8-428d-9796-b31a5c0abf02 conformance-status '{"project":"KEY","journey":"checkout"}'` with your space key.
+3. The first run writes a sign-in link to `auth-url-clock.txt`. Open it, accept, choose your site, and the run continues. Add `BRIEF=1` in front to shorten long answers.
+
+We ran the tools from Rovo chat and, on 20 Dec 2026, from that terminal client outside Atlassian against production 3.10.0 on the clean test site: `conformance-status` gave the same open failure and fix-by date as the app (LWSS-1, WCAG 1.3.1, fix by 14 Dec 2026, 6 days overdue, 11 not assessed). The printed output is `evidence/screenshots-public/14-mcp-client.txt` and the full answer is `14-mcp-client-full.json` beside it. The open skill file [skills/conformance-clock/SKILL.md](skills/conformance-clock/SKILL.md) teaches any MCP client how to use them.
 
 ## AI suggestions and cost
 
@@ -120,7 +126,7 @@ We ran the tools from Rovo chat and, on 20 Dec 2026, from a plain terminal outsi
 - They use Forge LLM (Claude Haiku 5.5). Forge bills that use to the app's developer, not to your site.
 - Spending is **capped at $1.00 per site per UTC day**, in code. Before every call, the app checks that the call's worst case fits under the cap, and refuses it if not. Each call is limited to 800 output tokens. **Health** shows the spend so far today.
 - One suggestion costs about $0.002 (at most about $0.003 with the full 800 output tokens). The optional **Second opinion** (two short arguments for the top two criteria, then a summary) makes three short calls: measured at $0.0019 on 19 Dec 2026, and at most about $0.004.
-- AI never sets a date, a level or a statement row. It suggests up to three criteria with a short quote from the report, and a person decides.
+- Code sets every date and level, and a person signs every statement row. AI suggests up to three criteria with a short quote from the report, and a person decides.
 - **Measure the suggestions again** on the Health tab reruns the 83-report accuracy test (about $0.15; our 18 Dec run cost $0.1524). It is disabled while AI is off.
 
 ## Run the code checks
