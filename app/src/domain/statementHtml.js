@@ -35,12 +35,18 @@ export const endSentence = (s) => {
  * The line under each row. Drafted rows already say "This fails WCAG 1.3.1 Info and
  * Relationships.", so when the row text names its criterion only the level is added;
  * otherwise (a reworded row) the criterion is written out in full.
+ *
+ * `today` (YYYY-MM-DD) is the day the page is served. A published version is frozen,
+ * but its fix-by dates are promises in time: once one has passed, the page says so
+ * instead of still reading "We plan to fix this by" a date in the past.
  */
-export const rowMeta = (r) => {
+export const rowMeta = (r, today) => {
   const sc = WCAG22[r.criterion];
   const named = String(r.text || '').includes(`WCAG ${r.criterion}`);
   const what = named ? `Level ${r.level}.` : `WCAG ${r.criterion}${sc ? ` ${sc.name}` : ''} (Level ${r.level}).`;
-  return `${what}${r.fixBy ? ` We plan to fix this by ${formatDate(r.fixBy)}.` : ''}`;
+  if (!r.fixBy) return what;
+  if (today && r.fixBy < today) return `${what} We planned to fix this by ${formatDate(r.fixBy)}; that date has passed since this statement was published.`;
+  return `${what} We plan to fix this by ${formatDate(r.fixBy)}.`;
 };
 
 /**
@@ -51,11 +57,11 @@ export const rowMeta = (r) => {
 export const SIGN_OFF = 'Each listed issue was reviewed and signed off by a named member of the team; who signed each one is recorded in the team\'s issue tracker.';
 
 /** The statement as a public HTML page. It takes no names: see SIGN_OFF. */
-export const renderHtml = (v) => {
+export const renderHtml = (v, _names, { today } = {}) => {
   const h = v.header || {};
   const scopeUrl = safeUrl(h.scopeUrl);
   const rows = v.rows
-    .map((r) => `<li><p>${escapeHtml(endSentence(r.text))}</p>\n<p class="meta">${escapeHtml(rowMeta(r))}</p></li>`)
+    .map((r) => `<li><p>${escapeHtml(endSentence(r.text))}</p>\n<p class="meta">${escapeHtml(rowMeta(r, today))}</p></li>`)
     .join('\n');
   return `<!doctype html>
 <html lang="en">
@@ -98,7 +104,7 @@ ${h.enforcement ? `<h2>Enforcement procedure</h2>\n<p>${escapeHtml(h.enforcement
 };
 
 /** The statement as public Markdown. It takes no names: see SIGN_OFF. */
-export const renderMarkdown = (v) => {
+export const renderMarkdown = (v, _names, { today } = {}) => {
   const h = v.header || {};
   const lines = [
     `# Accessibility statement for ${h.scope}`,
@@ -111,7 +117,7 @@ export const renderMarkdown = (v) => {
   ];
   if (v.rows.length) {
     lines.push('', '## Non-accessible content', '');
-    for (const r of v.rows) lines.push(`- ${endSentence(r.text)} ${rowMeta(r)}`);
+    for (const r of v.rows) lines.push(`- ${endSentence(r.text)} ${rowMeta(r, today)}`);
   }
   lines.push(
     '',

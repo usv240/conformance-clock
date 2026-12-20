@@ -5,7 +5,7 @@ Input:  jac_slim.json, 567 accessibility bugs pulled from jira.atlassian.com (pu
         summary or description has an accessibility word. The full pull (jac_full.json) holds
         other people's text, so it is not in the public repository; slim_jac.py makes the slim
         file from it, and this script uses the full pull when it is present.
-Output: counts printed to the screen. Run: python due_date_counts.py
+Output: counts printed to the screen. Run: python data/due_date_counts.py (from any folder)
 
 "Open" means the issue has no resolution date. "Dated" means it has a due date now.
 This shows an association, not a cause: teams may set a due date only when a fix is already planned.
@@ -14,6 +14,9 @@ import json
 import os
 import re
 from collections import Counter
+
+# Read the data files next to this script, wherever it is run from.
+os.chdir(os.path.dirname(os.path.abspath(__file__)))
 
 SOURCE = "jac_full.json" if os.path.exists("jac_full.json") else "jac_slim.json"
 issues = json.load(open(SOURCE, encoding="utf-8"))

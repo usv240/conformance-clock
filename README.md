@@ -14,8 +14,8 @@ Conformance Clock is a Forge app for Jira Cloud, built for Codegeist 2026 (Apps 
 
 1. **A person confirms the WCAG criterion.** The issue panel shows up to three AI suggestions (optional, off by default). Each one comes with the criterion's own W3C text and level. A person confirms one, picks another, or marks the bug "not a conformance failure".
 2. **Code sets the fix-by date.** A policy table maps the level and the user journey to a number of days. The default is 14 days for Level A on a critical journey, 30 for A elsewhere and for AA on a critical journey, and 60 for AA elsewhere. The app writes the date to its own read-only field, "Clock: fix by", so JQL, boards and filters can use it.
-3. **A daily check watches the clock.** It posts one comment when a bug is 7 days from its date and one when it is overdue. It never changes priority, assignee, status or resolution.
-4. **The statement is locked to the open bugs.** The app drafts an accessibility statement in the structure of the EU model statement. "Fully conformant" cannot be chosen while any confirmed Level A or AA failure is open. Every row needs a named person's sign-off before publishing. When a bug changes, the published version is marked for review.
+3. **A daily check watches the clock.** It posts one comment when a bug is 7 days from its date, one on the day it is due, and one when it is overdue. It never changes priority, assignee, status or resolution.
+4. **The statement is locked to the open bugs.** The app drafts an accessibility statement in the structure of the EU model statement. "Fully conformant" cannot be chosen while any confirmed Level A or AA failure is open, or while any accessibility bug on the clock has not been assessed yet. Every row needs a named person's sign-off before publishing. When a bug changes, the published version is marked for review.
 5. **Agents can ask.** A Rovo agent, two Rovo actions (also served as MCP tools) and a developer API answer "is checkout clear to ship?" with facts. They never block anything.
 
 Checklists on stories and workflow gates work before a failure exists, and report builders work after an audit is written up. Conformance Clock covers the stretch in between: from the day a person confirms a failure to the day it is fixed.
@@ -42,7 +42,7 @@ Checklists on stories and workflow gates work before a failure exists, and repor
 ```bash
 cd app
 npm install
-npm test          # 86 tests: domain rules, the statement lock, safety guards, copy rules, accuracy scorer, public page accessibility, the spending meter, personal data
+npm test          # 87 tests: domain rules, the statement lock, safety guards, copy rules, accuracy scorer, public page accessibility, the spending meter, personal data
 npx forge lint    # 0 errors; 1 expected warning about app.rovo (needs a newer Forge CLI)
 ```
 

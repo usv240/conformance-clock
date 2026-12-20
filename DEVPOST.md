@@ -3,7 +3,7 @@
 **Every accessibility bug gets a fix-by date, and your public statement can't claim more than Jira proves.**
 
 - **Who it's for:** the accessibility lead or product owner who signs the accessibility statement for an online shop, a bank or a public-sector site, and the Jira team that fixes the bugs behind it.
-- **Category:** Apps for Software Teams. **Bonus prize:** Best Marketplace published app. The Marketplace listing is a second registered copy of this app (app id ending d176d, production 2.2.0) running the same code as the app judges install (app id ending abf02, production 3.4.0): both were built from commit 3f7f714 of the public repository, and only the app id in the manifest differs. Its link (the review ticket while Atlassian reviews it, then the listing) is in the bonus field and here.
+- **Category:** Apps for Software Teams. **Bonus prize:** Best Marketplace published app. The Marketplace listing is a second registered copy of this app (app id ending d176d, production 2.2.0) running the same code as the app judges install (app id ending abf02, production 3.4.0): both were built from commit 3f7f714 of the public repository, and only the app id in the manifest differs. Its link (the review ticket while Atlassian reviews it, then the listing) goes in the bonus field and under Links below.
 - **Built with:** Atlassian Forge for Jira Cloud (UI Kit, Forge storage, Forge LLM), with a Rovo agent and MCP tools.
 
 ## The problem
@@ -17,7 +17,7 @@ Checklists on stories and workflow gates work before a failure exists. Report bu
 ## Try this
 
 1. Install the app and create a Scrum space with "sample" in its name (Conformance Clock only loads sample data into such a space). In it, open **Conformance Clock > Import > Load 12 sample bugs**.
-2. Open **Statement** and try **Fully conformant**. It is disabled, and the lock lists the 12 bugs nobody has assessed yet.
+2. Open **Statement** and try **Fully conformant**. It is disabled, and the lock counts the 12 bugs nobody has assessed yet and lists the first five.
 3. Open the first checkout bug, open the **Conformance Clock** panel, pick **1.3.1** and **Checkout**, and confirm. The fix-by date appears: 14 days from the day the sample audit found it, which was 20 days ago, so it is already overdue.
 4. Back on **Statement**, that bug is now a row that needs a named person's sign-off before anything can be published.
 5. Open **Health > Run the check now**. The bug gets a comment saying its date has passed. Its priority is untouched.
@@ -28,7 +28,7 @@ The full path, with install and removal steps, is in TESTING.md.
 
 1. **A person confirms the WCAG criterion** in the issue panel, which shows each criterion's W3C text and level. Optional AI suggestions (off by default) offer up to three.
 2. **Code sets the date** from a policy of days by level and journey (14 days for Level A on checkout or sign-in by default), counted from the day the team first knew: the day an audit found the problem, or the day the bug was raised. It writes the date to a read-only field, "Clock: fix by", that JQL and boards can use. The app uses its own field and leaves Jira's Due date alone, because teams already use Due date for sprint and release planning, and a date nobody can quietly edit is the point. The model never sets a date.
-3. **A daily check watches the clock.** It comments at 7 days left and when the date passes, and never touches priority, assignee, status or resolution.
+3. **A daily check watches the clock.** It comments at 7 days left, on the day it is due and when the date passes, and never touches priority, assignee, status or resolution.
 4. **The statement is locked to the backlog.** "Fully conformant" can't be chosen while a confirmed Level A or AA failure is open or a bug on the clock is unassessed. With no bugs at all, it can't be published until the statement says who assessed the site, how and when. The lock is in server code, when saving and when publishing. Every row needs a named sign-off, publishing freezes a version, and a bug change marks the published version "needs review".
 5. **Agents and pipelines can ask.** A Rovo agent, the same actions as MCP tools, and a developer API with hashed keys answer "is checkout clear to ship?" with facts. Nothing blocks a release.
 6. **Bring your own data** by pasting an audit as CSV. A `found_on` column starts each clock on the day the audit found the problem, not the day of import. A team taking on an old backlog can start clocks at confirmation instead, and the daily check posts at most 20 reminders per run.
@@ -46,7 +46,7 @@ Every figure below was computed by us from public trackers. The scripts and thei
 | Atlassian's public Jira (jira.atlassian.com) | Confluence accessibility bugs with a due date: 6.8% still open (5 of 73). Without one: 67.9% (38 of 56). Across all products: 7.1% (6 of 84) against 38.2% (184 of 482 created from 2024). | 567 accessibility bugs created 22 Dec 2023 to 4 Dec 2026. 73 of the 84 dated bugs are in Confluence, so the Confluence-only comparison is the fair one. In the same year, 2026, across all products: 5 of 49 dated still open, against 78 of 158 undated. 62 of the undated bugs have no accessibility word in their text; without them, 37.1% are still open (156 of 420). An association, not proof: 59 of the 84 were dated when raised, perhaps because a fix was already planned. |
 | Atlassian's public Jira | Accessibility bugs are High or Highest 47.5% of the time (155 of 326), yet 30.1% are still open against 19.4% of other bugs. | A separate pull of 360 accessibility bugs from 2020 to 2025, 326 with a matched comparison; other bugs matched by product and year. This is why the app never touches priority. |
 | Mozilla Bugzilla | Serious (S1 or S2) accessibility bugs: 17.3% still open (29 of 168) against 2.8% of other S1 or S2 bugs. Median 24.5 days to fix, against 10 in a random sample of other S1 or S2 bugs (n = 646). | From 2020. The 2.8% re-weights other bugs to the same product and year mix; the 10 days is not re-weighted. Accessibility bugs found by keyword, so a few may be mislabelled. |
-| VS Code on GitHub | 72 bugs carry the `accessibility-sla` label (since 14 Oct 2021). They closed a median 11 days after the label, and 51 of 72 (71%) closed within 30 days. | One project, with no matched group of the same bugs without the label. It shows a team-owned deadline working, not proof that it causes the speed-up. |
+| VS Code on GitHub | 72 bugs carry the `accessibility-sla` label (since 14 Oct 2021). 70 of them have closed, a median 11 days after the label, and 51 of 72 (71%) closed within 30 days. | One project, with no matched group of the same bugs without the label. It shows a team-owned deadline working, not proof that it causes the speed-up. |
 
 ### Measured results
 
@@ -83,7 +83,7 @@ The same test is built into the app as one button (Health > Measure the suggesti
 - Anything a click can trigger that posts comments, spends the AI budget or changes a site-wide setting checks the person's permission first, and a test fails the build if that check is removed.
 - The spending meter counts every call. Our own rerun caught it counting 80 of 83 calls that finished together. Each AI call now writes its own usage record, so calls that finish together, in one run or in different ones, are all counted, and calls started together are checked against the $1.00 cap in turn. Tests cover both. One honest limit: calls running in separate functions at the same moment can each pass the cap by at most one call's cost.
 - The personal data report has a test that reads the app's own source and fails the build if an account ID is ever stored under a field the erasure does not know about.
-- 86 tests in all. A review of the newest code by a separate AI reviewer found nine defects; each was fixed with a test that fails without the fix.
+- 87 tests in all. A review of the newest code by a separate AI reviewer found nine defects; each was fixed with a test that fails without the fix.
 
 **Public by design:** an accessibility statement is meant to be read by anyone, so the published statement and the developer API are served from Forge web triggers. Nothing goes to any other company's service.
 
@@ -147,6 +147,7 @@ The public sample statement (version 1) was frozen on 8 Dec with the fix-by date
 ## Links
 
 - Install (production 3.4.0): added from the developer console before submission
+- Marketplace (review ticket, then listing): added before submission
 - Testing guide: https://github.com/usv240/conformance-clock/blob/main/TESTING.md
 - Source and the open SKILL.md: https://github.com/usv240/conformance-clock
 - Site: https://usv240.github.io/conformance-clock/
