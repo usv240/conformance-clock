@@ -191,10 +191,3 @@ app:
     memoryMB: 256
     architecture: arm64
   id: ari:cloud:ecosystem::app/862bc5fb-53f8-428d-9796-b31a5c0abf02
-  rovo:
-    tag: clock
-    description: Fix-by dates for accessibility bugs in Jira and a conformance statement backed by the backlog.
-    keywords:
-      - accessibility
-      - wcag
-      - fix-by dates
