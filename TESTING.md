@@ -8,9 +8,9 @@ The app runs in Jira Cloud only. You need a site where you are a Jira admin. Not
 
 1. **Install** the app from the install link above, choosing your Jira site.
 2. **Create a sample space.** In Jira choose **Create space**, pick the Scrum software template (it comes with a Bug work type), and give the space a name that contains "sample", for example "Larkspur web shop (sample)". The Scrum template is part of Jira; on a site that has only Jira Service Management, Jira first asks to add Jira to the site. The app loads sample data only into a space with "sample" in its name, so a real backlog is never touched.
-3. **Load the sample bugs.** In the space's tab bar, open the **Conformance Clock** tab (if you don't see it, look under **More**). Go to its **Import** tab and choose **Load 12 sample bugs**. Twelve constructed bugs appear, all labelled `accessibility` and `sample`.
+3. **Load the sample bugs.** In the space's tab bar, open the **Conformance Clock** tab. On a new space it is not in the bar yet: press **+** at the end of the tab bar, choose **Conformance Clock** under **Apps**, then **Add to navigation**. Go to its **Import** tab and choose **Load 12 sample bugs**. Twelve constructed bugs appear, all labelled `accessibility` and `sample`. Jira takes a few seconds to index new work items, so if the Overview or Statement still shows 0 bugs, reload the page.
 4. **Try "Fully conformant".** Open the **Statement** tab and try to choose **Fully conformant**. It is disabled, and the warning counts the 12 bugs and lists the first five (the rest are on the Clock tab): they are on the clock but nobody has assessed them yet, and any of them could be a failure.
-5. **Confirm one bug.** Open the first checkout bug ("Checkout: card expiry month and year are announced as two unlabeled text boxes"). On a new issue the panel is not open yet: choose the **Conformance Clock** icon in the row of buttons under the issue title to open it. Then:
+5. **Confirm one bug.** Open the first checkout bug ("Checkout: card expiry month and year are announced as two unlabeled text boxes"). On a new issue the panel is not open yet: press the apps button beside the issue title and choose **Conformance Clock**. Then:
    - pick **1.3.1 Info and Relationships**;
    - pick the **Checkout** journey;
    - choose **Confirm 1.3.1**.
