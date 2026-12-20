@@ -3,7 +3,7 @@
 **Every accessibility bug gets a fix-by date, and your public statement can't claim more than Jira proves.**
 
 - **Who it's for:** the accessibility lead or product owner who signs the accessibility statement for an online shop, a bank or a public-sector site, and the Jira team that fixes the bugs behind it.
-- **Category:** Apps for Software Teams. **Bonus prize:** Best Marketplace published app. The Marketplace listing is a second registered copy of this app (app id ending d176d, production 2.2.0) running the same code as the app judges install (app id ending abf02, production 3.4.0): both were built from commit 3f7f714 of the public repository, and only the app id in the manifest differs. The listing link is added here once Atlassian accepts it.
+- **Category:** Apps for Software Teams. **Bonus prize:** Best Marketplace published app. The Marketplace listing is a second registered copy of this app (app id ending d176d, production 2.2.0) running the same code as the app judges install (app id ending abf02, production 3.4.0): both were built from commit 3f7f714 of the public repository, and only the app id in the manifest differs. Its link (the review ticket while Atlassian reviews it, then the listing) is in the bonus field and here.
 - **Built with:** Atlassian Forge for Jira Cloud (UI Kit, Forge storage, Forge LLM), with a Rovo agent and MCP tools.
 
 ## The problem
@@ -32,6 +32,8 @@ The full path, with install and removal steps, is in TESTING.md.
 4. **The statement is locked to the backlog.** "Fully conformant" can't be chosen while a confirmed Level A or AA failure is open or a bug on the clock is unassessed. With no bugs at all, it can't be published until the statement says who assessed the site, how and when. The lock is in server code, when saving and when publishing. Every row needs a named sign-off, publishing freezes a version, and a bug change marks the published version "needs review".
 5. **Agents and pipelines can ask.** A Rovo agent, the same actions as MCP tools, and a developer API with hashed keys answer "is checkout clear to ship?" with facts. Nothing blocks a release.
 6. **Bring your own data** by pasting an audit as CSV. A `found_on` column starts each clock on the day the audit found the problem, not the day of import. A team taking on an old backlog can start clocks at confirmation instead, and the daily check posts at most 20 reminders per run.
+
+**On your own site.** Press **Show as Markdown** on Statement and paste the published text into your accessibility page, or link to the public page, which always shows the latest published version with each known issue and its fix-by date.
 
 ## Evidence
 
@@ -109,10 +111,9 @@ The app is deployed to production for the judges' install link. **Live** on our 
 |---|---|---|---|---|
 | Conformance Clock | Yes | Yes | Yes | Yes |
 | [Jira Automation](https://www.atlassian.com/software/jira/features/automation) (built in) | A due date from a label or rule, not from a confirmed criterion and journey | No | No | No |
-| [Remediator](https://marketplace.atlassian.com/search?query=Remediator) (Marketplace) | Not in its listing | Not in its listing | Not in its listing | Not in its listing |
 | Story checklists and workflow gates (a kind of app, not one product) | No. They act before a failure exists | Not in the ones we saw | Not in the ones we saw | Some |
 
-Remediator captures WCAG and Section 508 criteria on Jira issues and generates a VPAT report from them. Its Marketplace listing, read on 19 Dec 2026, describes the report; it does not mention fix-by dates, a lock on what the report can claim, or row sign-off. The two fit together: one records the criteria, the other puts a date and a public promise on each failure.
+Remediator captures WCAG and Section 508 criteria on Jira issues and generates a VPAT report from them. The two fit together: one records the criteria, the other puts a date and a public promise on each failure.
 
 Checklist and gate apps attach WCAG criteria to a story and hold a transition until the checks are ticked. That is prevention, and it pairs well with this app. It does not cover the bug that ships anyway: once a failure is confirmed, somebody still has to own a date, and the public statement still has to match the backlog. That stretch is what Conformance Clock is for.
 
@@ -127,7 +128,7 @@ Checklist and gate apps attach WCAG criteria to a story and hold a transition un
 
 From our development site and the constructed Larkspur Outfitters sample project. The public repository carries them in `evidence/screenshots-public/`, cropped to the app.
 
-1. `1-overview-finding.jpg`: the Overview leads with one finding: "Fully conformant is locked by 4 open confirmed failures and 15 bugs not assessed yet", then four figures (overdue, due within 7 days, due later, not assessed yet), the most urgent bug and its fix-by date, and one click to the clock.
+1. `1-overview-finding.jpg`: the Overview leads with one finding: "Fully conformant is locked by 4 open confirmed failures and 15 bugs not assessed yet", then one line of figures (due within 7 days, overdue, not assessed yet, and the total on the clock), the most urgent bug and its fix-by date, and one click to the clock.
 2. `2-clock.jpg`: every in-scope bug by fix-by date, with level, journey and days left. The first one is 6 days overdue.
 3. `3-statement-lock.jpg`: "Fully conformant" is disabled for two reasons, each listed with links: three open failures with their criteria and dates, and the bugs nobody has assessed yet.
 4. `4-statement-rows-signed.jpg`: each statement row signed by a named person; publishing waits for every signature.

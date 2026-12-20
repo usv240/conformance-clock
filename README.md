@@ -33,7 +33,7 @@ Checklists on stories and workflow gates work before a failure exists, and repor
 | `app/test/` | `node:test` suites in 8 files: domain, statement lock, safety, copy, accuracy, public page accessibility, the spending meter, personal data |
 | `site/` | The public page, served by GitHub Pages |
 | `data/`, `evidence/` | The scripts behind every figure in DEVPOST.md, and their result files |
-| `evidence/screenshots-public/` | The 12 screenshots, cropped to the app |
+| `evidence/screenshots-public/` | The 13 screenshots, cropped to the app |
 | `scripts/` | The script that makes the public screenshot copies |
 | `skills/conformance-clock/SKILL.md` | An open-source skill file that teaches any MCP client (Claude, Cursor and others) to use the two Conformance Clock tools well |
 
@@ -85,7 +85,7 @@ The evidence figures come from public trackers: Atlassian's public Jira, Mozilla
 
 ## Screenshots
 
-`evidence/screenshots-public/` holds the 12 screenshots listed in DEVPOST.md. They are cropped to the app, without Jira's own navigation, and the display name of the person who signed or reported is covered with a plain bar. Nothing else in them is changed. `scripts/public_screenshots.py` makes them from the originals.
+`evidence/screenshots-public/` holds the 13 screenshots listed in DEVPOST.md. They are cropped to the app, without Jira's own navigation, and the display name of the person who signed or reported is covered with a plain bar. Nothing else in them is changed. `scripts/public_screenshots.py` makes them from the originals.
 
 ## License
 
