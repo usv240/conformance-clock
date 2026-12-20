@@ -10,7 +10,7 @@ Conformance Clock is a Jira app built on Atlassian Forge. It gives every person-
 ## Setup
 
 1. A Jira admin installs Conformance Clock on the site and turns on external MCP access for the app.
-2. Add the Atlassian Rovo MCP server to your MCP client and sign in with your Atlassian account.
+2. Add the app's server to your MCP client: `https://mcp.atlassian.com/forge/862bc5fb-53f8-428d-9796-b31a5c0abf02`. Sign in with your Atlassian account.
 3. The two tools below appear in your client. Work items are searched and read as you, so you only see what Jira already lets you see.
 
 ## Tools

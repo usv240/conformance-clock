@@ -5,7 +5,7 @@
 - **Who it's for:** the accessibility lead or product owner who signs the accessibility statement for an online shop, a bank or a public-sector site, and the Jira team that fixes the bugs behind it.
 - **Category:** Apps for Software Teams.
 - **Bonus prizes:** Best Marketplace published app (main), Best app with Atlassian MCP, and Best Agents - Rovo/Assignable agents.
-  - **Best Marketplace published app:** the listed copy (app id ending d176d) has the same source and tests as the judges' app (ending abf02), with AI switched off so a public listing never spends on AI. Submitted on 20 Dec 2026, review ticket https://ecosystem.atlassian.net/browse/ECOHELP-200541; version 2.5.0 is under review and production 2.6.0 is deployed.
+  - **Best Marketplace published app:** the listed copy (app id ending d176d) has the same source and tests as the judges' app (ending abf02), with AI switched off so a public listing never spends on AI. Submitted on 20 Dec 2026, review ticket https://ecosystem.atlassian.net/browse/ECOHELP-200541; version 2.5.0 is under review; production 2.7.0, deployed 20 Dec, runs the same source and tests as the judges' 3.7.0, with the same Rovo agent and MCP tools.
   - **Best app with Atlassian MCP:** a `rovo:mcp` module in `app/manifest.yml` serves both actions as MCP tools, with an open skill file at `skills/conformance-clock/SKILL.md`.
   - **Best Agents:** a `rovo:agent` and two reusable `action` modules (Conformance status, Explain fix-by date) in `app/manifest.yml`.
 - **Built with:** Atlassian Forge for Jira Cloud (UI Kit, Forge storage, Forge LLM), with a Rovo agent and MCP tools.
@@ -20,9 +20,9 @@ Checklists on stories and workflow gates work before a failure exists. Report bu
 
 ## Try this
 
-1. Install the app and create a Scrum space with "sample" in its name (Conformance Clock only loads sample data into such a space). In it, open **Conformance Clock > Import > Load 12 sample bugs**.
+1. Install the app and create a Scrum space with "sample" in its name (Conformance Clock only loads sample data into such a space). In it, press **+** at the end of the tab bar, add **Conformance Clock** under **Apps**, then open **Import > Load 12 sample bugs**.
 2. Open **Statement** and try **Fully conformant**. It is disabled, and the lock counts the 12 bugs nobody has assessed yet and lists the first five.
-3. Open the first checkout bug, open the **Conformance Clock** panel, pick **1.3.1** and **Checkout**, and confirm. The fix-by date appears: 14 days from the day the sample audit found it, which was 20 days ago, so it is already overdue.
+3. Open the bug "Checkout: card expiry month and year are announced as two unlabeled text boxes", open the **Conformance Clock** panel from the apps button beside the title, pick **1.3.1** and **Checkout**, and confirm. The fix-by date appears: 14 days from the day the sample audit found it, which was 20 days ago, so it is already overdue.
 4. Back on **Statement**, that bug is now a row that needs a named person's sign-off before anything can be published.
 5. Open **Health > Run the check now**. The bug gets a comment saying its date has passed. Its priority is untouched.
 
@@ -85,7 +85,7 @@ The same test is built into the app as one button (Health > Measure the suggesti
 - Another test fails the build on emoji, on em dashes, or on blaming words in customer copy.
 - The public statement page is checked by axe-core on every test run (no violations), and its text colours are measured against the 4.5:1 contrast rule in both the light and the dark scheme. That is an automated check, not a manual audit.
 - Anything a click can trigger that posts comments, spends the AI budget or changes a site-wide setting checks the person's permission first, and a test fails the build if that check is removed.
-- The spending meter counts every call. Since our 18 Dec rerun, where it metered 80 of 83 calls that finished together, each AI call writes its own usage record, so calls that finish together, in one run or in different ones, are all counted, and calls started together are checked against the $1.00 cap in turn. Tests cover both. Known limit: calls running in separate functions at the same moment can each pass the cap by at most one call's cost.
+- The spending meter records every AI call, including calls that finish together, and checks each one against the $1.00 cap before it is made. Tests cover both. Known limit: calls running in separate functions at the same moment can each pass the cap by at most one call's cost.
 - The personal data report has a test that reads the app's own source and fails the build if an account ID is ever stored under a field the erasure does not know about.
 - 88 tests in all. A review of the newest code by a separate AI reviewer found nine defects; each was fixed with a test that fails without the fix.
 
@@ -139,7 +139,7 @@ From our development site and the constructed Larkspur Outfitters sample project
 5. `5-policy.jpg`: the policy table of days by level and journey, editable by a project admin.
 6. `6-import-preview.jpg`: the sample audit CSV previewed before anything is created.
 7. `7-developer-live-call.jpg`: the developer API's status check run live from inside Jira.
-8. `8-health-measured-run.jpg`: Health shows the AI spend against the $1.00 cap, the 18 Dec accuracy rerun (61 and 71 of 83, $0.1524) and the weekly personal data report. The meter in this 18 Dec shot reads $0.1471 for 80 calls; the current version writes one usage record per call, so every call is counted.
+8. `8-health-measured-run.jpg`: Health shows the AI spend against the $1.00 cap, the 18 Dec accuracy rerun (61 and 71 of 83, $0.1524) and the weekly personal data report.
 9. `9-rovo-agent.jpg`: the Conformance Clock Rovo agent answering "Can project CLOCK claim fully conformant, and is checkout clear to ship?".
 10. `10-issue-panel.jpg`: the issue panel on a confirmed checkout bug: criterion text, fix-by date, the policy reason, and the reminder comment from the daily check.
 11. `11-public-statement.jpg`: the published statement on its public page, with each known issue and its fix-by date.
