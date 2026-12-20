@@ -5,27 +5,29 @@
  */
 import { status, explainFixBy } from '../services/clock.js';
 import { getProjects } from '../platform/store.js';
-import { readAsUser } from '../platform/jira.js';
+import { readAsUser, canBrowseProject } from '../platform/jira.js';
 import { log, logError } from '../platform/log.js';
 
 /**
  * Which project the question is about: the one named, else the one the person has open,
- * else the first project that uses the app. `assumed` is true for that last case, so the
- * answer can say which project it picked instead of leaving the person to guess.
+ * else the first project that uses the app and that the person can see in Jira. `assumed` is
+ * true for that last case, so the answer can say which project it picked. Projects the person
+ * cannot see are never named.
  */
 const projectFrom = async (payload) => {
   const explicit = String(payload?.project || '').trim().toUpperCase();
   if (explicit) return { project: explicit, assumed: false };
   const fromContext = payload?.context?.jira?.projectKey;
   if (fromContext) return { project: fromContext, assumed: false };
-  const known = await getProjects();
-  return { project: known[0] || null, assumed: true, others: known.slice(1) };
+  const visible = [];
+  for (const key of await getProjects()) if (await canBrowseProject(key)) visible.push(key);
+  return { project: visible[0] || null, assumed: true, others: visible.slice(1) };
 };
 
 export const conformanceStatus = async (payload) => {
   try {
     const { project, assumed, others = [] } = await projectFrom(payload);
-    if (!project) return { error: 'No project uses Conformance Clock yet. Open the Conformance Clock project page and save a policy first.' };
+    if (!project) return { error: 'No project you can see in Jira uses Conformance Clock yet. Name a project, or open the Conformance Clock project page and save a policy first.' };
     log('action.status', { project, journey: payload?.journey || 'all', assumed });
     const answer = await readAsUser(() => status(project, payload?.journey));
     if (!assumed) return answer;

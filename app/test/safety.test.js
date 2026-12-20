@@ -178,6 +178,8 @@ test('UI resolvers, Rovo actions and MCP tools read Jira as the signed-in user',
     const wrapped = [...actions.matchAll(new RegExp(`readAsUser\\(\\(\\) => ${fn}\\(`, 'g'))].length;
     assert.ok(calls > 0 && calls === wrapped, `every ${fn}() call in actions.js must be wrapped in readAsUser`);
   }
+  // With no project named, only projects the asker can see in Jira are picked or named.
+  assert.match(actions, /for \(const key of await getProjects\(\)\) if \(await canBrowseProject\(key\)\) visible\.push\(key\);/);
   // The guarded client's searches and issue reads default to the caller's reader, not the app.
   const jira = readFileSync(join(SRC, 'platform/jira.js'), 'utf8');
   assert.match(jira, /export const searchIssues = async \(jql, fields, \{ who = reader\(\)/);

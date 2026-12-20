@@ -76,6 +76,16 @@ export const canAdministerProject = async (projectKey) => {
   return Boolean(res.permissions?.ADMINISTER_PROJECTS?.havePermission || res.permissions?.ADMINISTER?.havePermission);
 };
 
+/** Can the current user see this project in Jira? A project they cannot see answers false. */
+export const canBrowseProject = async (projectKey) => {
+  try {
+    const res = await getJson('user', route`/rest/api/3/mypermissions?projectKey=${projectKey}&permissions=BROWSE_PROJECTS`);
+    return Boolean(res.permissions?.BROWSE_PROJECTS?.havePermission);
+  } catch {
+    return false;
+  }
+};
+
 /** Is the current user a Jira admin for the whole site? Used for site-wide settings (the AI switch). */
 export const canAdministerJira = async () => {
   const res = await getJson('user', route`/rest/api/3/mypermissions?permissions=ADMINISTER`);
