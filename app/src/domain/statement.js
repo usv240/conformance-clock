@@ -242,9 +242,13 @@ export const staleness = (published, failures, today) => {
   for (const f of failures) {
     if (!pub.has(f.key)) reasons.push({ type: 'new-failure', issueKey: f.key, text: `${f.key} is a confirmed failure not in version ${published.n}.` });
   }
+  // A row whose date had already passed when the version was published is not
+  // news: the public page says "that date has passed" by itself. Only a date
+  // that passes after publishing calls for a new version.
+  const publishedOn = String(published.publishedAt || '').slice(0, 10);
   for (const r of published.rows) {
     if (!open.has(r.issueKey)) reasons.push({ type: 'fixed', issueKey: r.issueKey, text: `${r.issueKey} is fixed; version ${published.n} still lists it.` });
-    else if (r.fixBy && r.fixBy < today) reasons.push({ type: 'date-passed', issueKey: r.issueKey, text: `Version ${published.n} promised ${r.issueKey} by ${r.fixBy}; it is still open.` });
+    else if (r.fixBy && r.fixBy < today && !(publishedOn && r.fixBy < publishedOn)) reasons.push({ type: 'date-passed', issueKey: r.issueKey, text: `Version ${published.n} promised ${r.issueKey} by ${r.fixBy}; it is still open.` });
   }
   if (published.status === 'fully' && failures.length) {
     reasons.push({ type: 'claim-broken', issueKey: null, text: `Version ${published.n} says fully conformant, but ${failures.length} confirmed failure(s) are open.` });

@@ -70,7 +70,7 @@ That is the core of the app: a person confirms the criterion, code sets the date
 3. Each open confirmed failure becomes a row. Choose **Sign this row** on each one. Editing a signed row clears its signature.
 4. When every row is signed, **Publish version N** becomes active. Publishing freezes a numbered version. Publishing an identical version is refused ("Nothing has changed since version N").
 5. Choose **Open the public statement page**. It serves the latest published version as plain HTML, with no sign-in. **Show as Markdown** gives the same text to paste elsewhere.
-6. Resolve one of the confirmed bugs in Jira (resolution Fixed or Done; in a workflow that sets no resolution, moving it to the Done status counts too). The update trigger re-checks the published version, and the **Overview** tab then shows "needs review" with the reason. The daily check does the same for missed dates. Won't Fix does not count as fixed.
+6. Resolve one of the confirmed bugs in Jira (resolution Fixed or Done; in a workflow that sets no resolution, moving it to the Done status counts too). The update trigger re-checks the published version, and the **Overview** tab then shows "needs review" with the reason. The daily check does the same when a promised date passes after publishing; a row already overdue when you publish reads "that date has passed" on the public page and needs no new version. Won't Fix does not count as fixed.
 
 ### Import an audit
 

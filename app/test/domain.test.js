@@ -178,6 +178,12 @@ test('statement: staleness finds new failures, fixed rows, passed dates and a br
   const fully = staleness({ n: 1, status: 'fully', rows: [] }, open, '2026-12-12');
   assert.ok(fully.some((r) => r.type === 'claim-broken'));
   assert.deepEqual(staleness(null, open, '2026-12-12'), []);
+  // A row already overdue when the version was published is not a new reason:
+  // the public page says the date has passed, and republishing would change nothing.
+  const late = { ...v, publishedAt: '2026-12-11T09:00:00.000Z' };
+  assert.ok(!staleness(late, open, '2026-12-12').some((r) => r.type === 'date-passed'));
+  const early = { ...v, publishedAt: '2026-12-01T09:00:00.000Z' };
+  assert.ok(staleness(early, open, '2026-12-12').some((r) => r.type === 'date-passed' && r.issueKey === 'CLOCK-1'));
 });
 
 test('statement: version diff', () => {
