@@ -61,10 +61,10 @@ Every figure below was computed by us from public trackers. The scripts and thei
 | AI criterion suggestions, Claude Haiku 5.5 (shipped default) | Right criterion first 72.3% (60 of 83); in the top three 81.9% (68 of 83); right level (A or AA) first 92.8% | 83 real public GitHub bug reports, 2018 to 2022, whose authors named exactly one WCAG criterion. Every criterion number, name and link was removed before the model saw the report. The answer key was frozen and hashed before any call. Run on Forge LLM on 8 Dec 2026. One run; the 95% interval for top-three is about 72% to 89%. |
 | Same test, rerun inside the shipped app | First 73.5% (61 of 83); top three 85.5% (71 of 83); level 90.4%; 3 reports got no usable answer | One button on the Health tab, on the deployed build, 18 Dec 2026, $0.15. The top-three interval is about 76% to 92%, which overlaps the first run, so we read it as a repeat, not an improvement. |
 | Same test, Claude Sonnet 5.5 | First 75.9% (63 of 83); top three 83.1% (69 of 83); level 94.0% | Same set and scoring. Sonnet costs 4 times as much per token, so Haiku is the default. |
-| Date rule, end to end on a live site | 3 of 3 confirmed bugs got the expected date (22 Dec 2026, 22 Dec 2026, 6 Feb 2027) | Three sample bugs confirmed in the panel; dates read back from the field and found by JQL. |
+| Date rule, end to end on a live site | 3 of 3 confirmed bugs got the expected date (22 Dec 2026, 22 Dec 2026, 6 Feb 2027) | Development site, project CLOCK, on three sample bugs raised 8 Dec 2026, confirmed in the panel; dates read back from the field and found by JQL (`evidence/E2E-DATES.md`). |
 | Statement lock, live | "Fully conformant" refused with 3 open confirmed failures; publish refused until all 3 rows were signed | Checked in the UI. The lock is also enforced when saving and when publishing, and unit tests cover both. |
 | MCP tools, from an outside client | `conformance-status` answered from a terminal outside Atlassian with the same open failure and date the app shows | 20 Dec 2026, clean test site, production 3.10.0, `scripts/mcp-client.mjs` (official MCP TypeScript SDK); the printed output is in `evidence/screenshots-public/14-mcp-client.txt` and the full answer in `14-mcp-client-full.json` |
-| Rovo agent, live | Answered that CLOCK stays partially conformant for now (3 open confirmed failures, 11 not yet assessed) and that checkout has an open failure to fix before it ships | Rovo chat on the demo site, using the app's Conformance status action, which searches and reads work items as the person asking. |
+| Rovo agent, live | Answered that CLOCK stays partially conformant for now (3 open confirmed failures, 11 not yet assessed) and that checkout has an open failure to fix before it ships | Rovo chat on our development site, project CLOCK, using the app's Conformance status action, which searches and reads work items as the person asking. |
 
 The most common miss is 1.3.1 against 4.1.2, which human auditors also argue about. The date depends only on the level and the journey, and the level is right far more often than the exact criterion, so a near miss usually still gives the right date. A person confirms every criterion anyway.
 
@@ -94,9 +94,9 @@ The same test is built into the app as one button (Health > Measure the suggesti
 
 **Public by design:** an accessibility statement is meant to be read by anyone, so the published statement and the developer API are served from Forge web triggers. Everything stays on Atlassian's platform.
 
-## Live versus designed
+## What we ran live
 
-The app is deployed to production for the judges' install link. **Live** on our development site:
+The app is deployed to production for the judges' install link. **Live**, on our development site and on a clean install of production 3.10.0:
 - the panel, the date field and JQL;
 - the policy;
 - the statement lock, sign-off, versions and public page;

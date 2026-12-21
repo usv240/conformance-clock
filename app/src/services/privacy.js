@@ -13,7 +13,7 @@
  * own `clock` issue property, which is one of the four allowed write routes.
  *
  * It never edits a statement's text, status or sign-off. A row signed by a closed account
- * stays signed; the public page then shows "a former team member" as the signer.
+ * stays signed; the Statement tab then shows "a former team member" as the signer.
  */
 import { searchIssues, readClockProperty, writeClockProperty } from '../platform/jira.js';
 import { keys, get, set, del, listAll, getProjects, getPolicy } from '../platform/store.js';
