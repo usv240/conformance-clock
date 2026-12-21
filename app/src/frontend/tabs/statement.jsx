@@ -19,7 +19,7 @@ const card = xcss({ padding: 'space.150', borderRadius: 'border.radius.200', bor
 
 const HEADER_FIELDS = [
   ['organisation', 'Organisation', 'Larkspur Outfitters Ltd (sample)'],
-  ['scope', 'What the statement covers', 'The Larkspur Outfitters web shop'],
+  ['scope', 'What the statement covers', 'the Larkspur Outfitters web shop'],
   ['scopeUrl', 'Address of what it covers', 'https://shop.example.com'],
   ['contact', 'How people report a problem', 'accessibility@example.com'],
   ['method', 'How conformance was assessed', 'Self-assessment and an external audit, tracked in Jira'],
