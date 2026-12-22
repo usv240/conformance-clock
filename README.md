@@ -6,7 +6,7 @@ Conformance Clock is a Forge app for Jira Cloud. It was built for Codegeist 2026
 
 - **Try it:** [install link](#install-and-try-it) and the judges' guide, [TESTING.md](TESTING.md)
 - **Site:** https://usv240.github.io/conformance-clock/
-- **Demo video:** linked here once it is uploaded
+- **Demo video:** https://youtu.be/qBC0-ACrtUA
 - **Devpost:** https://codegeist2026.devpost.com/
 - **Marketplace:** submitted 20 Dec 2026, review ticket [ECOHELP-200541](https://ecosystem.atlassian.net/browse/ECOHELP-200541)
 - **Privacy:** https://usv240.github.io/conformance-clock/#privacy
