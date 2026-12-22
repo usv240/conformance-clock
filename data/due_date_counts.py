@@ -1,4 +1,4 @@
-"""Recompute the Atlassian public Jira figures quoted in DEVPOST.md, the Overview tab and the site.
+"""Recompute the Atlassian public Jira figures quoted in the README, the Overview tab and the site.
 
 Input:  jac_slim.json, 567 accessibility bugs pulled from jira.atlassian.com (public issues).
         Each row keeps only the key, the created, due and resolution dates, and whether the

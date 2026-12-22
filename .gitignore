@@ -4,7 +4,6 @@
 !/README.md
 !/LICENSE
 !/TESTING.md
-!/DEVPOST.md
 !/app/
 /app/AGENTS.md
 !/site/
@@ -12,6 +11,14 @@
 !/skills/
 !/data/
 /data/jac_full.json
+/data/did.py
+/data/vscode_did.json
+/data/gl.py
+/data/gl_a11y.json
+/data/gh_fair_result.json
+/data/jac_fair_result.json
+/data/moz_fair_result.json
+/scripts/public_screenshots.py
 !/evidence/
 /evidence/*
 !/evidence/screenshots-public/
@@ -38,3 +45,6 @@
 node_modules/
 __pycache__/
 .forge/
+# Local only: Devpost text drafts.
+/ABOUT.md
+/DEVPOST.md
